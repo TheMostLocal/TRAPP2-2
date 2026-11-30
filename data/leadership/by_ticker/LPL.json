@@ -1,6 +1,6 @@
 {
   "ticker": "LPL",
-  "fetchedAt": "2026-11-23T15:59:17.921773Z",
+  "fetchedAt": "2026-11-30T16:53:41.563797Z",
   "people": [
     {
       "qid": "Q192948",
@@ -15,9 +15,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/GerardKuiper.jpg",
         "occupations": [
           "planetary scientist",
+          "university teacher",
           "cartographer",
-          "astronomer",
-          "university teacher"
+          "astronomer"
         ],
         "education": [
           "Leiden University"

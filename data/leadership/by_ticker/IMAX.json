@@ -1,6 +1,6 @@
 {
   "ticker": "IMAX",
-  "fetchedAt": "2026-11-23T15:59:17.916869Z",
+  "fetchedAt": "2026-11-30T16:53:41.559921Z",
   "people": [
     {
       "qid": "Q36395056",
@@ -36,10 +36,10 @@
         "birthPlace": "Yorkton",
         "image": null,
         "occupations": [
-          "director",
           "producer",
-          "film director",
+          "director",
           "film producer",
+          "film director",
           "inventor",
           "screenwriter"
         ],
