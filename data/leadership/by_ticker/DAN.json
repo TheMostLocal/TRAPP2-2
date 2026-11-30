@@ -1,6 +1,6 @@
 {
   "ticker": "DAN",
-  "fetchedAt": "2026-11-23T14:52:26.669232Z",
+  "fetchedAt": "2026-11-30T15:40:53.166543Z",
   "people": [
     {
       "qid": "Q62660539",
@@ -166,8 +166,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "engineer",
           "manager",
+          "engineer",
           "businessperson"
         ],
         "education": [

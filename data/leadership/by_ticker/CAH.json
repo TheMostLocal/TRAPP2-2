@@ -1,6 +1,6 @@
 {
   "ticker": "CAH",
-  "fetchedAt": "2026-11-23T14:52:26.663843Z",
+  "fetchedAt": "2026-11-30T15:40:53.160572Z",
   "people": [
     {
       "qid": "Q114395172",
@@ -34,8 +34,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Indiana University",
-          "University of Chicago"
+          "University of Chicago",
+          "Indiana University"
         ],
         "employers": [],
         "positions": []
@@ -110,8 +110,8 @@
           "businessperson"
         ],
         "education": [
-          "New York University",
-          "DeSales University"
+          "DeSales University",
+          "New York University"
         ],
         "employers": [],
         "positions": []
@@ -197,8 +197,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Michigan",
-          "Michigan State University"
+          "Michigan State University",
+          "University of Michigan"
         ],
         "employers": [],
         "positions": []

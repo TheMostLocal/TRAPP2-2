@@ -1,6 +1,6 @@
 {
   "ticker": "AZN",
-  "fetchedAt": "2026-11-23T14:52:26.658475Z",
+  "fetchedAt": "2026-11-30T15:40:53.153984Z",
   "people": [
     {
       "qid": "Q7141722",
@@ -50,8 +50,8 @@
         "birthPlace": "Gothenburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leif%20Johansson%202014-07-15%20001%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "entrepreneur"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
           "Chalmers University of Technology"
@@ -97,8 +97,8 @@
         "birthPlace": "Bristol",
         "image": null,
         "occupations": [
-          "geneticist",
-          "singer-songwriter"
+          "singer-songwriter",
+          "geneticist"
         ],
         "education": [
           "University of Oxford",
@@ -218,8 +218,8 @@
         "birthPlace": "Dieuze",
         "image": null,
         "occupations": [
-          "researcher",
           "biologist",
+          "researcher",
           "physician"
         ],
         "education": [
@@ -330,8 +330,8 @@
         "birthPlace": "Gothenburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leif%20Johansson%202014-07-15%20001%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "entrepreneur"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
           "Chalmers University of Technology"

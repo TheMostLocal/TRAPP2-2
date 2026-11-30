@@ -1,6 +1,6 @@
 {
   "ticker": "BNTX",
-  "fetchedAt": "2026-11-23T14:52:26.661306Z",
+  "fetchedAt": "2026-11-30T15:40:53.157158Z",
   "people": [
     {
       "qid": "Q2505089",
@@ -15,14 +15,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
           "oncologist",
+          "immunologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
-          "immunologist",
-          "physician",
           "university teacher",
+          "researcher",
           "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "physician"
         ],
         "education": [
           "Erich Kastner Gymnasium"
@@ -72,9 +72,9 @@
           "board member",
           "university teacher",
           "researcher",
-          "physician",
           "entrepreneur",
-          "Privatdozent"
+          "Privatdozent",
+          "physician"
         ],
         "education": [
           "Werner-von-Siemens-Gymnasium",
@@ -116,14 +116,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
           "oncologist",
+          "immunologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
-          "immunologist",
-          "physician",
           "university teacher",
+          "researcher",
           "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "physician"
         ],
         "education": [
           "Erich Kastner Gymnasium"
@@ -173,9 +173,9 @@
           "board member",
           "university teacher",
           "researcher",
-          "physician",
           "entrepreneur",
-          "Privatdozent"
+          "Privatdozent",
+          "physician"
         ],
         "education": [
           "Werner-von-Siemens-Gymnasium",
@@ -217,14 +217,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
           "oncologist",
+          "immunologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
-          "immunologist",
-          "physician",
           "university teacher",
+          "researcher",
           "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "physician"
         ],
         "education": [
           "Erich Kastner Gymnasium"

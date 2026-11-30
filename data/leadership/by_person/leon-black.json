@@ -7,16 +7,16 @@
   "occupations": [
     "art collector",
     "investment banker",
-    "investor",
     "financier",
-    "businessperson"
+    "businessperson",
+    "investor"
   ],
   "education": [
     "Van High School",
     "Ethical Culture Fieldston School",
     "Harvard Business School",
-    "Dartmouth College",
-    "Harvard University"
+    "Harvard University",
+    "Dartmouth College"
   ],
   "employers": [
     {
