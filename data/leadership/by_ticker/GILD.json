@@ -1,6 +1,6 @@
 {
   "ticker": "GILD",
-  "fetchedAt": "2026-11-23T14:52:26.673603Z",
+  "fetchedAt": "2026-11-30T15:40:53.171616Z",
   "people": [
     {
       "qid": "Q63981759",
@@ -14,12 +14,12 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "business executive"
+          "business executive",
+          "chief executive officer"
         ],
         "education": [
-          "Georgetown University",
-          "Columbia University"
+          "Columbia University",
+          "Georgetown University"
         ],
         "employers": [
           {

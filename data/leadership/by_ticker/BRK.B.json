@@ -1,6 +1,6 @@
 {
   "ticker": "BRK.B",
-  "fetchedAt": "2026-11-23T14:52:26.662824Z",
+  "fetchedAt": "2026-11-30T15:40:53.159119Z",
   "people": [
     {
       "qid": "Q47168572",
@@ -61,10 +61,11 @@
         "birthPlace": "Omaha",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Howard%20Buffett%20unveiled%20a%20plaque%20dedicated%20to%20himself%2C%20as%20an%20American%20philanthropist%2C%20on%20the%20Walk%20of%20the%20Brave%20in%20Kyiv%2C%20Ukraine%20on%2018%3BDecember%202023%20%28cropped%29.jpg",
         "occupations": [
+          "sheriff",
           "entrepreneur",
+          "writer",
           "farmer",
-          "photographer",
-          "writer"
+          "photographer"
         ],
         "education": [
           "Harvard University"
@@ -125,10 +126,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Buffett%20at%20the%202015%20SelectUSA%20Investment%20Summit.jpg",
         "occupations": [
           "broker-dealer",
+          "financier",
           "chief executive officer",
           "shareholder",
-          "financier",
-          "investor",
           "economist",
           "entrepreneur"
         ],
@@ -364,12 +364,12 @@
         "birthPlace": "Birmingham",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20burke%20comcast%20coo.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
-          "Colgate University",
           "Harvard Business School",
+          "Colgate University",
           "Harvard University"
         ],
         "employers": [
@@ -410,9 +410,9 @@
           "investor"
         ],
         "education": [
-          "Omaha Central High School",
           "California Institute of Technology",
           "Harvard Law School",
+          "Omaha Central High School",
           "University of Michigan College of Literature, Science, and the Arts"
         ],
         "employers": [
@@ -450,10 +450,10 @@
         "birthPlace": "Mineola",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Chenault.jpg",
         "occupations": [
-          "venture capitalist",
           "chief executive officer",
-          "entrepreneur",
           "businessperson",
+          "entrepreneur",
+          "venture capitalist",
           "lawyer"
         ],
         "education": [
@@ -542,10 +542,11 @@
         "birthPlace": "Omaha",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Howard%20Buffett%20unveiled%20a%20plaque%20dedicated%20to%20himself%2C%20as%20an%20American%20philanthropist%2C%20on%20the%20Walk%20of%20the%20Brave%20in%20Kyiv%2C%20Ukraine%20on%2018%3BDecember%202023%20%28cropped%29.jpg",
         "occupations": [
+          "sheriff",
           "entrepreneur",
+          "writer",
           "farmer",
-          "photographer",
-          "writer"
+          "photographer"
         ],
         "education": [
           "Harvard University"
@@ -582,8 +583,8 @@
           "businessperson"
         ],
         "education": [
-          "Indian Institute of Technology Kharagpur",
           "Harvard Business School",
+          "Indian Institute of Technology Kharagpur",
           "Harvard University"
         ],
         "employers": [
@@ -618,8 +619,8 @@
           "military personnel"
         ],
         "education": [
-          "Harvard Business School",
           "Cornell University",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [],

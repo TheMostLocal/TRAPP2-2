@@ -1,6 +1,6 @@
 {
   "ticker": "CHTR",
-  "fetchedAt": "2026-11-23T14:52:26.665233Z",
+  "fetchedAt": "2026-11-30T15:40:53.162131Z",
   "people": [
     {
       "qid": "Q114704965",
@@ -171,9 +171,9 @@
         "image": null,
         "occupations": [],
         "education": [
+          "Princeton University",
           "University of Virginia",
-          "University of Mississippi",
-          "Princeton University"
+          "University of Mississippi"
         ],
         "employers": [],
         "positions": []
@@ -187,15 +187,15 @@
       "career": {
         "qid": "Q49562283",
         "name": "Eric Zinterhofer",
-        "dateOfBirth": "1971-01-01",
+        "dateOfBirth": "1971-08-01",
         "birthPlace": null,
         "image": null,
         "occupations": [
           "financier"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Harvard Business School"
+          "Harvard Business School",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -294,28 +294,18 @@
         "image": null,
         "occupations": [
           "business executive",
-          "publisher",
-          "entrepreneur"
+          "entrepreneur",
+          "publisher"
         ],
         "education": [
           "Yale School of Engineering and Applied Science",
           "Hopkins School",
-          "New York University",
           "Johns Hopkins University",
           "New York University Tandon School of Engineering",
-          "Yale University"
+          "Yale University",
+          "New York University"
         ],
         "employers": [
-          {
-            "company": "Bell Labs",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "McKinsey & Company",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Jerrold Electronics",
             "start": null,
@@ -328,6 +318,16 @@
           },
           {
             "company": "General Instrument",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Bell Labs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "McKinsey & Company",
             "start": null,
             "end": null
           }
