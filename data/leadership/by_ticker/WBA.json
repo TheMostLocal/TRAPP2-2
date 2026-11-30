@@ -1,6 +1,6 @@
 {
   "ticker": "WBA",
-  "fetchedAt": "2026-11-23T18:02:57.900184Z",
+  "fetchedAt": "2026-11-30T19:05:48.607558Z",
   "people": [
     {
       "qid": "Q3497982",
@@ -15,8 +15,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
           "entrepreneur",
-          "businessperson",
           "chief executive officer",
+          "businessperson",
           "engineer"
         ],
         "education": [
@@ -45,8 +45,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Stanford University",
-          "Stony Brook University"
+          "Stony Brook University",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -226,16 +226,16 @@
         "birthPlace": "Detroit",
         "image": null,
         "occupations": [
-          "businessperson",
-          "chemist"
+          "chemist",
+          "businessperson"
         ],
         "education": [
           "Spelman College",
           "Cass Technical High School",
           "Booth School of Business",
+          "University of Pennsylvania",
           "Stanford Law School",
-          "University of Chicago",
-          "University of Pennsylvania"
+          "University of Chicago"
         ],
         "employers": [
           {
@@ -292,8 +292,8 @@
         "education": [
           "The Wharton School",
           "West Virginia University",
-          "University of Pennsylvania",
-          "West Virginia University School of Medicine"
+          "West Virginia University School of Medicine",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": [
@@ -319,8 +319,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
           "entrepreneur",
-          "businessperson",
           "chief executive officer",
+          "businessperson",
           "engineer"
         ],
         "education": [
