@@ -1,7 +1,7 @@
 {
   "ticker": "MOS",
   "qid": "Q141336",
-  "fetchedAt": "2026-10-04T21:42:06.361556Z",
+  "fetchedAt": "2026-12-01T19:50:18.928945Z",
   "source": "wikidata",
   "name": "Mosfilm",
   "description": "Soviet and Russian film company",
@@ -9,7 +9,7 @@
   "isin": null,
   "inception": "1920-01-30",
   "employees": 1020,
-  "industry": "film industry",
+  "industry": "cinematography",
   "headquarters": "Moscow",
   "executives": [],
   "board": [],

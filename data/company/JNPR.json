@@ -1,7 +1,7 @@
 {
   "ticker": "JNPR",
   "qid": "Q1049080",
-  "fetchedAt": "2026-10-04T22:07:57.692550Z",
+  "fetchedAt": "2026-12-01T20:16:55.475597Z",
   "source": "wikidata",
   "name": "Juniper Networks",
   "description": "American multinational technology company",
@@ -25,13 +25,13 @@
   ],
   "products": [
     {
+      "name": "router"
+    },
+    {
       "name": "business software"
     },
     {
       "name": "electrical switch"
-    },
-    {
-      "name": "router"
     },
     {
       "name": "computer security"

@@ -1,7 +1,7 @@
 {
   "ticker": "BOE",
   "qid": "Q66",
-  "fetchedAt": "2026-10-04T21:46:03.233503Z",
+  "fetchedAt": "2026-12-01T19:53:05.604104Z",
   "source": "wikidata",
   "name": "Boeing",
   "description": "American global aerospace and defense corporation",
@@ -18,26 +18,6 @@
     }
   ],
   "board": [
-    {
-      "name": "Dave Calhoun",
-      "role": "Board Member"
-    },
-    {
-      "name": "Ron Williams",
-      "role": "Board Member"
-    },
-    {
-      "name": "Larry Kellner",
-      "role": "Board Member"
-    },
-    {
-      "name": "John M. Richardson",
-      "role": "Board Member"
-    },
-    {
-      "name": "Edmund Giambastiani",
-      "role": "Board Member"
-    },
     {
       "name": "Dave Gitlin",
       "role": "Board Member"
@@ -69,6 +49,26 @@
     {
       "name": "Lynn Good",
       "role": "Board Member"
+    },
+    {
+      "name": "Dave Calhoun",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ron Williams",
+      "role": "Board Member"
+    },
+    {
+      "name": "Larry Kellner",
+      "role": "Board Member"
+    },
+    {
+      "name": "John M. Richardson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Edmund Giambastiani",
+      "role": "Board Member"
     }
   ],
   "founders": [
@@ -77,18 +77,6 @@
     }
   ],
   "products": [
-    {
-      "name": "Boeing C-17 Globemaster III"
-    },
-    {
-      "name": "McDonnell Douglas F-15 Eagle"
-    },
-    {
-      "name": "Boeing CH-47 Chinook"
-    },
-    {
-      "name": "Hughes AH-64 Apache"
-    },
     {
       "name": "McDonnell Douglas F/A-18 Hornet"
     },
@@ -102,6 +90,18 @@
       "name": "Boeing 720"
     },
     {
+      "name": "Boeing C-17 Globemaster III"
+    },
+    {
+      "name": "Boeing CH-47 Chinook"
+    },
+    {
+      "name": "Hughes AH-64 Apache"
+    },
+    {
+      "name": "McDonnell Douglas F-15 Eagle"
+    },
+    {
       "name": "Boeing 787 Dreamliner"
     },
     {
@@ -111,13 +111,13 @@
       "name": "Boeing 767"
     },
     {
+      "name": "Boeing 757"
+    },
+    {
       "name": "Boeing 727"
     },
     {
       "name": "Boeing 737"
-    },
-    {
-      "name": "Boeing 757"
     },
     {
       "name": "Boeing 717"

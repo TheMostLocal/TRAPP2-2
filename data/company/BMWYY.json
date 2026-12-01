@@ -1,7 +1,7 @@
 {
   "ticker": "BMWYY",
   "qid": "Q26678",
-  "fetchedAt": "2026-10-04T21:35:29.156918Z",
+  "fetchedAt": "2026-12-01T19:42:19.368524Z",
   "source": "wikidata",
   "name": "BMW",
   "description": "German automobile manufacturer, and conglomerate",
@@ -33,9 +33,6 @@
   ],
   "founders": [
     {
-      "name": "Franz Josef Popp"
-    },
-    {
       "name": "Camillo Castiglioni"
     },
     {
@@ -43,6 +40,9 @@
     },
     {
       "name": "Gustav Otto"
+    },
+    {
+      "name": "Franz Josef Popp"
     }
   ],
   "products": [
@@ -50,10 +50,10 @@
       "name": "electric car"
     },
     {
-      "name": "car"
+      "name": "motorcycle"
     },
     {
-      "name": "motorcycle"
+      "name": "car"
     }
   ],
   "countries": []

@@ -1,7 +1,7 @@
 {
   "ticker": "CPB",
   "qid": "Q2628754",
-  "fetchedAt": "2026-10-04T22:07:36.057730Z",
+  "fetchedAt": "2026-12-01T20:16:33.194366Z",
   "source": "wikidata",
   "name": "Corporation for Public Broadcasting",
   "description": "non-profit corporation created by an act of the United States Congress and funded by the United States federal government to promote public broadcasting",
@@ -9,7 +9,7 @@
   "isin": null,
   "inception": "1967-11-07",
   "employees": 100,
-  "industry": "radio industry",
+  "industry": "television",
   "headquarters": "Washington, D.C.",
   "executives": [],
   "board": [],

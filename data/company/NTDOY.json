@@ -1,7 +1,7 @@
 {
   "ticker": "NTDOY",
   "qid": "Q8093",
-  "fetchedAt": "2026-10-04T22:06:44.454347Z",
+  "fetchedAt": "2026-12-01T20:15:41.167577Z",
   "source": "wikidata",
   "name": "Nintendo",
   "description": "Japanese multinational video game and consumer electronics company",
@@ -25,10 +25,10 @@
   ],
   "products": [
     {
-      "name": "software"
+      "name": "video game console"
     },
     {
-      "name": "video game console"
+      "name": "software"
     },
     {
       "name": "video game"

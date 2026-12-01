@@ -1,7 +1,7 @@
 {
   "ticker": "BHP",
   "qid": "Q625713",
-  "fetchedAt": "2026-10-04T21:35:16.318025Z",
+  "fetchedAt": "2026-12-01T19:42:04.748425Z",
   "source": "wikidata",
   "name": "BHP Group",
   "description": "Australian multinational mining and metals company",
@@ -9,7 +9,7 @@
   "isin": "AU000000BHP4",
   "inception": "2001-01-01",
   "employees": 47044,
-  "industry": "mining industry",
+  "industry": "mining",
   "headquarters": "Melbourne",
   "executives": [
     {

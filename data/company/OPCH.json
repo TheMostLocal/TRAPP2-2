@@ -1,7 +1,19 @@
 {
   "ticker": "OPCH",
-  "fetchedAt": "2026-10-04T22:01:36.108056Z",
+  "qid": "Q141773341",
+  "fetchedAt": "2026-12-01T20:09:24.838879Z",
   "source": "wikidata",
-  "_noEntity": true,
-  "name": null
+  "name": "Option Care Health, Inc.",
+  "description": "American home infusion and home care services company",
+  "website": null,
+  "isin": "US68404L2016",
+  "inception": null,
+  "employees": null,
+  "industry": "health care industry",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
 }

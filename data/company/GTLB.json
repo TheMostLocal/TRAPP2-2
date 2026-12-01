@@ -1,10 +1,10 @@
 {
   "ticker": "GTLB",
   "qid": "Q55589254",
-  "fetchedAt": "2026-10-04T22:02:04.356911Z",
+  "fetchedAt": "2026-12-01T20:09:50.343724Z",
   "source": "wikidata",
   "name": "GitLab Inc.",
-  "description": "company that operates Gitlab.com and contributes to Gitlab open source software",
+  "description": "enterprise that operates Gitlab.com and contributes to open source software GitLab",
   "website": "https://about.gitlab.com/company/",
   "isin": "US37637K1088",
   "inception": "2011-01-01",
@@ -18,6 +18,10 @@
       "name": "Dmitriy Zaporozhets"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "name": "GitLab"
+    }
+  ],
   "countries": []
 }

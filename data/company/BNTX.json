@@ -1,7 +1,7 @@
 {
   "ticker": "BNTX",
   "qid": "Q30256699",
-  "fetchedAt": "2026-10-04T21:59:55.035728Z",
+  "fetchedAt": "2026-12-01T20:07:47.416002Z",
   "source": "wikidata",
   "name": "BioNTech",
   "description": "Biotechnology company from Germany",
@@ -43,10 +43,10 @@
       "name": "COVID-19 vaccine"
     },
     {
-      "name": "vaccine"
+      "name": "medication"
     },
     {
-      "name": "medication"
+      "name": "vaccine"
     }
   ],
   "countries": []

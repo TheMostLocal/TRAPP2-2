@@ -1,7 +1,7 @@
 {
   "ticker": "ETSY",
   "qid": "Q1353939",
-  "fetchedAt": "2026-10-04T21:49:43.097851Z",
+  "fetchedAt": "2026-12-01T19:57:18.561907Z",
   "source": "wikidata",
   "name": "Q1353939",
   "description": "American e-commerce company",
@@ -10,7 +10,7 @@
   "inception": "2005-06-18",
   "employees": null,
   "industry": "e-commerce",
-  "headquarters": "Dumbo",
+  "headquarters": "Brooklyn",
   "executives": [
     {
       "name": "Kruti Patel Goyal",
@@ -22,7 +22,11 @@
     }
   ],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Jared S Tarbell"
+    }
+  ],
   "products": [],
   "countries": []
 }
