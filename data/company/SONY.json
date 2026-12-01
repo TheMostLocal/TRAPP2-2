@@ -1,7 +1,7 @@
 {
   "ticker": "SONY",
   "qid": "Q41187",
-  "fetchedAt": "2026-10-04T22:02:50.885255Z",
+  "fetchedAt": "2026-12-01T20:10:39.657662Z",
   "source": "wikidata",
   "name": "Sony Group",
   "description": "Japanese multinational conglomerate corporation",
@@ -43,13 +43,13 @@
       "name": "photocopier"
     },
     {
+      "name": "software"
+    },
+    {
       "name": "video game"
     },
     {
       "name": "semiconductor"
-    },
-    {
-      "name": "software"
     },
     {
       "name": "computer hardware"

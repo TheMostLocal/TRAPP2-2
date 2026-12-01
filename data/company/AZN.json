@@ -1,7 +1,7 @@
 {
   "ticker": "AZN",
   "qid": "Q731938",
-  "fetchedAt": "2026-10-04T21:40:40.814537Z",
+  "fetchedAt": "2026-12-01T19:48:02.025957Z",
   "source": "wikidata",
   "name": "AstraZeneca",
   "description": "British-Swedish pharmaceutical company",
@@ -31,6 +31,10 @@
       "role": "Board Member"
     },
     {
+      "name": "Tony Mok",
+      "role": "Board Member"
+    },
+    {
       "name": "Pascal Soriot",
       "role": "Board Member"
     },
@@ -48,10 +52,6 @@
     },
     {
       "name": "Leif Johansson",
-      "role": "Board Member"
-    },
-    {
-      "name": "Tony Mok",
       "role": "Board Member"
     }
   ],

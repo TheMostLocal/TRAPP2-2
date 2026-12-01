@@ -1,7 +1,7 @@
 {
   "ticker": "ATI",
   "qid": "Q213849",
-  "fetchedAt": "2026-10-04T21:46:50.097759Z",
+  "fetchedAt": "2026-12-01T19:53:54.068876Z",
   "source": "wikidata",
   "name": "ATI Technologies",
   "description": "Canadian technology corporation",
@@ -20,10 +20,10 @@
   ],
   "products": [
     {
-      "name": "computer hardware"
+      "name": "semiconductor"
     },
     {
-      "name": "semiconductor"
+      "name": "computer hardware"
     }
   ],
   "countries": []

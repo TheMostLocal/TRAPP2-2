@@ -1,7 +1,7 @@
 {
   "ticker": "CHPT",
   "qid": "Q5176149",
-  "fetchedAt": "2026-10-04T22:07:23.720022Z",
+  "fetchedAt": "2026-12-01T20:16:19.307873Z",
   "source": "wikidata",
   "name": "ChargePoint",
   "description": "electric vehicle infrastructure company",
@@ -27,43 +27,43 @@
       "name": "Puerto Rico"
     },
     {
-      "name": "France"
-    },
-    {
       "name": "Germany"
     },
     {
-      "name": "Netherlands"
+      "name": "France"
     },
     {
       "name": "Mexico"
     },
     {
-      "name": "Switzerland"
+      "name": "Netherlands"
     },
     {
       "name": "Austria"
     },
     {
-      "name": "United States"
+      "name": "Spain"
     },
     {
-      "name": "Sweden"
+      "name": "Switzerland"
     },
     {
       "name": "Italy"
     },
     {
-      "name": "Spain"
+      "name": "Sweden"
     },
     {
       "name": "Belgium"
     },
     {
-      "name": "Northern Ireland"
+      "name": "United States"
     },
     {
       "name": "Ireland"
+    },
+    {
+      "name": "Northern Ireland"
     },
     {
       "name": "Wales"

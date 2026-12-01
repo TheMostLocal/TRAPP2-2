@@ -1,7 +1,7 @@
 {
   "ticker": "X",
   "qid": "Q72539",
-  "fetchedAt": "2026-10-04T21:36:21.542760Z",
+  "fetchedAt": "2026-12-01T19:43:31.686777Z",
   "source": "wikidata",
   "name": "U.S. Steel",
   "description": "US steel-producing company",
@@ -41,13 +41,13 @@
   ],
   "founders": [
     {
+      "name": "Elbert Henry Gary"
+    },
+    {
       "name": "Andrew Carnegie"
     },
     {
       "name": "J. P. Morgan"
-    },
-    {
-      "name": "Elbert Henry Gary"
     },
     {
       "name": "William H. Moore"

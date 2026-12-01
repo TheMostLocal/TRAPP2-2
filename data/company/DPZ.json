@@ -1,13 +1,13 @@
 {
   "ticker": "DPZ",
   "qid": "Q839466",
-  "fetchedAt": "2026-10-04T21:45:24.984921Z",
+  "fetchedAt": "2026-12-01T19:52:28.432465Z",
   "source": "wikidata",
   "name": "Domino's Pizza",
   "description": "American pizza restaurant chain",
   "website": "https://www.dominos.com/",
   "isin": "US25754A2015",
-  "inception": "1960-06-10",
+  "inception": "1960-01-01",
   "employees": null,
   "industry": "restaurant",
   "headquarters": "Domino's Farms",
@@ -20,9 +20,16 @@
   "board": [],
   "founders": [
     {
+      "name": "James Monaghan"
+    },
+    {
       "name": "Tom Monaghan"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "name": "pizza"
+    }
+  ],
   "countries": []
 }

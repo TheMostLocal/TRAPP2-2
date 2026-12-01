@@ -1,7 +1,7 @@
 {
   "ticker": "CHKP",
   "qid": "Q176587",
-  "fetchedAt": "2026-10-04T22:05:13.493043Z",
+  "fetchedAt": "2026-12-01T20:13:18.299408Z",
   "source": "wikidata",
   "name": "Check Point",
   "description": "Israeli security company",
@@ -26,10 +26,10 @@
   ],
   "products": [
     {
-      "name": "networking hardware"
+      "name": "software"
     },
     {
-      "name": "software"
+      "name": "networking hardware"
     }
   ],
   "countries": []

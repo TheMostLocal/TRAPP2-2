@@ -1,7 +1,7 @@
 {
   "ticker": "LEN",
   "qid": "Q14799",
-  "fetchedAt": "2026-10-04T21:56:56.223633Z",
+  "fetchedAt": "2026-12-01T20:04:40.496842Z",
   "source": "wikidata",
   "name": "Lenovo",
   "description": "Chinese multinational technology company established in 1984",
@@ -25,16 +25,13 @@
   ],
   "products": [
     {
-      "name": "peripheral"
-    },
-    {
       "name": "consumer electronics"
     },
     {
       "name": "netbook"
     },
     {
-      "name": "computer storage media"
+      "name": "peripheral"
     },
     {
       "name": "tablet computer"
@@ -43,34 +40,37 @@
       "name": "image scanner"
     },
     {
-      "name": "software"
+      "name": "computer storage media"
     },
     {
       "name": "desktop computer"
     },
     {
-      "name": "laptop"
-    },
-    {
-      "name": "television set"
-    },
-    {
       "name": "server"
-    },
-    {
-      "name": "computer hardware"
     },
     {
       "name": "smartphone"
     },
     {
-      "name": "computer"
+      "name": "television set"
+    },
+    {
+      "name": "software"
+    },
+    {
+      "name": "computer hardware"
     },
     {
       "name": "television"
     },
     {
+      "name": "laptop"
+    },
+    {
       "name": "printer"
+    },
+    {
+      "name": "computer"
     }
   ],
   "countries": []

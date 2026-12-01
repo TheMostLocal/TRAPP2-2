@@ -1,26 +1,19 @@
 {
   "ticker": "KBH",
-  "qid": "Q6326486",
-  "fetchedAt": "2026-10-04T21:57:52.249864Z",
+  "qid": "Q112020344",
+  "fetchedAt": "2026-12-01T20:05:30.776553Z",
   "source": "wikidata",
-  "name": "KB Home",
-  "description": "American home builder",
-  "website": "http://www.kbhome.com/",
-  "isin": "US48666K1097",
-  "inception": "1957-01-01",
+  "name": "Kite Buen Hombre",
+  "description": "kitesurfing school, kite hotels and tour operator in Buen Hombre and Cabarete, Dominican Republic",
+  "website": "https://www.kitebuenhombre.com",
+  "isin": null,
+  "inception": "2013-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Westwood",
+  "industry": "tourism",
+  "headquarters": null,
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Donald Bruce Kaufman"
-    },
-    {
-      "name": "Eli Broad"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

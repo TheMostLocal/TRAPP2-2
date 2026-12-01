@@ -1,7 +1,7 @@
 {
   "ticker": "PPC",
   "qid": "Q19876921",
-  "fetchedAt": "2026-10-04T21:42:56.225165Z",
+  "fetchedAt": "2026-12-01T19:51:09.982703Z",
   "source": "wikidata",
   "name": "Peet",
   "description": "Australian real estate development company",
@@ -9,7 +9,7 @@
   "isin": null,
   "inception": "1895-01-01",
   "employees": null,
-  "industry": "Real Estate Company",
+  "industry": "real estate company",
   "headquarters": "Perth",
   "executives": [],
   "board": [],
