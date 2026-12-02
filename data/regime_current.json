@@ -4,8 +4,8 @@
   "confidence": 0.981,
   "scores": {
     "macro": 0.13,
-    "liquidity": -0.215,
-    "volatility": 0.435,
+    "liquidity": -0.187,
+    "volatility": 0.007,
     "valuation": -0.216,
     "trend": 0.336,
     "breadth": 0.636,
@@ -26,9 +26,9 @@
     "expansion": 0.1337,
     "risk_on_melt_up": 0.0093,
     "inflation_shock": 0.0643,
-    "recession_fear": 0.0166,
+    "recession_fear": 0.0165,
     "risk_off": 0.1252,
-    "neutral": 0.651
+    "neutral": 0.6509
   },
   "drivers": [
     {
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-02T16:35:10+00:00",
+  "computed_at": "2026-12-02T16:50:09+00:00",
   "inputs_complete": true
 }
