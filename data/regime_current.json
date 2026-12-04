@@ -3,13 +3,13 @@
   "regime": "neutral",
   "confidence": 0.981,
   "scores": {
-    "macro": 0.14,
-    "liquidity": -0.136,
-    "volatility": 0.27,
-    "valuation": -0.227,
-    "trend": 0.319,
+    "macro": 0.169,
+    "liquidity": -0.164,
+    "volatility": 0.207,
+    "valuation": -0.226,
+    "trend": 0.308,
     "breadth": 0.636,
-    "commodity": -0.148,
+    "commodity": -0.214,
     "crypto": -0.76
   },
   "signal_confidences": {
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1848,
-    "risk_on_melt_up": 0.0167,
-    "inflation_shock": 0.0465,
-    "recession_fear": 0.0088,
-    "risk_off": 0.0802,
-    "neutral": 0.6631
+    "expansion": 0.1638,
+    "risk_on_melt_up": 0.0137,
+    "inflation_shock": 0.045,
+    "recession_fear": 0.0112,
+    "risk_off": 0.0968,
+    "neutral": 0.6695
   },
   "drivers": [
     {
@@ -47,15 +47,15 @@
     },
     {
       "signal": "trend",
-      "score": 0.319,
+      "score": 0.308,
       "confidence": 1.0,
-      "weight": 0.319,
+      "weight": 0.308,
       "direction": "bullish"
     }
   ],
   "signal_notes": {
     "macro": {
-      "avg_1m_sector_return": 0.0006,
+      "avg_1m_sector_return": 0.003,
       "n_sectors": 11,
       "indpro_yoy": 0.0166
     },
@@ -63,23 +63,23 @@
       "t10y2y": 0.21,
       "hy_spread": 3.48,
       "hy_spread_z": 1.3,
-      "hyg_minus_lqd_1m": 0.0004
+      "hyg_minus_lqd_1m": -0.0012
     },
     "volatility": {
       "vix_level": 18.38,
-      "vix9d_over_vix": 0.9663
+      "vix9d_over_vix": 0.9788
     },
     "valuation": {
-      "spy_pe": 23.52,
+      "spy_pe": 23.51,
       "earnings_yield": 0.0425,
       "real_10y": 0.0098,
       "fed_model_spread": 0.0327
     },
     "trend": {
-      "spy_price": 738.86,
-      "sma50": 755.25,
-      "sma200": 734.17,
-      "pct_above_200dma": 0.0064
+      "spy_price": 739.18,
+      "sma50": 754.68,
+      "sma200": 734.43,
+      "pct_above_200dma": 0.0065
     },
     "breadth": {
       "pct_sectors_above_50dma": 0.818,
@@ -87,10 +87,10 @@
       "n_total": 11
     },
     "commodity": {
-      "copper_60d_return": -0.1317,
-      "oil_60d_return": -0.0434,
-      "gold_oil_ratio": 42.111,
-      "gold_oil_zscore": -1.03,
+      "copper_60d_return": -0.1248,
+      "oil_60d_return": -0.0743,
+      "gold_oil_ratio": 44.579,
+      "gold_oil_zscore": -0.836,
       "n_components": 3
     },
     "crypto": {
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-04T00:05:06+00:00",
+  "computed_at": "2026-12-04T00:59:31+00:00",
   "inputs_complete": true
 }
