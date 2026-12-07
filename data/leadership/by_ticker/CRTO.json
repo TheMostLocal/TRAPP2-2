@@ -1,5 +1,58 @@
 {
   "ticker": "CRTO",
-  "fetchedAt": "2026-11-30T15:40:53.164671Z",
-  "people": []
+  "fetchedAt": "2026-12-07T15:34:13.520458Z",
+  "people": [
+    {
+      "qid": "Q141875596",
+      "name": "Michael Komasinski",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q141875596",
+        "name": "Michael Komasinski",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "business executive"
+        ],
+        "education": [
+          "Indiana University Kelley School of Business",
+          "Vanderbilt University"
+        ],
+        "employers": [
+          {
+            "company": "Dentsu",
+            "start": "2023-07-01",
+            "end": "2025-02-01"
+          },
+          {
+            "company": "Criteo",
+            "start": "2025-02-15",
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q99646939",
+      "name": "Megan Clarken",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q99646939",
+        "name": "Megan Clarken",
+        "dateOfBirth": "1966-10-30",
+        "birthPlace": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Megan%20Clarken.jpg",
+        "occupations": [
+          "athletics competitor"
+        ],
+        "education": [],
+        "employers": [],
+        "positions": []
+      }
+    }
+  ]
 }

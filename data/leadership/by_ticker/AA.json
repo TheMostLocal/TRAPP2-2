@@ -1,6 +1,6 @@
 {
   "ticker": "AA",
-  "fetchedAt": "2026-11-30T15:40:53.147948Z",
+  "fetchedAt": "2026-12-07T15:34:13.503313Z",
   "people": [
     {
       "qid": "Q29152660",
@@ -105,8 +105,8 @@
         "birthPlace": "Copenhagen",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Connie%20Hedegaard%20by%20Christian%20Ursilva.jpg",
         "occupations": [
-          "politician",
-          "journalist"
+          "journalist",
+          "politician"
         ],
         "education": [
           "University of Copenhagen"

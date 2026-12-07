@@ -5,13 +5,13 @@
   "birthPlace": "Boston",
   "image": null,
   "occupations": [
-    "lawyer",
     "business executive",
+    "lawyer",
     "entrepreneur"
   ],
   "education": [
-    "Harvard University",
     "Columbia Law School",
+    "Harvard University",
     "Brooks School"
   ],
   "employers": [],
