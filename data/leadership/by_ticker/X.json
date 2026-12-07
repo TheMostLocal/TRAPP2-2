@@ -1,6 +1,6 @@
 {
   "ticker": "X",
-  "fetchedAt": "2026-11-30T19:05:48.608958Z",
+  "fetchedAt": "2026-12-07T19:30:52.865964Z",
   "people": [
     {
       "qid": "Q55819254",
@@ -128,8 +128,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeh%20Johnson%20official%20DHS%20portrait.jpg",
         "occupations": [
-          "lawyer",
-          "politician"
+          "politician",
+          "lawyer"
         ],
         "education": [
           "Columbia Law School",

@@ -1,7 +1,34 @@
 {
   "ticker": "TM",
-  "fetchedAt": "2026-11-30T19:05:48.602490Z",
+  "fetchedAt": "2026-12-07T19:30:52.859612Z",
   "people": [
+    {
+      "qid": "Q108777264",
+      "name": "Kenta Kon",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q108777264",
+        "name": "Kenta Kon",
+        "dateOfBirth": "1968-08-02",
+        "birthPlace": "Niigata Prefecture",
+        "image": null,
+        "occupations": [
+          "businessperson"
+        ],
+        "education": [
+          "Tohoku University"
+        ],
+        "employers": [
+          {
+            "company": "Toyota",
+            "start": "1991-01-01",
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
     {
       "qid": "Q418622",
       "name": "Akio Toyoda",
@@ -14,12 +41,12 @@
         "birthPlace": "Nagoya",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Akio%20Toyoda%20cropped%201%20Mark%20Templin%20and%20Akio%20Toyoda%2020110818%202.jpg",
         "occupations": [
+          "racing driver",
           "industrialist",
           "business executive",
           "field hockey player",
-          "entrepreneur",
           "racing automobile driver",
-          "racing driver"
+          "entrepreneur"
         ],
         "education": [
           "Aichi Ky\u014diku Daigaku. Fuzoku Nagoya Ch\u016bgakk\u014d",
@@ -55,8 +82,8 @@
         "birthPlace": "Washizu",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kiichiro%20Toyoda.jpg",
         "occupations": [
-          "entrepreneur",
-          "industrialist"
+          "industrialist",
+          "entrepreneur"
         ],
         "education": [
           "Tokyo Imperial University",
