@@ -1,0 +1,24 @@
+{
+  "qid": "Q108777264",
+  "name": "Kenta Kon",
+  "dateOfBirth": "1968-08-02",
+  "birthPlace": "Niigata Prefecture",
+  "image": null,
+  "occupations": [
+    "businessperson"
+  ],
+  "education": [
+    "Tohoku University"
+  ],
+  "employers": [
+    {
+      "company": "Toyota",
+      "start": "1991-01-01",
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "TM"
+  ]
+}

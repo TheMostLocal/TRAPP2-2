@@ -1,6 +1,6 @@
 {
   "ticker": "TW",
-  "fetchedAt": "2026-11-30T19:05:48.604147Z",
+  "fetchedAt": "2026-12-07T19:30:52.861161Z",
   "people": [
     {
       "qid": "Q7595870",
@@ -14,12 +14,12 @@
         "birthPlace": "Philadelphia",
         "image": null,
         "occupations": [
-          "business executive",
-          "executive producer"
+          "executive producer",
+          "business executive"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Friends' Central School"
+          "Friends' Central School",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []

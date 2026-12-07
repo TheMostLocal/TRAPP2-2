@@ -1,6 +1,6 @@
 {
   "ticker": "WMG",
-  "fetchedAt": "2026-11-30T19:05:48.608234Z",
+  "fetchedAt": "2026-12-07T19:30:52.865228Z",
   "people": [
     {
       "qid": "Q7608947",
@@ -36,16 +36,16 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "investment banker",
           "chief executive officer",
-          "entrepreneur",
-          "businessperson"
+          "investment banker",
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
-          "Harvard Business School",
-          "Phillips Exeter Academy",
           "Harvard College",
-          "Harvard University"
+          "Harvard University",
+          "Phillips Exeter Academy",
+          "Harvard Business School"
         ],
         "employers": [
           {

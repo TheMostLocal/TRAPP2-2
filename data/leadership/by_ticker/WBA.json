@@ -1,6 +1,6 @@
 {
   "ticker": "WBA",
-  "fetchedAt": "2026-11-30T19:05:48.607558Z",
+  "fetchedAt": "2026-12-07T19:30:52.864576Z",
   "people": [
     {
       "qid": "Q3497982",
@@ -14,10 +14,10 @@
         "birthPlace": "Pescara",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
+          "engineer",
           "entrepreneur",
           "chief executive officer",
-          "businessperson",
-          "engineer"
+          "businessperson"
         ],
         "education": [
           "Polytechnic University of Milan"
@@ -30,6 +30,128 @@
           }
         ],
         "positions": []
+      }
+    },
+    {
+      "qid": "Q5231666",
+      "name": "David Brailer",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q5231666",
+        "name": "David Brailer",
+        "dateOfBirth": "1959-07-16",
+        "birthPlace": "Kingwood",
+        "image": null,
+        "occupations": [
+          "economist"
+        ],
+        "education": [
+          "The Wharton School",
+          "West Virginia University",
+          "West Virginia University School of Medicine",
+          "University of Pennsylvania"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "National Coordinator for Health Information Technology",
+            "company": null,
+            "start": "2004-05-06",
+            "end": "2006-04-20"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q3497982",
+      "name": "Stefano Pessina",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q3497982",
+        "name": "Stefano Pessina",
+        "dateOfBirth": "1941-06-04",
+        "birthPlace": "Pescara",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
+        "occupations": [
+          "engineer",
+          "entrepreneur",
+          "chief executive officer",
+          "businessperson"
+        ],
+        "education": [
+          "Polytechnic University of Milan"
+        ],
+        "employers": [
+          {
+            "company": "Walgreens Boots Alliance",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q1355678",
+      "name": "Jim Skinner",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q1355678",
+        "name": "Jim Skinner",
+        "dateOfBirth": "1944-01-01",
+        "birthPlace": "Moline",
+        "image": null,
+        "occupations": [
+          "businessperson"
+        ],
+        "education": [
+          "Davenport West High School"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2004-01-01",
+            "end": "2012-06-01"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q259514",
+      "name": "Valerie Jarrett",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q259514",
+        "name": "Valerie Jarrett",
+        "dateOfBirth": "1956-11-14",
+        "birthPlace": "Shiraz",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Valerie%20Jarrett%20official%20portrait%20small.jpg",
+        "occupations": [
+          "politician",
+          "lawyer"
+        ],
+        "education": [
+          "Northfield Mount Hermon School",
+          "University of Chicago Laboratory Schools",
+          "University of Michigan Law School",
+          "University of Michigan",
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "Senior Advisor to the President of the United States",
+            "company": null,
+            "start": "2009-01-20",
+            "end": "2017-01-20"
+          }
+        ]
       }
     },
     {
@@ -233,9 +355,9 @@
           "Spelman College",
           "Cass Technical High School",
           "Booth School of Business",
-          "University of Pennsylvania",
           "Stanford Law School",
-          "University of Chicago"
+          "University of Chicago",
+          "University of Pennsylvania"
         ],
         "employers": [
           {
@@ -273,128 +395,6 @@
         ],
         "employers": [],
         "positions": []
-      }
-    },
-    {
-      "qid": "Q5231666",
-      "name": "David Brailer",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q5231666",
-        "name": "David Brailer",
-        "dateOfBirth": "1959-07-16",
-        "birthPlace": "Kingwood",
-        "image": null,
-        "occupations": [
-          "economist"
-        ],
-        "education": [
-          "The Wharton School",
-          "West Virginia University",
-          "West Virginia University School of Medicine",
-          "University of Pennsylvania"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "National Coordinator for Health Information Technology",
-            "company": null,
-            "start": "2004-05-06",
-            "end": "2006-04-20"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q3497982",
-      "name": "Stefano Pessina",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q3497982",
-        "name": "Stefano Pessina",
-        "dateOfBirth": "1941-06-04",
-        "birthPlace": "Pescara",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
-        "occupations": [
-          "entrepreneur",
-          "chief executive officer",
-          "businessperson",
-          "engineer"
-        ],
-        "education": [
-          "Polytechnic University of Milan"
-        ],
-        "employers": [
-          {
-            "company": "Walgreens Boots Alliance",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q1355678",
-      "name": "Jim Skinner",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q1355678",
-        "name": "Jim Skinner",
-        "dateOfBirth": "1944-01-01",
-        "birthPlace": "Moline",
-        "image": null,
-        "occupations": [
-          "businessperson"
-        ],
-        "education": [
-          "Davenport West High School"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2004-01-01",
-            "end": "2012-06-01"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q259514",
-      "name": "Valerie Jarrett",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q259514",
-        "name": "Valerie Jarrett",
-        "dateOfBirth": "1956-11-14",
-        "birthPlace": "Shiraz",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Valerie%20Jarrett%20official%20portrait%20small.jpg",
-        "occupations": [
-          "politician",
-          "lawyer"
-        ],
-        "education": [
-          "Northfield Mount Hermon School",
-          "University of Chicago Laboratory Schools",
-          "University of Michigan Law School",
-          "University of Michigan",
-          "Stanford University"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "Senior Advisor to the President of the United States",
-            "company": null,
-            "start": "2009-01-20",
-            "end": "2017-01-20"
-          }
-        ]
       }
     }
   ]
