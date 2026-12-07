@@ -1,6 +1,6 @@
 {
   "ticker": "AZN",
-  "fetchedAt": "2026-11-30T15:40:53.153984Z",
+  "fetchedAt": "2026-12-07T15:34:13.509271Z",
   "people": [
     {
       "qid": "Q7141722",
@@ -14,8 +14,8 @@
         "birthPlace": "Paris",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pascal%20Soriot%202025.jpg",
         "occupations": [
-          "veterinarian",
-          "entrepreneur"
+          "entrepreneur",
+          "veterinarian"
         ],
         "education": [
           "HEC Paris",
@@ -97,8 +97,8 @@
         "birthPlace": "Bristol",
         "image": null,
         "occupations": [
-          "singer-songwriter",
-          "geneticist"
+          "geneticist",
+          "singer-songwriter"
         ],
         "education": [
           "University of Oxford",
@@ -149,6 +149,31 @@
       }
     },
     {
+      "qid": "Q61820649",
+      "name": "Tony Mok",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q61820649",
+        "name": "Tony Mok",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "researcher"
+        ],
+        "education": [],
+        "employers": [
+          {
+            "company": "The Chinese University of Hong Kong",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
       "qid": "Q7141722",
       "name": "Pascal Soriot",
       "role_at_company": "Board Member",
@@ -160,8 +185,8 @@
         "birthPlace": "Paris",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pascal%20Soriot%202025.jpg",
         "occupations": [
-          "veterinarian",
-          "entrepreneur"
+          "entrepreneur",
+          "veterinarian"
         ],
         "education": [
           "HEC Paris",
@@ -218,9 +243,9 @@
         "birthPlace": "Dieuze",
         "image": null,
         "occupations": [
-          "biologist",
           "researcher",
-          "physician"
+          "physician",
+          "biologist"
         ],
         "education": [
           "\u00c9cole normale sup\u00e9rieure Paris-Saclay"
@@ -260,8 +285,8 @@
         "birthPlace": "Stockholm",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Recebe%20em%20audi%C3%AAncia%20o%20presidente%20do%20Conselho%20Administrativo%20do%20Shandinaviska%20Enskilda%20Banken%2C%20Electrolux%20e%20SAAB%20-%20Sistemas%20de%20Defesa%20Aeroespacial%2C%20Marcus%20Wallenberg.%20%2816794468978%29%20%28cropped%29.jpg",
         "occupations": [
-          "banker",
-          "entrepreneur"
+          "entrepreneur",
+          "banker"
         ],
         "education": [
           "Walsh School of Foreign Service"
@@ -363,31 +388,6 @@
             "end": "2018-01-01"
           }
         ]
-      }
-    },
-    {
-      "qid": "Q61820649",
-      "name": "Tony Mok",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q61820649",
-        "name": "Tony Mok",
-        "dateOfBirth": null,
-        "birthPlace": null,
-        "image": null,
-        "occupations": [
-          "researcher"
-        ],
-        "education": [],
-        "employers": [
-          {
-            "company": "The Chinese University of Hong Kong",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": []
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "ticker": "DAN",
-  "fetchedAt": "2026-11-30T15:40:53.166543Z",
+  "fetchedAt": "2026-12-07T15:34:13.522529Z",
   "people": [
     {
       "qid": "Q62660539",
@@ -163,12 +163,12 @@
         "qid": "Q26836942",
         "name": "Eva Berneke",
         "dateOfBirth": "1969-04-22",
-        "birthPlace": null,
+        "birthPlace": "Copenhagen",
         "image": null,
         "occupations": [
+          "businessperson",
           "manager",
-          "engineer",
-          "businessperson"
+          "engineer"
         ],
         "education": [
           "Technical University of Denmark",
@@ -215,8 +215,8 @@
         "birthPlace": "Copenhagen",
         "image": null,
         "occupations": [
-          "mathematician",
-          "university teacher"
+          "university teacher",
+          "mathematician"
         ],
         "education": [
           "University of Pennsylvania"
@@ -254,8 +254,8 @@
           "chemist",
           "inventor",
           "physicist",
-          "engineer",
-          "pharmacist"
+          "pharmacist",
+          "engineer"
         ],
         "education": [
           "University of Copenhagen",

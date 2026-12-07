@@ -1,6 +1,6 @@
 {
   "ticker": "DASTY",
-  "fetchedAt": "2026-11-30T15:40:53.166971Z",
+  "fetchedAt": "2026-12-07T15:34:13.522956Z",
   "people": [
     {
       "qid": "Q115735422",
@@ -46,8 +46,8 @@
         "birthPlace": "Brittany",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20Charl%C3%A8s%20Portrait.jpg",
         "occupations": [
-          "engineer",
-          "businessperson"
+          "businessperson",
+          "engineer"
         ],
         "education": [
           "Institut sup\u00e9rieur de m\u00e9canique de Paris",
@@ -99,9 +99,9 @@
         "birthPlace": "Chandigarh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Soumitra%20Dutta%20-%20World%20Economic%20Forum%20on%20East%20Asia%202011.jpg",
         "occupations": [
+          "academic",
           "university teacher",
           "business manager",
-          "academic",
           "computer scientist"
         ],
         "education": [
@@ -129,9 +129,9 @@
         "birthPlace": "Dieuze",
         "image": null,
         "occupations": [
-          "biologist",
           "researcher",
-          "physician"
+          "physician",
+          "biologist"
         ],
         "education": [
           "\u00c9cole normale sup\u00e9rieure Paris-Saclay"
@@ -209,8 +209,8 @@
         "birthPlace": "Brittany",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20Charl%C3%A8s%20Portrait.jpg",
         "occupations": [
-          "engineer",
-          "businessperson"
+          "businessperson",
+          "engineer"
         ],
         "education": [
           "Institut sup\u00e9rieur de m\u00e9canique de Paris",

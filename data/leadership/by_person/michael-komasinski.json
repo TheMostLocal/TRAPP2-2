@@ -1,0 +1,30 @@
+{
+  "qid": "Q141875596",
+  "name": "Michael Komasinski",
+  "dateOfBirth": null,
+  "birthPlace": null,
+  "image": null,
+  "occupations": [
+    "business executive"
+  ],
+  "education": [
+    "Indiana University Kelley School of Business",
+    "Vanderbilt University"
+  ],
+  "employers": [
+    {
+      "company": "Dentsu",
+      "start": "2023-07-01",
+      "end": "2025-02-01"
+    },
+    {
+      "company": "Criteo",
+      "start": "2025-02-15",
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "CRTO"
+  ]
+}

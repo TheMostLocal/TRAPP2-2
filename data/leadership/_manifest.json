@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T19:05:48.626411Z",
-  "totalPeople": 276,
-  "totalTickers": 80,
-  "lastRangeFilter": "N-Z",
-  "thisRunPeople": 76,
-  "thisRunTickers": 93,
+  "generatedAt": "2026-12-07T15:34:13.560378Z",
+  "totalPeople": 259,
+  "totalTickers": 78,
+  "lastRangeFilter": "A-G",
+  "thisRunPeople": 148,
+  "thisRunTickers": 97,
   "index": [
     {
       "qid": "Q5214311",
@@ -24,208 +24,6 @@
         "ACI"
       ],
       "positionsCount": 0,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q47168572",
-      "name": "Greg Abel",
-      "slug": "greg-abel",
-      "tickers": [
-        "BRK.A",
-        "BRK.A",
-        "BRK.B",
-        "BRK.B"
-      ],
-      "positionsCount": 2,
-      "employersCount": 2
-    },
-    {
-      "qid": "Q4079744",
-      "name": "Howard Graham Buffett",
-      "slug": "howard-graham-buffett",
-      "tickers": [
-        "BRK.A",
-        "BRK.A",
-        "BRK.B",
-        "BRK.B"
-      ],
-      "positionsCount": 2,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q107933095",
-      "name": "Meryl B. Witmer",
-      "slug": "meryl-b-witmer",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q47213",
-      "name": "Warren Buffett",
-      "slug": "warren-buffett",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q107916597",
-      "name": "Charlotte M. Guyman",
-      "slug": "charlotte-m-guyman",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q7966092",
-      "name": "Walter Scott Jr.",
-      "slug": "walter-scott-jr",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q7647752",
-      "name": "Susan Decker",
-      "slug": "susan-decker",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 2,
-      "employersCount": 1
-    },
-    {
-      "qid": "Q7647504",
-      "name": "Susan Alice Buffett",
-      "slug": "susan-alice-buffett",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q7365155",
-      "name": "Ronald Olson",
-      "slug": "ronald-olson",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q3498872",
-      "name": "Steve Burke",
-      "slug": "steve-burke",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 2,
-      "employersCount": 1
-    },
-    {
-      "qid": "Q918630",
-      "name": "Charlie Munger",
-      "slug": "charlie-munger",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 2,
-      "employersCount": 1
-    },
-    {
-      "qid": "Q516550",
-      "name": "Kenneth Chenault",
-      "slug": "kenneth-chenault",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 3,
-      "employersCount": 3
-    },
-    {
-      "qid": "Q5234268",
-      "name": "David Gottesman",
-      "slug": "david-gottesman",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q3532722",
-      "name": "Ajit Jain",
-      "slug": "ajit-jain",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 1
-    },
-    {
-      "qid": "Q3525537",
-      "name": "Thomas Murphy",
-      "slug": "thomas-murphy",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q124988745",
-      "name": "Wallace R. Weitz",
-      "slug": "wallace-r-weitz",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q124988340",
-      "name": "Thomas S. Murphy, Jr.",
-      "slug": "thomas-s-murphy-jr",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q114351258",
-      "name": "Chris Davis",
-      "slug": "chris-davis",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ],
-      "positionsCount": 1,
       "employersCount": 0
     },
     {
@@ -564,7 +362,7 @@
       "name": "Inderpal Bhandari",
       "slug": "inderpal-bhandari",
       "tickers": [
-        "WBA"
+        "AES"
       ],
       "positionsCount": 1,
       "employersCount": 2
@@ -2181,26 +1979,6 @@
       "employersCount": 0
     },
     {
-      "qid": "Q6195201",
-      "name": "Jim Giannopulos",
-      "slug": "jim-giannopulos",
-      "tickers": [
-        "PARA"
-      ],
-      "positionsCount": 0,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q361208",
-      "name": "Adolph Zukor",
-      "slug": "adolph-zukor",
-      "tickers": [
-        "PARA"
-      ],
-      "positionsCount": 0,
-      "employersCount": 3
-    },
-    {
       "qid": "Q113997343",
       "name": "Sumedh Thakar",
       "slug": "sumedh-thakar",
@@ -2815,6 +2593,37 @@
       ],
       "positionsCount": 3,
       "employersCount": 8
+    },
+    {
+      "qid": "Q141875596",
+      "name": "Michael Komasinski",
+      "slug": "michael-komasinski",
+      "tickers": [
+        "CRTO"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q99646939",
+      "name": "Megan Clarken",
+      "slug": "megan-clarken",
+      "tickers": [
+        "CRTO"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q141862625",
+      "name": "Jared S Tarbell",
+      "slug": "jared-s-tarbell",
+      "tickers": [
+        "ETSY"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
     }
-  ]
+  ],
+  "prunedAt": "2026-12-07T15:34:13.568204Z"
 }
