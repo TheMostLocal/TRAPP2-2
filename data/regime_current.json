@@ -6,7 +6,7 @@
     "macro": 0.222,
     "liquidity": -0.202,
     "volatility": -0.414,
-    "valuation": -0.079,
+    "valuation": -0.08,
     "trend": 0.159,
     "breadth": 0.455,
     "commodity": -0.314,
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-09T17:35:06+00:00",
+  "computed_at": "2026-12-09T17:50:07+00:00",
   "inputs_complete": true
 }
