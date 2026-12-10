@@ -66,14 +66,14 @@
       "hyg_minus_lqd_1m": -0.0054
     },
     "volatility": {
-      "vix_level": 21.83,
-      "vix9d_over_vix": 0.9936
+      "vix_level": 20.73,
+      "vix9d_over_vix": 1.0463
     },
     "valuation": {
       "spy_pe": 21.58,
       "earnings_yield": 0.0463,
-      "real_10y": 0.0093,
-      "fed_model_spread": 0.037
+      "real_10y": 0.0128,
+      "fed_model_spread": 0.0335
     },
     "trend": {
       "spy_price": 724.75,
