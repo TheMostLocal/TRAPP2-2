@@ -1,6 +1,6 @@
 {
   "ticker": "APO",
-  "fetchedAt": "2026-12-07T15:34:13.507922Z",
+  "fetchedAt": "2026-12-14T21:04:14.839386Z",
   "people": [
     {
       "qid": "Q16194777",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "John F. Kennedy High School",
@@ -57,14 +57,14 @@
         "occupations": [
           "art collector",
           "investment banker",
-          "financier",
           "investor",
+          "financier",
           "businessperson"
         ],
         "education": [
+          "Harvard Business School",
           "Van High School",
           "Ethical Culture Fieldston School",
-          "Harvard Business School",
           "Dartmouth College",
           "Harvard University"
         ],
@@ -114,8 +114,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "John F. Kennedy High School",
@@ -155,8 +155,8 @@
         "birthPlace": "Washington, D.C.",
         "image": null,
         "occupations": [
-          "financier",
           "businessperson",
+          "financier",
           "investment banker"
         ],
         "education": [
@@ -191,8 +191,8 @@
         "birthPlace": "Chevy Chase",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Harris%20WAS-NYG%20NOV2023%20%28cropped%29.jpg",
         "occupations": [
-          "investor",
           "economist",
+          "investor",
           "sports team owner"
         ],
         "education": [
@@ -239,14 +239,14 @@
         "occupations": [
           "art collector",
           "investment banker",
-          "financier",
           "investor",
+          "financier",
           "businessperson"
         ],
         "education": [
+          "Harvard Business School",
           "Van High School",
           "Ethical Culture Fieldston School",
-          "Harvard Business School",
           "Dartmouth College",
           "Harvard University"
         ],

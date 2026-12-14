@@ -1,6 +1,6 @@
 {
   "ticker": "BK",
-  "fetchedAt": "2026-12-07T15:34:13.511769Z",
+  "fetchedAt": "2026-12-14T21:04:14.842954Z",
   "people": [
     {
       "qid": "Q58214646",
@@ -14,9 +14,9 @@
         "birthPlace": "Amersfoort",
         "image": null,
         "occupations": [
-          "architect",
           "university teacher",
-          "dean"
+          "dean",
+          "architect"
         ],
         "education": [],
         "employers": [],

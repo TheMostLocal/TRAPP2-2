@@ -5,9 +5,9 @@
   "birthPlace": "Copenhagen",
   "image": null,
   "occupations": [
-    "businessperson",
     "manager",
-    "engineer"
+    "engineer",
+    "businessperson"
   ],
   "education": [
     "Technical University of Denmark",
