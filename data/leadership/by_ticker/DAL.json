@@ -1,6 +1,6 @@
 {
   "ticker": "DAL",
-  "fetchedAt": "2026-12-07T15:34:13.522267Z",
+  "fetchedAt": "2026-12-14T21:04:14.851587Z",
   "people": [
     {
       "qid": "Q32374551",
@@ -65,8 +65,8 @@
         ],
         "education": [
           "Columbia Law School",
-          "Harvard University",
-          "Brooks School"
+          "Brooks School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [

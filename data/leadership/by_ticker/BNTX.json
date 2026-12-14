@@ -1,6 +1,6 @@
 {
   "ticker": "BNTX",
-  "fetchedAt": "2026-12-07T15:34:13.512534Z",
+  "fetchedAt": "2026-12-14T21:04:14.843674Z",
   "people": [
     {
       "qid": "Q2505089",
@@ -14,15 +14,15 @@
         "birthPlace": "\u0130skenderun",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
+          "oncologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
           "immunologist",
-          "oncologist",
+          "researcher",
           "university teacher",
-          "physician",
+          "entrepreneur",
           "chief executive officer",
-          "entrepreneur"
+          "physician"
         ],
         "education": [
           "Erich Kastner Gymnasium"
@@ -67,13 +67,13 @@
         "birthPlace": "Siegen",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ozlem%20Tureci%20v1.jpg",
         "occupations": [
-          "immunologist",
           "academic",
           "board member",
+          "immunologist",
           "university teacher",
           "researcher",
-          "entrepreneur",
           "physician",
+          "entrepreneur",
           "Privatdozent"
         ],
         "education": [
@@ -115,15 +115,15 @@
         "birthPlace": "\u0130skenderun",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
+          "oncologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
           "immunologist",
-          "oncologist",
+          "researcher",
           "university teacher",
-          "physician",
+          "entrepreneur",
           "chief executive officer",
-          "entrepreneur"
+          "physician"
         ],
         "education": [
           "Erich Kastner Gymnasium"
@@ -168,13 +168,13 @@
         "birthPlace": "Siegen",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ozlem%20Tureci%20v1.jpg",
         "occupations": [
-          "immunologist",
           "academic",
           "board member",
+          "immunologist",
           "university teacher",
           "researcher",
-          "entrepreneur",
           "physician",
+          "entrepreneur",
           "Privatdozent"
         ],
         "education": [
@@ -216,15 +216,15 @@
         "birthPlace": "\u0130skenderun",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
+          "oncologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
           "immunologist",
-          "oncologist",
+          "researcher",
           "university teacher",
-          "physician",
+          "entrepreneur",
           "chief executive officer",
-          "entrepreneur"
+          "physician"
         ],
         "education": [
           "Erich Kastner Gymnasium"

@@ -1,6 +1,6 @@
 {
   "ticker": "CHTR",
-  "fetchedAt": "2026-12-07T15:34:13.517894Z",
+  "fetchedAt": "2026-12-14T21:04:14.847306Z",
   "people": [
     {
       "qid": "Q114704965",
@@ -258,8 +258,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
-          "Dartmouth College"
+          "Dartmouth College",
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -293,15 +293,15 @@
         "birthPlace": "Milford",
         "image": null,
         "occupations": [
-          "business executive",
+          "entrepreneur",
           "publisher",
-          "entrepreneur"
+          "business executive"
         ],
         "education": [
-          "Yale School of Engineering and Applied Science",
-          "Hopkins School",
           "Johns Hopkins University",
           "New York University Tandon School of Engineering",
+          "Yale School of Engineering and Applied Science",
+          "Hopkins School",
           "Yale University",
           "New York University"
         ],

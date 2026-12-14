@@ -1,6 +1,6 @@
 {
   "ticker": "DAN",
-  "fetchedAt": "2026-12-07T15:34:13.522529Z",
+  "fetchedAt": "2026-12-14T21:04:14.851842Z",
   "people": [
     {
       "qid": "Q62660539",
@@ -166,9 +166,9 @@
         "birthPlace": "Copenhagen",
         "image": null,
         "occupations": [
-          "businessperson",
           "manager",
-          "engineer"
+          "engineer",
+          "businessperson"
         ],
         "education": [
           "Technical University of Denmark",
@@ -252,10 +252,10 @@
         "occupations": [
           "university teacher",
           "chemist",
-          "inventor",
           "physicist",
-          "pharmacist",
-          "engineer"
+          "inventor",
+          "engineer",
+          "pharmacist"
         ],
         "education": [
           "University of Copenhagen",
