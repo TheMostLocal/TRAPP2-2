@@ -1,6 +1,6 @@
 {
   "ticker": "MRNA",
-  "fetchedAt": "2026-12-07T16:58:17.632868Z",
+  "fetchedAt": "2026-12-14T22:32:36.814923Z",
   "people": [
     {
       "qid": "Q90959587",
@@ -18,10 +18,10 @@
           "chief executive officer"
         ],
         "education": [
-          "\u00c9cole Centrale Paris",
-          "Lyc\u00e9e priv\u00e9 Sainte-Genevi\u00e8ve",
           "University of Minnesota",
-          "Harvard Business School"
+          "Harvard Business School",
+          "\u00c9cole Centrale Paris",
+          "Lyc\u00e9e priv\u00e9 Sainte-Genevi\u00e8ve"
         ],
         "employers": [
           {
@@ -77,10 +77,10 @@
         "birthPlace": "Beirut",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Noubar%20Afeyan%20at%20Global%20Innovation%20Forum%202022%2C%20Yerevan%2C%20Armenia%20by%20Xelgen.jpg",
         "occupations": [
-          "inventor",
-          "businessperson",
           "entrepreneur",
-          "donor"
+          "donor",
+          "businessperson",
+          "inventor"
         ],
         "education": [
           "McGill University",
@@ -134,11 +134,6 @@
         ],
         "employers": [
           {
-            "company": "University of Michigan",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "National Heart, Lung, and Blood Institute",
             "start": null,
             "end": null
@@ -150,6 +145,11 @@
           },
           {
             "company": "Brigham and Women's Hospital",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Michigan",
             "start": null,
             "end": null
           }
@@ -173,14 +173,14 @@
           "university teacher",
           "biotechnologist",
           "biochemist",
-          "engineer",
-          "inventor"
+          "inventor",
+          "engineer"
         ],
         "education": [
-          "The Milne School",
-          "Cornell University College of Engineering",
           "Cornell University",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "The Milne School",
+          "Cornell University College of Engineering"
         ],
         "employers": [
           {
@@ -209,8 +209,8 @@
         "birthPlace": "Haifa",
         "image": null,
         "occupations": [
-          "researcher",
           "professor",
+          "researcher",
           "physician"
         ],
         "education": [
@@ -220,22 +220,22 @@
         ],
         "employers": [
           {
-            "company": "Moderna",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "University of Pennsylvania",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Sanofi",
             "start": null,
             "end": null
           },
           {
             "company": "GSK",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Moderna",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Pennsylvania",
             "start": null,
             "end": null
           }
@@ -259,10 +259,10 @@
           "chief executive officer"
         ],
         "education": [
-          "\u00c9cole Centrale Paris",
-          "Lyc\u00e9e priv\u00e9 Sainte-Genevi\u00e8ve",
           "University of Minnesota",
-          "Harvard Business School"
+          "Harvard Business School",
+          "\u00c9cole Centrale Paris",
+          "Lyc\u00e9e priv\u00e9 Sainte-Genevi\u00e8ve"
         ],
         "employers": [
           {
@@ -311,21 +311,6 @@
         ],
         "employers": [
           {
-            "company": "Lonza Group",
-            "start": "2020-04-01",
-            "end": "2020-05-17"
-          },
-          {
-            "company": "GSK",
-            "start": "1988-01-01",
-            "end": "2017-01-01"
-          },
-          {
-            "company": "Qatar Foundation",
-            "start": "2009-01-01",
-            "end": "2020-01-01"
-          },
-          {
             "company": "University of Mons",
             "start": null,
             "end": null
@@ -339,6 +324,21 @@
             "company": "International AIDS Vaccine Initiative",
             "start": "2015-01-01",
             "end": "2017-01-01"
+          },
+          {
+            "company": "Lonza Group",
+            "start": "2020-04-01",
+            "end": "2020-05-17"
+          },
+          {
+            "company": "GSK",
+            "start": "1988-01-01",
+            "end": "2017-01-01"
+          },
+          {
+            "company": "Qatar Foundation",
+            "start": "2009-01-01",
+            "end": "2020-01-01"
           },
           {
             "company": "Intellia Therapeutics",

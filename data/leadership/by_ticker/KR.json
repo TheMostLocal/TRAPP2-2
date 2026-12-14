@@ -1,6 +1,6 @@
 {
   "ticker": "KR",
-  "fetchedAt": "2026-12-07T16:58:17.628399Z",
+  "fetchedAt": "2026-12-14T22:32:36.806797Z",
   "people": [
     {
       "qid": "Q70426295",
@@ -63,8 +63,8 @@
           "businessperson"
         ],
         "education": [
-          "Brown University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Brown University"
         ],
         "employers": [],
         "positions": []

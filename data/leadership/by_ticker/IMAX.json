@@ -1,6 +1,6 @@
 {
   "ticker": "IMAX",
-  "fetchedAt": "2026-12-07T16:58:17.625415Z",
+  "fetchedAt": "2026-12-14T22:32:36.800515Z",
   "people": [
     {
       "qid": "Q36395056",
@@ -37,11 +37,11 @@
         "image": null,
         "occupations": [
           "producer",
-          "film producer",
           "director",
-          "film director",
+          "film producer",
           "inventor",
-          "screenwriter"
+          "screenwriter",
+          "film director"
         ],
         "education": [
           "University of Manitoba"
