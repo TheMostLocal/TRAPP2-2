@@ -1,6 +1,6 @@
 {
   "ticker": "STEM",
-  "fetchedAt": "2026-12-07T19:30:52.857547Z",
+  "fetchedAt": "2026-12-15T01:31:10.912763Z",
   "people": [
     {
       "qid": "Q90461962",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "sociologist",
-          "researcher"
+          "researcher",
+          "sociologist"
         ],
         "education": [],
         "employers": [

@@ -1,6 +1,6 @@
 {
   "ticker": "NDAQ",
-  "fetchedAt": "2026-12-07T19:30:52.845003Z",
+  "fetchedAt": "2026-12-15T01:31:10.888252Z",
   "people": [
     {
       "qid": "Q17003309",
@@ -17,10 +17,10 @@
           "executive"
         ],
         "education": [
-          "Owen Graduate School of Management",
-          "Roland Park Country School",
           "Williams College",
-          "Vanderbilt University"
+          "Vanderbilt University",
+          "Owen Graduate School of Management",
+          "Roland Park Country School"
         ],
         "employers": [
           {

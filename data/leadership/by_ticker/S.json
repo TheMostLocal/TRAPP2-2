@@ -1,6 +1,6 @@
 {
   "ticker": "S",
-  "fetchedAt": "2026-12-07T19:30:52.854517Z",
+  "fetchedAt": "2026-12-15T01:31:10.909593Z",
   "people": [
     {
       "qid": "Q15728648",
@@ -14,8 +14,8 @@
         "birthPlace": "Guatemala City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marcelo%20Claure%202019%20uncropped%20%28cropped%29.jpg",
         "occupations": [
-          "chief executive officer",
           "philanthropist",
+          "chief executive officer",
           "technology entrepreneur"
         ],
         "education": [
@@ -42,8 +42,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Holy Names University",
-          "University of California, Berkeley"
+          "University of California, Berkeley",
+          "Holy Names University"
         ],
         "employers": [],
         "positions": [

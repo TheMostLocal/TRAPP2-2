@@ -1,6 +1,6 @@
 {
   "ticker": "NVS",
-  "fetchedAt": "2026-12-07T19:30:52.848155Z",
+  "fetchedAt": "2026-12-15T01:31:10.890985Z",
   "people": [
     {
       "qid": "Q38589106",
@@ -19,9 +19,9 @@
           "physician"
         ],
         "education": [
+          "University of Chicago",
           "John F. Kennedy School of Government",
-          "Harvard Medical School",
-          "University of Chicago"
+          "Harvard Medical School"
         ],
         "employers": [
           {

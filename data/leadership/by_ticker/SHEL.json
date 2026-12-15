@@ -1,6 +1,6 @@
 {
   "ticker": "SHEL",
-  "fetchedAt": "2026-12-07T19:30:52.855381Z",
+  "fetchedAt": "2026-12-15T01:31:10.910615Z",
   "people": [
     {
       "qid": "Q113988833",
@@ -177,9 +177,9 @@
         "birthPlace": "Enkhuizen",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gerrit%20Zalm%202006.jpg",
         "occupations": [
+          "finance minister",
           "university teacher",
           "politician",
-          "finance minister",
           "economist",
           "banker"
         ],
