@@ -1,6 +1,6 @@
 {
   "ticker": "APO",
-  "fetchedAt": "2026-12-14T21:04:14.839386Z",
+  "fetchedAt": "2026-12-21T12:01:27.913484Z",
   "people": [
     {
       "qid": "Q16194777",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "John F. Kennedy High School",
@@ -114,8 +114,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "John F. Kennedy High School",
@@ -155,8 +155,8 @@
         "birthPlace": "Washington, D.C.",
         "image": null,
         "occupations": [
-          "businessperson",
           "financier",
+          "businessperson",
           "investment banker"
         ],
         "education": [
@@ -191,14 +191,14 @@
         "birthPlace": "Chevy Chase",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Harris%20WAS-NYG%20NOV2023%20%28cropped%29.jpg",
         "occupations": [
-          "economist",
           "investor",
+          "economist",
           "sports team owner"
         ],
         "education": [
+          "The Field School",
           "The Wharton School",
-          "Harvard Business School",
-          "The Field School"
+          "Harvard Business School"
         ],
         "employers": [
           {

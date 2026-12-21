@@ -1,6 +1,6 @@
 {
   "ticker": "DAL",
-  "fetchedAt": "2026-12-14T21:04:14.851587Z",
+  "fetchedAt": "2026-12-21T12:01:27.918043Z",
   "people": [
     {
       "qid": "Q32374551",
@@ -22,17 +22,17 @@
         ],
         "employers": [
           {
+            "company": "Acuity Brands",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Delta Air Lines",
             "start": null,
             "end": null
           },
           {
             "company": "PepsiCo",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Acuity Brands",
             "start": null,
             "end": null
           }

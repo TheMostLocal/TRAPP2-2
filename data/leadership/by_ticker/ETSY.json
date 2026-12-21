@@ -1,6 +1,6 @@
 {
   "ticker": "ETSY",
-  "fetchedAt": "2026-12-14T21:04:14.854598Z",
+  "fetchedAt": "2026-12-21T12:01:27.919177Z",
   "people": [
     {
       "qid": "Q136670079",
@@ -70,10 +70,10 @@
         "birthPlace": "Albuquerque",
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "computer scientist",
           "programmer",
-          "artist"
+          "artist",
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
           "New Mexico State University"

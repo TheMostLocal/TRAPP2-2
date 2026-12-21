@@ -1,6 +1,6 @@
 {
   "ticker": "BNTX",
-  "fetchedAt": "2026-12-14T21:04:14.843674Z",
+  "fetchedAt": "2026-12-21T12:01:27.915048Z",
   "people": [
     {
       "qid": "Q2505089",
@@ -15,14 +15,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
           "oncologist",
+          "immunologist",
           "academic",
           "chairperson of the executive board",
-          "immunologist",
           "researcher",
           "university teacher",
           "entrepreneur",
-          "chief executive officer",
-          "physician"
+          "physician",
+          "chief executive officer"
         ],
         "education": [
           "Erich Kastner Gymnasium"
@@ -70,9 +70,9 @@
           "academic",
           "board member",
           "immunologist",
-          "university teacher",
           "researcher",
           "physician",
+          "university teacher",
           "entrepreneur",
           "Privatdozent"
         ],
@@ -116,14 +116,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
           "oncologist",
+          "immunologist",
           "academic",
           "chairperson of the executive board",
-          "immunologist",
           "researcher",
           "university teacher",
           "entrepreneur",
-          "chief executive officer",
-          "physician"
+          "physician",
+          "chief executive officer"
         ],
         "education": [
           "Erich Kastner Gymnasium"
@@ -171,9 +171,9 @@
           "academic",
           "board member",
           "immunologist",
-          "university teacher",
           "researcher",
           "physician",
+          "university teacher",
           "entrepreneur",
           "Privatdozent"
         ],
@@ -217,14 +217,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
           "oncologist",
+          "immunologist",
           "academic",
           "chairperson of the executive board",
-          "immunologist",
           "researcher",
           "university teacher",
           "entrepreneur",
-          "chief executive officer",
-          "physician"
+          "physician",
+          "chief executive officer"
         ],
         "education": [
           "Erich Kastner Gymnasium"
