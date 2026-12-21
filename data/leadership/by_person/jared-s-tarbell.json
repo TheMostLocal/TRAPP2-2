@@ -5,10 +5,10 @@
   "birthPlace": "Albuquerque",
   "image": null,
   "occupations": [
-    "entrepreneur",
-    "computer scientist",
     "programmer",
-    "artist"
+    "artist",
+    "entrepreneur",
+    "computer scientist"
   ],
   "education": [
     "New Mexico State University"

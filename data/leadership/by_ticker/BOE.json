@@ -1,6 +1,6 @@
 {
   "ticker": "BOE",
-  "fetchedAt": "2026-12-14T21:04:14.844050Z",
+  "fetchedAt": "2026-12-21T12:01:27.915233Z",
   "people": [
     {
       "qid": "Q109767256",
@@ -55,9 +55,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "University of Connecticut School of Law",
           "Cornell University",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "University of Connecticut School of Law"
         ],
         "employers": [],
         "positions": []
@@ -75,8 +75,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "Xavier University",
@@ -219,9 +219,9 @@
         "birthPlace": "Ohio",
         "image": null,
         "occupations": [
+          "merchant",
           "entrepreneur",
-          "businessperson",
-          "merchant"
+          "businessperson"
         ],
         "education": [
           "Miami University"
@@ -379,8 +379,8 @@
         "birthPlace": "Canastota",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Giambastiani%20-%2027%20Feb%2007.jpg",
         "occupations": [
-          "submariner",
-          "military officer"
+          "military officer",
+          "submariner"
         ],
         "education": [
           "United States Naval Academy"

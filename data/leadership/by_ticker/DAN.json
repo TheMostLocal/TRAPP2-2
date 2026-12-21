@@ -1,6 +1,6 @@
 {
   "ticker": "DAN",
-  "fetchedAt": "2026-12-14T21:04:14.851842Z",
+  "fetchedAt": "2026-12-21T12:01:27.918141Z",
   "people": [
     {
       "qid": "Q62660539",
@@ -166,8 +166,8 @@
         "birthPlace": "Copenhagen",
         "image": null,
         "occupations": [
-          "manager",
           "engineer",
+          "manager",
           "businessperson"
         ],
         "education": [
@@ -252,8 +252,8 @@
         "occupations": [
           "university teacher",
           "chemist",
-          "physicist",
           "inventor",
+          "physicist",
           "engineer",
           "pharmacist"
         ],

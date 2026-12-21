@@ -1,6 +1,6 @@
 {
   "ticker": "DASTY",
-  "fetchedAt": "2026-12-14T21:04:14.852254Z",
+  "fetchedAt": "2026-12-21T12:01:27.918356Z",
   "people": [
     {
       "qid": "Q115735422",
@@ -99,10 +99,10 @@
         "birthPlace": "Chandigarh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Soumitra%20Dutta%20-%20World%20Economic%20Forum%20on%20East%20Asia%202011.jpg",
         "occupations": [
-          "university teacher",
-          "business manager",
+          "computer scientist",
           "academic",
-          "computer scientist"
+          "university teacher",
+          "business manager"
         ],
         "education": [
           "University of California, Berkeley"
@@ -130,8 +130,8 @@
         "image": null,
         "occupations": [
           "biologist",
-          "researcher",
-          "physician"
+          "physician",
+          "researcher"
         ],
         "education": [
           "\u00c9cole normale sup\u00e9rieure Paris-Saclay"
@@ -245,8 +245,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "corporate administrative and commercial executive",
-          "politician"
+          "politician",
+          "corporate administrative and commercial executive"
         ],
         "education": [],
         "employers": [],
