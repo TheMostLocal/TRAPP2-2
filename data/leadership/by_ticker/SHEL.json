@@ -1,6 +1,6 @@
 {
   "ticker": "SHEL",
-  "fetchedAt": "2026-12-15T01:31:10.910615Z",
+  "fetchedAt": "2026-12-21T15:04:08.430283Z",
   "people": [
     {
       "qid": "Q113988833",
@@ -44,8 +44,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Andrew%20Mackenzie%20FRS.jpg",
         "occupations": [
           "geologist",
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "University of St Andrews"
@@ -80,8 +80,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Andrew%20Mackenzie%20FRS.jpg",
         "occupations": [
           "geologist",
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "University of St Andrews"
@@ -180,8 +180,8 @@
           "finance minister",
           "university teacher",
           "politician",
-          "economist",
-          "banker"
+          "banker",
+          "economist"
         ],
         "education": [
           "Vrije Universiteit Amsterdam"
