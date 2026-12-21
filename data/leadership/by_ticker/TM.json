@@ -1,6 +1,6 @@
 {
   "ticker": "TM",
-  "fetchedAt": "2026-12-15T01:31:10.915008Z",
+  "fetchedAt": "2026-12-21T15:04:08.434576Z",
   "people": [
     {
       "qid": "Q108777264",
@@ -43,9 +43,9 @@
         "occupations": [
           "field hockey player",
           "racing automobile driver",
+          "racing driver",
           "industrialist",
           "business executive",
-          "racing driver",
           "entrepreneur"
         ],
         "education": [
