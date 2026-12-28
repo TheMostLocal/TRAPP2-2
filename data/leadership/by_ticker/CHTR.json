@@ -1,6 +1,6 @@
 {
   "ticker": "CHTR",
-  "fetchedAt": "2026-12-21T12:01:27.916543Z",
+  "fetchedAt": "2026-12-28T13:20:37.796185Z",
   "people": [
     {
       "qid": "Q114704965",
@@ -171,9 +171,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "University of Mississippi",
           "University of Virginia",
-          "Princeton University"
+          "Princeton University",
+          "University of Mississippi"
         ],
         "employers": [],
         "positions": []
@@ -194,8 +194,8 @@
           "financier"
         ],
         "education": [
-          "Harvard Business School",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -293,8 +293,8 @@
         "birthPlace": "Milford",
         "image": null,
         "occupations": [
-          "publisher",
           "business executive",
+          "publisher",
           "entrepreneur"
         ],
         "education": [

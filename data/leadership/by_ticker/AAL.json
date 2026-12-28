@@ -1,6 +1,6 @@
 {
   "ticker": "AAL",
-  "fetchedAt": "2026-12-21T12:01:27.911822Z",
+  "fetchedAt": "2026-12-28T13:20:37.782411Z",
   "people": [
     {
       "qid": "Q12326818",
@@ -14,8 +14,8 @@
         "birthPlace": "Frederiksberg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mette%20Davidsen-Nielsen%2C%202015%20%28cropped%29.jpg",
         "occupations": [
-          "journalist",
-          "businessperson"
+          "businessperson",
+          "journalist"
         ],
         "education": [
           "Roskilde University"

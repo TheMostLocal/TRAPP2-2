@@ -5,14 +5,14 @@
   "birthPlace": "Siegen",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ozlem%20Tureci%20v1.jpg",
   "occupations": [
+    "immunologist",
     "academic",
     "board member",
-    "immunologist",
-    "researcher",
-    "physician",
     "university teacher",
+    "researcher",
     "entrepreneur",
-    "Privatdozent"
+    "Privatdozent",
+    "physician"
   ],
   "education": [
     "Werner-von-Siemens-Gymnasium",
@@ -21,7 +21,7 @@
   "employers": [
     {
       "company": "BioNTech",
-      "start": null,
+      "start": "2018-01-01",
       "end": null
     }
   ],

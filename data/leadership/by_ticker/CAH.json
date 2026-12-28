@@ -1,6 +1,6 @@
 {
   "ticker": "CAH",
-  "fetchedAt": "2026-12-21T12:01:27.915800Z",
+  "fetchedAt": "2026-12-28T13:20:37.794386Z",
   "people": [
     {
       "qid": "Q114395172",
@@ -132,9 +132,9 @@
           "businessperson"
         ],
         "education": [
-          "George Washington University",
           "Harvard University",
-          "Georgetown University"
+          "Georgetown University",
+          "George Washington University"
         ],
         "employers": [],
         "positions": []
@@ -283,9 +283,9 @@
           "businessperson"
         ],
         "education": [
-          "University of Chicago",
           "Hiram College",
-          "Booth School of Business"
+          "Booth School of Business",
+          "University of Chicago"
         ],
         "employers": [],
         "positions": []

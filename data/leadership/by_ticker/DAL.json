@@ -1,6 +1,6 @@
 {
   "ticker": "DAL",
-  "fetchedAt": "2026-12-21T12:01:27.918043Z",
+  "fetchedAt": "2026-12-28T13:20:37.801070Z",
   "people": [
     {
       "qid": "Q32374551",
@@ -22,17 +22,17 @@
         ],
         "employers": [
           {
-            "company": "Acuity Brands",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Delta Air Lines",
             "start": null,
             "end": null
           },
           {
             "company": "PepsiCo",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Acuity Brands",
             "start": null,
             "end": null
           }
@@ -60,13 +60,13 @@
         "image": null,
         "occupations": [
           "business executive",
-          "lawyer",
-          "entrepreneur"
+          "entrepreneur",
+          "lawyer"
         ],
         "education": [
           "Columbia Law School",
-          "Brooks School",
-          "Harvard University"
+          "Harvard University",
+          "Brooks School"
         ],
         "employers": [],
         "positions": [

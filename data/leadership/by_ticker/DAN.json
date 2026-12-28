@@ -1,6 +1,6 @@
 {
   "ticker": "DAN",
-  "fetchedAt": "2026-12-21T12:01:27.918141Z",
+  "fetchedAt": "2026-12-28T13:20:37.801367Z",
   "people": [
     {
       "qid": "Q62660539",
@@ -166,8 +166,8 @@
         "birthPlace": "Copenhagen",
         "image": null,
         "occupations": [
-          "engineer",
           "manager",
+          "engineer",
           "businessperson"
         ],
         "education": [
@@ -215,8 +215,8 @@
         "birthPlace": "Copenhagen",
         "image": null,
         "occupations": [
-          "university teacher",
-          "mathematician"
+          "mathematician",
+          "university teacher"
         ],
         "education": [
           "University of Pennsylvania"
@@ -251,9 +251,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%98rsted%2C%20Hans%20Christian%20%28av%20Christian%20Albrecht%20Jensen%201842%29.jpg",
         "occupations": [
           "university teacher",
+          "physicist",
           "chemist",
           "inventor",
-          "physicist",
           "engineer",
           "pharmacist"
         ],
