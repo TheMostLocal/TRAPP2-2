@@ -1,6 +1,6 @@
 {
   "ticker": "KR",
-  "fetchedAt": "2026-12-21T12:58:30.038821Z",
+  "fetchedAt": "2026-12-28T14:12:58.142584Z",
   "people": [
     {
       "qid": "Q70426295",
@@ -85,8 +85,8 @@
           "businessperson"
         ],
         "education": [
-          "University of California, Berkeley",
-          "Columbia University School of General Studies"
+          "Columbia University School of General Studies",
+          "University of California, Berkeley"
         ],
         "employers": [],
         "positions": []
@@ -196,8 +196,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
