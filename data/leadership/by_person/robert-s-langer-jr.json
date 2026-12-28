@@ -5,17 +5,17 @@
   "birthPlace": "Albany",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Langer.jpg",
   "occupations": [
-    "chemical engineer",
-    "biochemist",
     "university teacher",
     "biotechnologist",
-    "engineer",
-    "inventor"
+    "chemical engineer",
+    "biochemist",
+    "inventor",
+    "engineer"
   ],
   "education": [
-    "Cornell University",
     "The Milne School",
     "Cornell University College of Engineering",
+    "Cornell University",
     "Massachusetts Institute of Technology"
   ],
   "employers": [
