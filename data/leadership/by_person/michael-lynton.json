@@ -5,16 +5,16 @@
   "birthPlace": "London",
   "image": null,
   "occupations": [
-    "chief executive officer",
     "entrepreneur",
     "investment banker",
+    "chief executive officer",
     "businessperson"
   ],
   "education": [
     "Harvard Business School",
-    "Harvard College",
     "Phillips Exeter Academy",
-    "Harvard University"
+    "Harvard University",
+    "Harvard College"
   ],
   "employers": [
     {

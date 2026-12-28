@@ -1,6 +1,6 @@
 {
   "ticker": "NOK",
-  "fetchedAt": "2026-12-21T15:04:08.420415Z",
+  "fetchedAt": "2026-12-28T16:37:40.743465Z",
   "people": [
     {
       "qid": "Q115735574",
@@ -40,9 +40,9 @@
         "birthPlace": "Tyrv\u00e4nt\u00f6",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fredrik%20Idestam.png",
         "occupations": [
+          "engineer",
           "entrepreneur",
           "mining engineer",
-          "engineer",
           "businessperson"
         ],
         "education": [],
