@@ -1,6 +1,6 @@
 {
   "ticker": "AKAM",
-  "fetchedAt": "2026-12-21T12:01:27.912852Z",
+  "fetchedAt": "2026-12-28T13:20:37.784904Z",
   "people": [
     {
       "qid": "Q5424058",
@@ -15,8 +15,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Leighton%2C%20CEO%2C%20Akamai.jpg",
         "occupations": [
           "university teacher",
-          "computer scientist",
-          "mathematician"
+          "mathematician",
+          "computer scientist"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -138,8 +138,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Leighton%2C%20CEO%2C%20Akamai.jpg",
         "occupations": [
           "university teacher",
-          "computer scientist",
-          "mathematician"
+          "mathematician",
+          "computer scientist"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -188,11 +188,11 @@
           "businessperson"
         ],
         "education": [
+          "Sloan Fellows Program",
+          "Samuel Curtis Johnson Graduate School of Management",
           "University of Notre Dame",
           "MIT Sloan School of Management",
           "Cornell University",
-          "Sloan Fellows Program",
-          "Samuel Curtis Johnson Graduate School of Management",
           "Massachusetts Institute of Technology"
         ],
         "employers": [
@@ -455,8 +455,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Leighton%2C%20CEO%2C%20Akamai.jpg",
         "occupations": [
           "university teacher",
-          "computer scientist",
-          "mathematician"
+          "mathematician",
+          "computer scientist"
         ],
         "education": [
           "Massachusetts Institute of Technology",

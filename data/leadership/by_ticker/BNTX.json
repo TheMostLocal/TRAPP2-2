@@ -1,6 +1,6 @@
 {
   "ticker": "BNTX",
-  "fetchedAt": "2026-12-21T12:01:27.915048Z",
+  "fetchedAt": "2026-12-28T13:20:37.792202Z",
   "people": [
     {
       "qid": "Q2505089",
@@ -14,11 +14,11 @@
         "birthPlace": "\u0130skenderun",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
+          "researcher",
           "oncologist",
           "immunologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
           "university teacher",
           "entrepreneur",
           "physician",
@@ -67,14 +67,14 @@
         "birthPlace": "Siegen",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ozlem%20Tureci%20v1.jpg",
         "occupations": [
+          "immunologist",
           "academic",
           "board member",
-          "immunologist",
-          "researcher",
-          "physician",
           "university teacher",
+          "researcher",
           "entrepreneur",
-          "Privatdozent"
+          "Privatdozent",
+          "physician"
         ],
         "education": [
           "Werner-von-Siemens-Gymnasium",
@@ -83,7 +83,7 @@
         "employers": [
           {
             "company": "BioNTech",
-            "start": null,
+            "start": "2018-01-01",
             "end": null
           }
         ],
@@ -115,11 +115,11 @@
         "birthPlace": "\u0130skenderun",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
+          "researcher",
           "oncologist",
           "immunologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
           "university teacher",
           "entrepreneur",
           "physician",
@@ -168,14 +168,14 @@
         "birthPlace": "Siegen",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ozlem%20Tureci%20v1.jpg",
         "occupations": [
+          "immunologist",
           "academic",
           "board member",
-          "immunologist",
-          "researcher",
-          "physician",
           "university teacher",
+          "researcher",
           "entrepreneur",
-          "Privatdozent"
+          "Privatdozent",
+          "physician"
         ],
         "education": [
           "Werner-von-Siemens-Gymnasium",
@@ -184,7 +184,7 @@
         "employers": [
           {
             "company": "BioNTech",
-            "start": null,
+            "start": "2018-01-01",
             "end": null
           }
         ],
@@ -216,11 +216,11 @@
         "birthPlace": "\u0130skenderun",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ugur%20Sahin%20v1.jpg",
         "occupations": [
+          "researcher",
           "oncologist",
           "immunologist",
           "academic",
           "chairperson of the executive board",
-          "researcher",
           "university teacher",
           "entrepreneur",
           "physician",

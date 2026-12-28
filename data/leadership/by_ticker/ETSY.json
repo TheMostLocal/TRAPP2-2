@@ -1,6 +1,6 @@
 {
   "ticker": "ETSY",
-  "fetchedAt": "2026-12-21T12:01:27.919177Z",
+  "fetchedAt": "2026-12-28T13:20:37.804533Z",
   "people": [
     {
       "qid": "Q136670079",
@@ -71,9 +71,9 @@
         "image": null,
         "occupations": [
           "programmer",
-          "artist",
           "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "artist"
         ],
         "education": [
           "New Mexico State University"

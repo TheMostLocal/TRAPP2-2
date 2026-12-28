@@ -1,6 +1,6 @@
 {
   "ticker": "APO",
-  "fetchedAt": "2026-12-21T12:01:27.913484Z",
+  "fetchedAt": "2026-12-28T13:20:37.787257Z",
   "people": [
     {
       "qid": "Q16194777",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "John F. Kennedy High School",
@@ -57,15 +57,15 @@
         "occupations": [
           "art collector",
           "investment banker",
-          "investor",
           "financier",
+          "investor",
           "businessperson"
         ],
         "education": [
           "Harvard Business School",
+          "Dartmouth College",
           "Van High School",
           "Ethical Culture Fieldston School",
-          "Dartmouth College",
           "Harvard University"
         ],
         "employers": [
@@ -82,6 +82,12 @@
         ],
         "positions": [
           {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "1990-01-01",
+            "end": "2021-01-01"
+          },
+          {
             "title": "trustee",
             "company": null,
             "start": null,
@@ -91,12 +97,6 @@
             "title": "chairperson",
             "company": null,
             "start": "2018-01-01",
-            "end": "2021-01-01"
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "1990-01-01",
             "end": "2021-01-01"
           }
         ]
@@ -114,8 +114,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "John F. Kennedy High School",
@@ -192,13 +192,13 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Harris%20WAS-NYG%20NOV2023%20%28cropped%29.jpg",
         "occupations": [
           "investor",
-          "economist",
-          "sports team owner"
+          "sports team owner",
+          "economist"
         ],
         "education": [
-          "The Field School",
           "The Wharton School",
-          "Harvard Business School"
+          "Harvard Business School",
+          "The Field School"
         ],
         "employers": [
           {
@@ -239,15 +239,15 @@
         "occupations": [
           "art collector",
           "investment banker",
-          "investor",
           "financier",
+          "investor",
           "businessperson"
         ],
         "education": [
           "Harvard Business School",
+          "Dartmouth College",
           "Van High School",
           "Ethical Culture Fieldston School",
-          "Dartmouth College",
           "Harvard University"
         ],
         "employers": [
@@ -264,6 +264,12 @@
         ],
         "positions": [
           {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "1990-01-01",
+            "end": "2021-01-01"
+          },
+          {
             "title": "trustee",
             "company": null,
             "start": null,
@@ -273,12 +279,6 @@
             "title": "chairperson",
             "company": null,
             "start": "2018-01-01",
-            "end": "2021-01-01"
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "1990-01-01",
             "end": "2021-01-01"
           }
         ]

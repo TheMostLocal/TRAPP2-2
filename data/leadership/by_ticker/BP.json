@@ -1,6 +1,6 @@
 {
   "ticker": "BP",
-  "fetchedAt": "2026-12-21T12:01:27.915483Z",
+  "fetchedAt": "2026-12-28T13:20:37.793046Z",
   "people": [
     {
       "qid": "Q130611962",
@@ -51,8 +51,8 @@
         "birthPlace": "Asker",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Helge%20Lund%2C%20CEO%20-%20StatoilHydro.jpg",
         "occupations": [
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "INSEAD",
