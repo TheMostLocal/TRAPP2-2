@@ -1,6 +1,6 @@
 {
   "ticker": "TSN",
-  "fetchedAt": "2026-12-21T15:04:08.435531Z",
+  "fetchedAt": "2026-12-28T16:37:40.757947Z",
   "people": [
     {
       "qid": "Q114819469",
@@ -263,8 +263,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Governor%20Mike%20Beebe.jpg",
         "occupations": [
           "prosecutor",
-          "politician",
           "governor",
+          "politician",
           "jurist",
           "lawyer"
         ],
