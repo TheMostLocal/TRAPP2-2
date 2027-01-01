@@ -1,19 +1,13 @@
 {
   "ticker": "MAXN",
-  "qid": "Q17023148",
-  "fetchedAt": "2026-12-01T20:00:20.126448Z",
+  "fetchedAt": "2027-01-01T09:59:34.419925Z",
   "source": "wikidata",
-  "name": "Maxnerva Technology",
-  "description": null,
-  "website": null,
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q121832886",
+    "name": "Maxeon Solar Technologies",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

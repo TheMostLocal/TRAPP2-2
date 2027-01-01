@@ -1,8 +1,11 @@
 {
   "ticker": "NVO",
   "qid": "Q818846",
-  "fetchedAt": "2026-12-01T19:47:55.543734Z",
+  "fetchedAt": "2027-01-01T10:01:49.317584Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000353278",
   "name": "Novo",
   "description": "Danish pharmaceutical company",
   "website": "https://www.novonordisk.com",
@@ -15,32 +18,33 @@
     {
       "name": "Mike Doustdar",
       "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Lars Fruergaard J\u00f8rgensen",
+      "role": "Chief Executive Officer"
     }
   ],
   "board": [],
   "founders": [
     {
-      "name": "August Kongsted"
-    },
-    {
-      "name": "Hans Christian Hagedorn"
-    },
-    {
       "name": "August Krogh"
     },
     {
       "name": "Marie Krogh"
+    },
+    {
+      "name": "August Kongsted"
+    },
+    {
+      "name": "Hans Christian Hagedorn"
     }
   ],
   "products": [
     {
-      "name": "growth hormone"
+      "name": "insulin detemir"
     },
     {
-      "name": "semaglutide"
-    },
-    {
-      "name": "turoctocog alfa"
+      "name": "glucagon"
     },
     {
       "name": "recombinant factor VIIa"
@@ -55,12 +59,6 @@
       "name": "insulin aspart"
     },
     {
-      "name": "Insulin degludec"
-    },
-    {
-      "name": "preproinsulin"
-    },
-    {
       "name": "Insulin degludec/insulin aspart"
     },
     {
@@ -70,10 +68,19 @@
       "name": "sex steroid"
     },
     {
-      "name": "insulin detemir"
+      "name": "growth hormone"
     },
     {
-      "name": "glucagon"
+      "name": "semaglutide"
+    },
+    {
+      "name": "turoctocog alfa"
+    },
+    {
+      "name": "Insulin degludec"
+    },
+    {
+      "name": "preproinsulin"
     }
   ],
   "countries": []

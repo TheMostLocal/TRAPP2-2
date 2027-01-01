@@ -1,27 +1,26 @@
 {
   "ticker": "MELI",
-  "qid": "Q23443533",
-  "fetchedAt": "2026-12-01T19:57:48.163599Z",
+  "qid": "Q950419",
+  "fetchedAt": "2027-01-01T09:59:25.661723Z",
   "source": "wikidata",
-  "name": "Meli",
-  "description": null,
-  "website": "https://meli.be/en/",
-  "isin": null,
-  "inception": "1925-01-01",
-  "employees": 97,
-  "industry": "food industry",
-  "headquarters": "Veurne",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001099590",
+  "name": "Mercado Libre",
+  "description": "Argentine e-commerce company",
+  "website": "https://www.mercadolibre.com/",
+  "isin": "US58733R1023",
+  "inception": "1997-08-02",
+  "employees": null,
+  "industry": "e-commerce",
+  "headquarters": "Saavedra",
   "executives": [],
   "board": [],
   "founders": [
     {
-      "name": "Alb\u00e9ric Florizoone"
+      "name": "Marcos Galperin"
     }
   ],
-  "products": [
-    {
-      "name": "honey"
-    }
-  ],
+  "products": [],
   "countries": []
 }

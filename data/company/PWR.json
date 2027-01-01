@@ -1,23 +1,22 @@
 {
   "ticker": "PWR",
-  "qid": "Q968710",
-  "fetchedAt": "2026-12-01T19:53:29.334250Z",
+  "qid": "Q7268886",
+  "fetchedAt": "2027-01-01T09:59:01.956316Z",
   "source": "wikidata",
-  "name": "Pratt & Whitney Rocketdyne",
-  "description": "American rocket engine design and production company",
-  "website": "http://www.pw.utc.com/Power_Propulsion_and_Optimization",
-  "isin": null,
-  "inception": "2005-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001050915",
+  "name": "Quanta Services",
+  "description": "American Corporation",
+  "website": "https://www.quantaservices.com/",
+  "isin": "US74762E1029",
+  "inception": "1997-01-01",
   "employees": null,
-  "industry": "aerospace industry",
-  "headquarters": "Canoga Park",
+  "industry": null,
+  "headquarters": "Williams Tower",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "rocket engine"
-    }
-  ],
+  "products": [],
   "countries": []
 }

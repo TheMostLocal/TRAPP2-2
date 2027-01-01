@@ -1,19 +1,50 @@
 {
   "ticker": "CP",
-  "qid": "Q986941",
-  "fetchedAt": "2026-12-01T19:40:31.804928Z",
+  "qid": "Q117706368",
+  "fetchedAt": "2027-01-01T09:57:52.620900Z",
   "source": "wikidata",
-  "name": "Canadian Pacific Air Lines",
-  "description": "former Canadian airline, acquired by Canadian Airlines",
-  "website": null,
-  "isin": null,
-  "inception": "1942-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000016875",
+  "name": "Canadian Pacific Kansas City",
+  "description": "class I North American railroad",
+  "website": "https://www.cpkcr.com/",
+  "isin": "CA13645T1003",
+  "inception": "2023-04-14",
   "employees": null,
-  "industry": null,
-  "headquarters": "Vancouver International Airport",
-  "executives": [],
-  "board": [],
+  "industry": "logistics",
+  "headquarters": "Calgary",
+  "executives": [
+    {
+      "name": "Keith Creel",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Keith Creel",
+      "role": "Board Member"
+    },
+    {
+      "name": "John Baird",
+      "role": "Board Member"
+    },
+    {
+      "name": "Tony Garza",
+      "role": "Board Member"
+    }
+  ],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "contiguous United States"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

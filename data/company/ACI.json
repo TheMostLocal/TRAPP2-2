@@ -1,44 +1,23 @@
 {
   "ticker": "ACI",
   "qid": "Q2831861",
-  "fetchedAt": "2026-12-01T20:16:48.810252Z",
+  "fetchedAt": "2027-01-01T10:04:52.224980Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001646972",
   "name": "Albertsons",
   "description": "American grocery chain",
-  "website": "https://www.albertsonscompanies.com",
+  "website": "https://albertsonscompanies.com/home/default.aspx",
   "isin": "US0130911037",
-  "inception": "1939-01-01",
+  "inception": "1939-07-21",
   "employees": 250000,
   "industry": "retail",
   "headquarters": "Boise",
   "executives": [],
   "board": [
     {
-      "name": "Scott Wille",
-      "role": "Board Member"
-    },
-    {
-      "name": "Alan Schumacher",
-      "role": "Board Member"
-    },
-    {
-      "name": "Hersch Klaff",
-      "role": "Board Member"
-    },
-    {
-      "name": "Allen Gibson",
-      "role": "Board Member"
-    },
-    {
-      "name": "Kim Fennebresque",
-      "role": "Board Member"
-    },
-    {
-      "name": "Shant Babikian",
-      "role": "Board Member"
-    },
-    {
-      "name": "Chan Galbato",
+      "name": "Mary Beth West",
       "role": "Board Member"
     },
     {
@@ -46,11 +25,11 @@
       "role": "Board Member"
     },
     {
-      "name": "Mary Beth West",
+      "name": "Sharon Allen",
       "role": "Board Member"
     },
     {
-      "name": "Sharon Allen",
+      "name": "Chan Galbato",
       "role": "Board Member"
     },
     {
@@ -58,7 +37,31 @@
       "role": "Board Member"
     },
     {
+      "name": "Alan Schumacher",
+      "role": "Board Member"
+    },
+    {
+      "name": "Allen Gibson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Hersch Klaff",
+      "role": "Board Member"
+    },
+    {
       "name": "B. Kevin Turner",
+      "role": "Board Member"
+    },
+    {
+      "name": "Shant Babikian",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kim Fennebresque",
+      "role": "Board Member"
+    },
+    {
+      "name": "Scott Wille",
       "role": "Board Member"
     }
   ],
@@ -68,5 +71,9 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

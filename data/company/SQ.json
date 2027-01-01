@@ -1,28 +1,13 @@
 {
   "ticker": "SQ",
-  "qid": "Q32245",
-  "fetchedAt": "2026-12-01T19:57:06.880805Z",
+  "fetchedAt": "2027-01-01T09:59:23.785877Z",
   "source": "wikidata",
-  "name": "Singapore Airlines",
-  "description": "the flag carrier airline of Singapore",
-  "website": "https://www.singaporeair.com/",
-  "isin": "SG1V61937297",
-  "inception": "1964-01-01",
-  "employees": null,
-  "industry": "air transport",
-  "headquarters": "Singapore",
-  "executives": [
-    {
-      "name": "Goh Choon Phong",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Peter Seah Lim Huat",
-      "role": "Chairperson"
-    }
-  ],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q110778747",
+    "name": "Block, Inc.",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

@@ -1,19 +1,31 @@
 {
   "ticker": "NTRS",
-  "qid": "Q101086194",
-  "fetchedAt": "2026-12-01T20:02:15.463952Z",
+  "qid": "Q970695",
+  "fetchedAt": "2027-01-01T09:59:45.077141Z",
   "source": "wikidata",
-  "name": "NASA Technical Reports Server",
-  "description": "document server",
-  "website": "https://ntrs.nasa.gov",
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000073124",
+  "name": "Northern Trust",
+  "description": "American financial services company",
+  "website": "http://www.northerntrust.com/",
+  "isin": "US6658591044",
+  "inception": "1889-01-01",
+  "employees": 20900,
+  "industry": "financial services",
+  "headquarters": "Chicago",
+  "executives": [
+    {
+      "name": "Michael G. O'Grady",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "asset management"
+    }
+  ],
   "countries": []
 }

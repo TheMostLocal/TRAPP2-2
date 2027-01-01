@@ -1,8 +1,11 @@
 {
   "ticker": "UWMC",
   "qid": "Q106024170",
-  "fetchedAt": "2026-12-01T20:05:53.141824Z",
+  "fetchedAt": "2027-01-01T10:03:29.254711Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001783398",
   "name": "UWM Holdings",
   "description": "Wholesale Mortgage Lender",
   "website": "https://www.uwm.com/",

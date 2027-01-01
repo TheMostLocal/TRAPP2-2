@@ -1,8 +1,11 @@
 {
   "ticker": "LULU",
   "qid": "Q6702957",
-  "fetchedAt": "2026-12-01T19:58:26.072695Z",
+  "fetchedAt": "2027-01-01T10:02:43.596600Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001397187",
   "name": "Lululemon Athletica",
   "description": "Canadian athletic apparel retailer",
   "website": "https://shop.lululemon.com/",
@@ -23,5 +26,66 @@
       "name": "sportswear"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "Kingdom of the Netherlands"
+    },
+    {
+      "name": "South Korea"
+    },
+    {
+      "name": "United Arab Emirates"
+    },
+    {
+      "name": "Saudi Arabia"
+    },
+    {
+      "name": "Kuwait"
+    },
+    {
+      "name": "New Zealand"
+    },
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "People's Republic of China"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "France"
+    },
+    {
+      "name": "Switzerland"
+    },
+    {
+      "name": "Denmark"
+    },
+    {
+      "name": "Sweden"
+    },
+    {
+      "name": "Spain"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Republic of Ireland"
+    },
+    {
+      "name": "Norway"
+    },
+    {
+      "name": "Japan"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

@@ -1,8 +1,11 @@
 {
   "ticker": "DPZ",
   "qid": "Q839466",
-  "fetchedAt": "2026-12-01T19:52:28.432465Z",
+  "fetchedAt": "2027-01-01T10:02:20.508993Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001286681",
   "name": "Domino's Pizza",
   "description": "American pizza restaurant chain",
   "website": "https://www.dominos.com/",
@@ -14,6 +17,10 @@
   "executives": [
     {
       "name": "Russell J. Weiner",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "J. Patrick Doyle",
       "role": "Chief Executive Officer"
     }
   ],

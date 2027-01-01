@@ -1,19 +1,30 @@
 {
   "ticker": "BIO",
-  "qid": "Q172266",
-  "fetchedAt": "2026-12-01T19:47:30.945419Z",
+  "qid": "Q2904022",
+  "fetchedAt": "2027-01-01T09:58:27.317361Z",
   "source": "wikidata",
-  "name": "Biodiversity Heritage Library",
-  "description": "digital library, online database and large-scale digitization project for biodiversity literature",
-  "website": "https://www.biodiversitylibrary.org/",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000012208",
+  "name": "Bio-Rad Laboratories",
+  "description": "American life science research firm",
+  "website": "http://www.bio-rad.com/",
   "isin": null,
-  "inception": "2006-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Washington, D.C.",
+  "inception": "1952-01-01",
+  "employees": 8300,
+  "industry": "biotechnology",
+  "headquarters": "Hercules",
   "executives": [],
   "board": [],
-  "founders": [],
-  "products": [],
+  "founders": [
+    {
+      "name": "Alice Schwartz"
+    }
+  ],
+  "products": [
+    {
+      "name": "multi-well plate"
+    }
+  ],
   "countries": []
 }

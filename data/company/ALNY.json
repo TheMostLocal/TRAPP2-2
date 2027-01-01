@@ -1,8 +1,11 @@
 {
   "ticker": "ALNY",
   "qid": "Q16974682",
-  "fetchedAt": "2026-12-01T20:08:03.762027Z",
+  "fetchedAt": "2027-01-01T10:03:52.843460Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001178670",
   "name": "Alnylam Pharmaceuticals",
   "description": "biopharmaceutical company",
   "website": "http://www.alnylam.com/",

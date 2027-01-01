@@ -1,8 +1,11 @@
 {
   "ticker": "TSN",
   "qid": "Q1325987",
-  "fetchedAt": "2026-12-01T19:51:07.418942Z",
+  "fetchedAt": "2027-01-01T10:02:14.296221Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000100493",
   "name": "Tyson Foods",
   "description": "food manufacturing company",
   "website": "http://www.tyson.com",
@@ -11,14 +14,15 @@
   "employees": 133000,
   "industry": "meatpacking industry",
   "headquarters": "Springdale",
-  "executives": [],
-  "board": [
-    {
-      "name": "Barbara Tyson",
-      "role": "Board Member"
-    },
+  "executives": [
     {
       "name": "Jeff Schomburger",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Maria Martinez",
       "role": "Board Member"
     },
     {
@@ -30,19 +34,7 @@
       "role": "Board Member"
     },
     {
-      "name": "Les Baledge",
-      "role": "Board Member"
-    },
-    {
       "name": "Noel White",
-      "role": "Board Member"
-    },
-    {
-      "name": "Maria Martinez",
-      "role": "Board Member"
-    },
-    {
-      "name": "Cheryl Miller",
       "role": "Board Member"
     },
     {
@@ -51,6 +43,22 @@
     },
     {
       "name": "John H. Tyson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jeff Schomburger",
+      "role": "Board Member"
+    },
+    {
+      "name": "Barbara Tyson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Cheryl Miller",
+      "role": "Board Member"
+    },
+    {
+      "name": "Les Baledge",
       "role": "Board Member"
     },
     {
@@ -69,10 +77,10 @@
   ],
   "products": [
     {
-      "name": "fast food"
+      "name": "meat"
     },
     {
-      "name": "meat"
+      "name": "fast food"
     },
     {
       "name": "plant proteins"

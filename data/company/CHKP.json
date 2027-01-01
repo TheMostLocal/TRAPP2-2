@@ -1,8 +1,11 @@
 {
   "ticker": "CHKP",
   "qid": "Q176587",
-  "fetchedAt": "2026-12-01T20:13:18.299408Z",
+  "fetchedAt": "2027-01-01T10:04:34.046247Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001015922",
   "name": "Check Point",
   "description": "Israeli security company",
   "website": "https://www.checkpoint.com",

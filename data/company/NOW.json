@@ -1,8 +1,11 @@
 {
   "ticker": "NOW",
   "qid": "Q7455653",
-  "fetchedAt": "2026-12-01T19:43:04.360981Z",
+  "fetchedAt": "2027-01-01T10:01:21.120312Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001373715",
   "name": "ServiceNow",
   "description": "American technology company",
   "website": "https://www.servicenow.com",
@@ -11,7 +14,12 @@
   "employees": 10371,
   "industry": "enterprise software",
   "headquarters": "Santa Clara",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Bill McDermott",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [],

@@ -1,8 +1,11 @@
 {
   "ticker": "TXT",
   "qid": "Q2140315",
-  "fetchedAt": "2026-12-01T19:54:35.588993Z",
+  "fetchedAt": "2027-01-01T10:02:24.358165Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000217346",
   "name": "Textron",
   "description": "American industrial conglomerate",
   "website": "https://www.textron.com/",

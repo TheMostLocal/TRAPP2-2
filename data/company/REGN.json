@@ -1,8 +1,11 @@
 {
   "ticker": "REGN",
   "qid": "Q7308054",
-  "fetchedAt": "2026-12-01T19:48:51.155218Z",
+  "fetchedAt": "2027-01-01T10:01:59.700164Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000872589",
   "name": "Regeneron Pharmaceuticals",
   "description": "American pharmaceutical company",
   "website": "https://www.regeneron.com/",

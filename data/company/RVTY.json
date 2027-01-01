@@ -1,7 +1,26 @@
 {
   "ticker": "RVTY",
-  "fetchedAt": "2026-12-01T20:07:20.355784Z",
+  "qid": "Q2066858",
+  "fetchedAt": "2027-01-01T10:06:15.665859Z",
   "source": "wikidata",
-  "_noEntity": true,
-  "name": null
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000031791",
+  "name": "PerkinElmer",
+  "description": "American corporation focused in life science research",
+  "website": "https://www.perkinelmer.com/",
+  "isin": "US7140461093",
+  "inception": "1937-01-01",
+  "employees": null,
+  "industry": "medical technology",
+  "headquarters": "Waltham",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Richard Scott Perkin"
+    }
+  ],
+  "products": [],
+  "countries": []
 }

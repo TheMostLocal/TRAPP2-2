@@ -1,60 +1,13 @@
 {
   "ticker": "BMWYY",
-  "qid": "Q26678",
-  "fetchedAt": "2026-12-01T19:42:19.368524Z",
+  "fetchedAt": "2027-01-01T09:58:06.783689Z",
   "source": "wikidata",
-  "name": "BMW",
-  "description": "German automobile manufacturer, and conglomerate",
-  "website": "https://www.bmw.com",
-  "isin": "DE0005190037",
-  "inception": "1916-03-07",
-  "employees": 149475,
-  "industry": "activities of holding companies",
-  "headquarters": "Munich",
-  "executives": [
-    {
-      "name": "Oliver Zipse",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Norbert Reithofer",
-      "role": "Chairperson"
-    }
-  ],
-  "board": [
-    {
-      "name": "Karl-Heinz Sonne",
-      "role": "Board Member"
-    },
-    {
-      "name": "Helmut Panke",
-      "role": "Board Member"
-    }
-  ],
-  "founders": [
-    {
-      "name": "Camillo Castiglioni"
-    },
-    {
-      "name": "Karl Rapp"
-    },
-    {
-      "name": "Gustav Otto"
-    },
-    {
-      "name": "Franz Josef Popp"
-    }
-  ],
-  "products": [
-    {
-      "name": "electric car"
-    },
-    {
-      "name": "motorcycle"
-    },
-    {
-      "name": "car"
-    }
-  ],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q26678",
+    "name": "BMW",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

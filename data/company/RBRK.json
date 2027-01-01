@@ -1,8 +1,11 @@
 {
   "ticker": "RBRK",
   "qid": "Q55632076",
-  "fetchedAt": "2026-12-01T20:14:03.322676Z",
+  "fetchedAt": "2027-01-01T10:04:41.231227Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001943896",
   "name": "Rubrik",
   "description": "Zero trust data security and cloud data management for Enterprise companies",
   "website": "https://www.rubrik.com/",
@@ -16,6 +19,12 @@
   "founders": [],
   "products": [
     {
+      "name": "data security and protection"
+    },
+    {
+      "name": "zero trust architecture"
+    },
+    {
       "name": "computer security"
     },
     {
@@ -23,12 +32,6 @@
     },
     {
       "name": "data security"
-    },
-    {
-      "name": "data security and protection"
-    },
-    {
-      "name": "zero trust architecture"
     }
   ],
   "countries": []

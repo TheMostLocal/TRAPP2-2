@@ -1,8 +1,11 @@
 {
   "ticker": "EXP",
   "qid": "Q16249409",
-  "fetchedAt": "2026-12-01T20:03:48.537212Z",
+  "fetchedAt": "2027-01-01T10:03:19.217347Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000918646",
   "name": "Eagle Materials",
   "description": "American producer of materials",
   "website": "http://www.eaglematerials.com/",

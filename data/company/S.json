@@ -1,32 +1,22 @@
 {
   "ticker": "S",
-  "qid": "Q301965",
-  "fetchedAt": "2026-12-01T20:13:06.405440Z",
+  "qid": "Q104844406",
+  "fetchedAt": "2027-01-01T10:00:42.596092Z",
   "source": "wikidata",
-  "name": "Sprint Corporation",
-  "description": "former American telecommunication company",
-  "website": "http://www.sprint.com/",
-  "isin": "US8520611000",
-  "inception": "1899-01-01",
-  "employees": 64400,
-  "industry": "mobile phone industry",
-  "headquarters": "Overland Park",
-  "executives": [
-    {
-      "name": "Marcelo Claure",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Masayoshi Son",
-      "role": "Chairperson"
-    }
-  ],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001583708",
+  "name": "SentinelOne",
+  "description": "American cybersecurity company",
+  "website": "http://www.sentinelone.com/",
+  "isin": "US81730H1095",
+  "inception": "2013-01-01",
+  "employees": null,
+  "industry": "computer security",
+  "headquarters": "Mountain View",
+  "executives": [],
   "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "software"
-    }
-  ],
+  "products": [],
   "countries": []
 }

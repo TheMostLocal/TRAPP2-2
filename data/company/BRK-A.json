@@ -1,19 +1,88 @@
 {
   "ticker": "BRK-A",
-  "qid": "Q130556233",
-  "fetchedAt": "2026-12-01T19:39:18.152582Z",
+  "qid": "Q217583",
+  "fetchedAt": "2027-01-01T09:57:42.325074Z",
   "source": "wikidata",
-  "name": "Brk a Smrk",
-  "description": "Czech company",
-  "website": null,
-  "isin": null,
-  "inception": "2006-11-08",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Prague",
-  "executives": [],
-  "board": [],
-  "founders": [],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001067983",
+  "name": "Berkshire Hathaway",
+  "description": "American multinational conglomerate holding company",
+  "website": "https://www.berkshirehathaway.com/",
+  "isin": "US0846701086",
+  "inception": "1955-01-01",
+  "employees": 360000,
+  "industry": "aircraft industry",
+  "headquarters": "Omaha",
+  "executives": [
+    {
+      "name": "Greg Abel",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Howard Graham Buffett",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [
+    {
+      "name": "Thomas S. Murphy, Jr.",
+      "role": "Board Member"
+    },
+    {
+      "name": "Wallace R. Weitz",
+      "role": "Board Member"
+    },
+    {
+      "name": "Susan Decker",
+      "role": "Board Member"
+    },
+    {
+      "name": "Charlotte M. Guyman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Chris Davis",
+      "role": "Board Member"
+    },
+    {
+      "name": "Greg Abel",
+      "role": "Board Member"
+    },
+    {
+      "name": "Meryl B. Witmer",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ajit Jain",
+      "role": "Board Member"
+    },
+    {
+      "name": "Susan Alice Buffett",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ronald Olson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Howard Graham Buffett",
+      "role": "Board Member"
+    },
+    {
+      "name": "Steve Burke",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kenneth Chenault",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Oliver Chace"
+    }
+  ],
   "products": [],
   "countries": []
 }

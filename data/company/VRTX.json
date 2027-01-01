@@ -1,8 +1,11 @@
 {
   "ticker": "VRTX",
   "qid": "Q2744099",
-  "fetchedAt": "2026-12-01T20:17:48.254790Z",
+  "fetchedAt": "2027-01-01T10:04:58.603894Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000875320",
   "name": "Vertex Pharmaceuticals",
   "description": "American pharmaceutical company",
   "website": "https://www.vrtx.com/",

@@ -1,8 +1,11 @@
 {
   "ticker": "KMX",
   "qid": "Q5037190",
-  "fetchedAt": "2026-12-01T19:47:02.442674Z",
+  "fetchedAt": "2027-01-01T10:01:45.152866Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001170010",
   "name": "CarMax",
   "description": "US-based used car retailer",
   "website": "https://www.carmax.com",
@@ -15,5 +18,9 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

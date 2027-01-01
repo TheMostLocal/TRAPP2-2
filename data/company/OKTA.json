@@ -1,8 +1,11 @@
 {
   "ticker": "OKTA",
   "qid": "Q55627388",
-  "fetchedAt": "2026-12-01T20:18:02.378720Z",
+  "fetchedAt": "2027-01-01T10:05:00.528818Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001660134",
   "name": "Okta",
   "description": "American information technology company",
   "website": "https://www.okta.com/uk/?ir=1",

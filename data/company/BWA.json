@@ -1,19 +1,31 @@
 {
   "ticker": "BWA",
-  "qid": "Q1036118",
-  "fetchedAt": "2026-12-01T19:44:43.548243Z",
+  "qid": "Q825943",
+  "fetchedAt": "2027-01-01T09:58:14.866104Z",
   "source": "wikidata",
-  "name": "Q1036118",
-  "description": "national airline of Trinidad and Tobago",
-  "website": "http://www.caribbean-airlines.com/",
-  "isin": null,
-  "inception": "2006-12-31",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Piarco",
-  "executives": [],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000908255",
+  "name": "BorgWarner",
+  "description": "company",
+  "website": "http://www.BorgWarner.com",
+  "isin": "US0997241064",
+  "inception": "1880-01-01",
+  "employees": 49000,
+  "industry": "automotive industry",
+  "headquarters": "Auburn Hills",
+  "executives": [
+    {
+      "name": "Fr\u00e9d\u00e9ric Lissalde",
+      "role": "Chairperson"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

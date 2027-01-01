@@ -1,29 +1,22 @@
 {
   "ticker": "MLM",
-  "qid": "Q7039148",
-  "fetchedAt": "2026-12-01T20:03:30.204646Z",
+  "qid": "Q6776123",
+  "fetchedAt": "2027-01-01T09:59:58.494296Z",
   "source": "wikidata",
-  "name": "M.L.M.",
-  "description": "Intelligence heritage center in Israel",
-  "website": "https://www.intelligence.org.il/",
-  "isin": null,
-  "inception": "1985-01-01",
-  "employees": 15,
-  "industry": null,
-  "headquarters": "Israel Intelligence Memorial",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000916076",
+  "name": "Martin Marietta Materials",
+  "description": "American Materials Company",
+  "website": "https://www.martinmarietta.com/",
+  "isin": "US5732841060",
+  "inception": "1993-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Raleigh",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "magazine"
-    },
-    {
-      "name": "video recording"
-    },
-    {
-      "name": "book"
-    }
-  ],
+  "products": [],
   "countries": []
 }

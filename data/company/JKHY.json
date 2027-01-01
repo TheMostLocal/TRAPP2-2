@@ -1,8 +1,11 @@
 {
   "ticker": "JKHY",
   "qid": "Q6113060",
-  "fetchedAt": "2026-12-01T20:01:45.797944Z",
+  "fetchedAt": "2027-01-01T10:03:05.667003Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000779152",
   "name": "Jack Henry & Associates",
   "description": "American technology company",
   "website": "https://www.jackhenry.com/",

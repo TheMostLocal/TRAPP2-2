@@ -1,40 +1,40 @@
 {
   "ticker": "AA",
-  "qid": "Q924265",
-  "fetchedAt": "2026-12-01T19:43:42.401854Z",
+  "qid": "Q135325",
+  "fetchedAt": "2027-01-01T09:58:10.828119Z",
   "source": "wikidata",
-  "name": "Aarhus University",
-  "description": "public university in Aarhus, Denmark",
-  "website": "https://www.au.dk/",
-  "isin": null,
-  "inception": "1928-01-01",
-  "employees": 8028,
-  "industry": null,
-  "headquarters": "Aarhus",
-  "executives": [],
-  "board": [
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001675149",
+  "name": "Alcoa",
+  "description": "producer of aluminum",
+  "website": "http://www.alcoa.com",
+  "isin": "US0138171014",
+  "inception": "1888-01-01",
+  "employees": 61000,
+  "industry": "Aluminium production",
+  "headquarters": "New York City",
+  "executives": [
     {
-      "name": "Gitte \u00d8rskou",
-      "role": "Board Member"
-    },
-    {
-      "name": "Michael Christiansen",
-      "role": "Board Member"
-    },
-    {
-      "name": "Steen Riisgaard",
-      "role": "Board Member"
-    },
-    {
-      "name": "Peder Tuborgh",
-      "role": "Board Member"
-    },
-    {
-      "name": "Connie Hedegaard",
-      "role": "Board Member"
+      "name": "Roy Harvey",
+      "role": "Chief Executive Officer"
     }
   ],
-  "founders": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Andrew W. Mellon"
+    },
+    {
+      "name": "Charles Martin Hall"
+    },
+    {
+      "name": "Arthur Vining Davis"
+    },
+    {
+      "name": "Alfred E. Hunt"
+    }
+  ],
   "products": [],
   "countries": []
 }

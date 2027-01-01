@@ -1,23 +1,66 @@
 {
   "ticker": "HMC",
-  "qid": "Q1593511",
-  "fetchedAt": "2026-12-01T19:45:55.042954Z",
+  "qid": "Q9584",
+  "fetchedAt": "2027-01-01T09:58:25.395598Z",
   "source": "wikidata",
-  "name": "Heerema Marine Contractors",
-  "description": "Dutch offshore company",
-  "website": "http://hmc.heerema.com/",
-  "isin": null,
-  "inception": "1948-01-01",
-  "employees": 1000,
-  "industry": "petroleum industry",
-  "headquarters": "Leiden",
-  "executives": [],
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000715153",
+  "name": "Honda",
+  "description": "manufacturer of automobiles, motorcycles, and power equipment",
+  "website": "https://global.honda",
+  "isin": "JP3854600008",
+  "inception": "1948-09-24",
+  "employees": 204035,
+  "industry": "automotive industry",
+  "headquarters": "Minato",
+  "executives": [
+    {
+      "name": "Takahiro Hachig\u014d",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {
-      "name": "Pieter Schelte Heerema"
+      "name": "Takeo Fujisawa"
+    },
+    {
+      "name": "Soichiro Honda"
     }
   ],
-  "products": [],
-  "countries": []
+  "products": [
+    {
+      "name": "garden tool"
+    },
+    {
+      "name": "engine"
+    },
+    {
+      "name": "et cetera"
+    },
+    {
+      "name": "motorcycle"
+    },
+    {
+      "name": "truck"
+    },
+    {
+      "name": "electrical generator"
+    },
+    {
+      "name": "robot"
+    },
+    {
+      "name": "car"
+    },
+    {
+      "name": "airplane"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

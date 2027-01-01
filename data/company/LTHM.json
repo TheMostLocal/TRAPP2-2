@@ -1,19 +1,13 @@
 {
   "ticker": "LTHM",
-  "qid": "Q113279646",
-  "fetchedAt": "2026-12-01T19:41:55.478398Z",
+  "fetchedAt": "2027-01-01T09:58:00.858384Z",
   "source": "wikidata",
-  "name": "Livent Corporation",
-  "description": "company dedicated to lithium extraction and processing",
-  "website": "https://livent.com/",
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": "mining",
-  "headquarters": "Catamarca Province",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q113279646",
+    "name": "Livent Corporation",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

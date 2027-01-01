@@ -1,8 +1,11 @@
 {
   "ticker": "ILMN",
   "qid": "Q2068984",
-  "fetchedAt": "2026-12-01T20:06:49.282674Z",
+  "fetchedAt": "2027-01-01T10:03:36.981218Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001110803",
   "name": "Illumina",
   "description": "American company that develops systems for the analysis of genetic variation",
   "website": "https://www.illumina.com/",

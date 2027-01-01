@@ -1,30 +1,13 @@
 {
   "ticker": "DISH",
-  "qid": "Q1199757",
-  "fetchedAt": "2026-12-01T19:59:28.482497Z",
+  "fetchedAt": "2027-01-01T09:59:30.609084Z",
   "source": "wikidata",
-  "name": "Dish",
-  "description": "direct broadcast satellite & streaming TV company",
-  "website": "https://www.dish.com/",
-  "isin": "US25470M1099",
-  "inception": "1980-01-01",
-  "employees": null,
-  "industry": "satellite television",
-  "headquarters": "Meridian",
-  "executives": [],
-  "board": [],
-  "founders": [
-    {
-      "name": "Cantey Ergen"
-    },
-    {
-      "name": "Charlie Ergen"
-    }
-  ],
-  "products": [
-    {
-      "name": "satellite television"
-    }
-  ],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q1199757",
+    "name": "Dish",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

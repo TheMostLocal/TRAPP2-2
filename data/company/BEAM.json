@@ -1,8 +1,11 @@
 {
   "ticker": "BEAM",
   "qid": "Q107457363",
-  "fetchedAt": "2026-12-01T20:08:40.854012Z",
+  "fetchedAt": "2027-01-01T10:03:56.783350Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001745999",
   "name": "Beam Therapeutics",
   "description": "American healthcare company",
   "website": "https://www.beamtx.com",

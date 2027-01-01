@@ -1,8 +1,11 @@
 {
   "ticker": "MRNA",
   "qid": "Q17081612",
-  "fetchedAt": "2026-12-01T20:07:42.242744Z",
+  "fetchedAt": "2027-01-01T10:03:43.040732Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001682852",
   "name": "Moderna",
   "description": "American biotechnology company",
   "website": "https://www.modernatx.com/",
@@ -19,11 +22,7 @@
   ],
   "board": [
     {
-      "name": "Israel Ruiz",
-      "role": "Board Member"
-    },
-    {
-      "name": "Noubar Afeyan",
+      "name": "Elizabeth Nabel",
       "role": "Board Member"
     },
     {
@@ -31,7 +30,11 @@
       "role": "Board Member"
     },
     {
-      "name": "Elizabeth Nabel",
+      "name": "Noubar Afeyan",
+      "role": "Board Member"
+    },
+    {
+      "name": "Israel Ruiz",
       "role": "Board Member"
     },
     {
@@ -39,7 +42,7 @@
       "role": "Board Member"
     },
     {
-      "name": "Tal Zaks",
+      "name": "Moncef Slaoui",
       "role": "Board Member"
     },
     {
@@ -47,7 +50,7 @@
       "role": "Board Member"
     },
     {
-      "name": "Moncef Slaoui",
+      "name": "Tal Zaks",
       "role": "Board Member"
     }
   ],

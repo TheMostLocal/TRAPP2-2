@@ -1,8 +1,11 @@
 {
   "ticker": "WPP",
   "qid": "Q1318049",
-  "fetchedAt": "2026-12-01T20:12:29.242199Z",
+  "fetchedAt": "2027-01-01T10:04:32.143280Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000806968",
   "name": "WPP plc",
   "description": "British multinational advertising and public relations company",
   "website": "http://www.wpp.com",
@@ -13,7 +16,7 @@
   "headquarters": "Saint Helier",
   "executives": [
     {
-      "name": "Mark Read",
+      "name": "Cindy Rose",
       "role": "Chief Executive Officer"
     },
     {

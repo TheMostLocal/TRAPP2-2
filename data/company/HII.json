@@ -1,8 +1,11 @@
 {
   "ticker": "HII",
   "qid": "Q7257522",
-  "fetchedAt": "2026-12-01T19:55:19.199993Z",
+  "fetchedAt": "2027-01-01T10:02:28.257593Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001501585",
   "name": "Huntington Ingalls Industries",
   "description": "American shipbuilding company",
   "website": "https://hii.com",

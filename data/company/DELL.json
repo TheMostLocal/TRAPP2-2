@@ -1,23 +1,113 @@
 {
   "ticker": "DELL",
-  "qid": "Q2075464",
-  "fetchedAt": "2026-12-01T19:53:21.901891Z",
+  "qid": "Q30873",
+  "fetchedAt": "2027-01-01T09:59:00.034114Z",
   "source": "wikidata",
-  "name": "Dell Publishing",
-  "description": "American publisher of books, magazines and comic books",
-  "website": "http://bantam-dell.atrandom.com/",
-  "isin": null,
-  "inception": "1921-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": "New York City",
-  "executives": [],
-  "board": [],
-  "founders": [
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001571996",
+  "name": "Q30873",
+  "description": "American multinational computer technology corporation",
+  "website": "https://www.dell.com/",
+  "isin": "US24703L1036",
+  "inception": "1989-05-03",
+  "employees": 165000,
+  "industry": "computer hardware industry",
+  "headquarters": "Round Rock",
+  "executives": [
     {
-      "name": "George T. Delacorte Jr."
+      "name": "Michael Dell",
+      "role": "Chief Executive Officer"
     }
   ],
-  "products": [],
+  "board": [
+    {
+      "name": "Lynn Vojvodich",
+      "role": "Board Member"
+    },
+    {
+      "name": "Simon Patterson",
+      "role": "Board Member"
+    },
+    {
+      "name": "David Dorman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Egon Durban",
+      "role": "Board Member"
+    },
+    {
+      "name": "David Grain",
+      "role": "Board Member"
+    },
+    {
+      "name": "Michael Dell",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ellen Kullman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Bill Green",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Michael Dell"
+    }
+  ],
+  "products": [
+    {
+      "name": "server computer"
+    },
+    {
+      "name": "data storage medium"
+    },
+    {
+      "name": "computer system"
+    },
+    {
+      "name": "networking hardware"
+    },
+    {
+      "name": "peripheral"
+    },
+    {
+      "name": "desktop computer"
+    },
+    {
+      "name": "software"
+    },
+    {
+      "name": "computer keyboard"
+    },
+    {
+      "name": "laptop"
+    },
+    {
+      "name": "computer"
+    },
+    {
+      "name": "printer"
+    },
+    {
+      "name": "smartphone"
+    },
+    {
+      "name": "computer mouse"
+    },
+    {
+      "name": "computer monitor"
+    },
+    {
+      "name": "sound card"
+    },
+    {
+      "name": "motherboard"
+    }
+  ],
   "countries": []
 }

@@ -1,8 +1,11 @@
 {
   "ticker": "PDD",
   "qid": "Q124461238",
-  "fetchedAt": "2026-12-01T19:57:33.700112Z",
+  "fetchedAt": "2027-01-01T10:02:41.397109Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001737806",
   "name": "PDD Holdings",
   "description": "e-commerce company",
   "website": "https://www.pddholdings.com/",

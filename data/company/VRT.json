@@ -1,8 +1,11 @@
 {
   "ticker": "VRT",
   "qid": "Q5370909",
-  "fetchedAt": "2026-12-01T19:42:38.936880Z",
+  "fetchedAt": "2027-01-01T10:01:14.309113Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001674101",
   "name": "Vertiv",
   "description": "Multinational provider of critical infrastructure and services for data centers, communication networks, and commercial and industrial environments",
   "website": "https://www.vertiv.com/",

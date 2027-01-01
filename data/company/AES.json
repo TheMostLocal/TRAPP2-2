@@ -1,8 +1,11 @@
 {
   "ticker": "AES",
   "qid": "Q291508",
-  "fetchedAt": "2026-12-01T20:00:42.763419Z",
+  "fetchedAt": "2027-01-01T10:03:03.703027Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000874761",
   "name": "AES Corporation",
   "description": "American utility and power company",
   "website": "https://www.aes.com/",
@@ -19,19 +22,7 @@
   ],
   "board": [
     {
-      "name": "Maura Shaughnessy",
-      "role": "Board Member"
-    },
-    {
-      "name": "John B. Morse, Jr.",
-      "role": "Board Member"
-    },
-    {
-      "name": "Julia M. Laulis",
-      "role": "Board Member"
-    },
-    {
-      "name": "Holly K. Koeppel",
+      "name": "Janet G. Davidson",
       "role": "Board Member"
     },
     {
@@ -39,15 +30,7 @@
       "role": "Board Member"
     },
     {
-      "name": "Janet G. Davidson",
-      "role": "Board Member"
-    },
-    {
-      "name": "Gerard M. Anderson",
-      "role": "Board Member"
-    },
-    {
-      "name": "Inderpal Bhandari",
+      "name": "Alain Moni\u00e9",
       "role": "Board Member"
     },
     {
@@ -55,11 +38,31 @@
       "role": "Board Member"
     },
     {
-      "name": "Alain Moni\u00e9",
+      "name": "Holly K. Koeppel",
+      "role": "Board Member"
+    },
+    {
+      "name": "Gerard M. Anderson",
+      "role": "Board Member"
+    },
+    {
+      "name": "John B. Morse, Jr.",
       "role": "Board Member"
     },
     {
       "name": "Mois\u00e9s Na\u00edm",
+      "role": "Board Member"
+    },
+    {
+      "name": "Inderpal Bhandari",
+      "role": "Board Member"
+    },
+    {
+      "name": "Julia M. Laulis",
+      "role": "Board Member"
+    },
+    {
+      "name": "Maura Shaughnessy",
       "role": "Board Member"
     }
   ],

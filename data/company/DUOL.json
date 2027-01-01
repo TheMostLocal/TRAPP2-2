@@ -1,8 +1,11 @@
 {
   "ticker": "DUOL",
   "qid": "Q124637557",
-  "fetchedAt": "2026-12-01T20:10:25.250140Z",
+  "fetchedAt": "2027-01-01T10:04:10.865896Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001562088",
   "name": "Duolingo, Inc",
   "description": "American educational technology company",
   "website": "https://www.duolingo.com/",

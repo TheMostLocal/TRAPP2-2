@@ -1,19 +1,87 @@
 {
   "ticker": "BBY",
-  "qid": "Q12474541",
-  "fetchedAt": "2026-12-01T19:53:45.574384Z",
+  "qid": "Q533415",
+  "fetchedAt": "2027-01-01T09:59:06.196680Z",
   "source": "wikidata",
-  "name": "Bank Yudha Bhakti",
-  "description": "Indonesian company",
-  "website": "http://www.yudhabhakti.co.id",
-  "isin": null,
-  "inception": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000764478",
+  "name": "Best Buy",
+  "description": "American multinational consumer electronics retailer",
+  "website": "https://www.bestbuy.com/",
+  "isin": "US0865161014",
+  "inception": "1966-08-22",
   "employees": null,
-  "industry": "economics of banking",
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "industry": "retail",
+  "headquarters": "Richfield",
+  "executives": [
+    {
+      "name": "Hubert Joly",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Corie Barry",
+      "role": "Board Member"
+    },
+    {
+      "name": "Richelle Parham",
+      "role": "Board Member"
+    },
+    {
+      "name": "Eugene Woods",
+      "role": "Board Member"
+    },
+    {
+      "name": "Tommy Millner",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lisa Caputo",
+      "role": "Board Member"
+    },
+    {
+      "name": "Karen McLoughlin",
+      "role": "Board Member"
+    },
+    {
+      "name": "David Kenny",
+      "role": "Board Member"
+    },
+    {
+      "name": "J. Patrick Doyle",
+      "role": "Board Member"
+    },
+    {
+      "name": "Steve Rendle",
+      "role": "Board Member"
+    },
+    {
+      "name": "Claudia Munce",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mario Marte",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Richard M. Schulze"
+    }
+  ],
+  "products": [
+    {
+      "name": "consumer electronics"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

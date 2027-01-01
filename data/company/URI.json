@@ -1,19 +1,33 @@
 {
   "ticker": "URI",
-  "qid": "Q1641788",
-  "fetchedAt": "2026-12-01T20:03:13.474279Z",
+  "qid": "Q7889101",
+  "fetchedAt": "2027-01-01T09:59:54.615690Z",
   "source": "wikidata",
-  "name": "University of Rhode Island",
-  "description": "university in Rhode Island, United States",
-  "website": "https://www.uri.edu/",
-  "isin": null,
-  "inception": "1892-01-01",
-  "employees": 3109,
-  "industry": null,
-  "headquarters": "Kingston",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001067701",
+  "name": "United Rentals",
+  "description": "American equipment rental company",
+  "website": "https://www.unitedrentals.com/",
+  "isin": "US9113631090",
+  "inception": "1997-09-01",
+  "employees": 18800,
+  "industry": "equipment rental",
+  "headquarters": "Stamford",
   "executives": [],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Brad Jacobs"
+    }
+  ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

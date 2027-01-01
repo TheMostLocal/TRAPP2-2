@@ -1,8 +1,11 @@
 {
   "ticker": "STLD",
   "qid": "Q7605667",
-  "fetchedAt": "2026-12-01T19:43:13.827490Z",
+  "fetchedAt": "2027-01-01T10:01:23.164226Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001022671",
   "name": "Steel Dynamics",
   "description": "American materials company",
   "website": "http://www.steeldynamics.com",

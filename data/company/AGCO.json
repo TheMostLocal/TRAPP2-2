@@ -1,8 +1,11 @@
 {
   "ticker": "AGCO",
   "qid": "Q292292",
-  "fetchedAt": "2026-12-01T19:50:26.086175Z",
+  "fetchedAt": "2027-01-01T10:02:10.051891Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000880266",
   "name": "AGCO",
   "description": "American agricultural machinery manufacturer",
   "website": "http://www.agcocorp.com/",

@@ -1,19 +1,136 @@
 {
   "ticker": "HPQ",
-  "qid": "Q53215919",
-  "fetchedAt": "2026-12-01T19:53:16.513460Z",
+  "qid": "Q80978",
+  "fetchedAt": "2027-01-01T09:58:57.877797Z",
   "source": "wikidata",
-  "name": "HPQ - Plast",
-  "description": "company in the Czech Republic",
-  "website": null,
-  "isin": null,
-  "inception": "1998-06-26",
-  "employees": null,
-  "industry": null,
-  "headquarters": "\u010cesk\u00fd Dub",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000047217",
+  "name": "Hewlett-Packard",
+  "description": "American information technology company",
+  "website": "https://www.hp.com/",
+  "isin": "US40434L1052",
+  "inception": "1939-07-02",
+  "employees": 48000,
+  "industry": "computer hardware industry",
+  "headquarters": "Palo Alto",
+  "executives": [
+    {
+      "name": "Enrique Lores",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Subra Suresh",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kim Rucker",
+      "role": "Board Member"
+    },
+    {
+      "name": "Enrique Lores",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mary Anne Citrino",
+      "role": "Board Member"
+    },
+    {
+      "name": "Chip Bergh",
+      "role": "Board Member"
+    },
+    {
+      "name": "Shumeet Banerji",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jami Miscik",
+      "role": "Board Member"
+    },
+    {
+      "name": "Rick Clemmer",
+      "role": "Board Member"
+    },
+    {
+      "name": "Stephanie A. Burns",
+      "role": "Board Member"
+    },
+    {
+      "name": "Stacy Brown-Philpot",
+      "role": "Board Member"
+    },
+    {
+      "name": "Bruce Broussard",
+      "role": "Board Member"
+    },
+    {
+      "name": "Robert Bennett",
+      "role": "Board Member"
+    },
+    {
+      "name": "A\u00edda \u00c1lvarez",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "David Packard"
+    },
+    {
+      "name": "Bill Hewlett"
+    }
+  ],
+  "products": [
+    {
+      "name": "tablet computer"
+    },
+    {
+      "name": "systems integrator"
+    },
+    {
+      "name": "pocket computer"
+    },
+    {
+      "name": "image scanner"
+    },
+    {
+      "name": "computer storage media"
+    },
+    {
+      "name": "networking hardware"
+    },
+    {
+      "name": "digital camera"
+    },
+    {
+      "name": "server"
+    },
+    {
+      "name": "mobile phone"
+    },
+    {
+      "name": "smartphone"
+    },
+    {
+      "name": "personal computer"
+    },
+    {
+      "name": "software"
+    },
+    {
+      "name": "computer hardware"
+    },
+    {
+      "name": "laptop"
+    },
+    {
+      "name": "computer"
+    },
+    {
+      "name": "printer"
+    }
+  ],
   "countries": []
 }

@@ -1,11 +1,14 @@
 {
   "ticker": "KR",
   "qid": "Q153417",
-  "fetchedAt": "2026-12-01T19:52:26.012694Z",
+  "fetchedAt": "2027-01-01T10:02:18.313519Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000056873",
   "name": "Kroger",
   "description": "American multinational retailing company",
-  "website": "https://www.kroger.com",
+  "website": "https://www.thekrogerco.com/",
   "isin": "US5010441013",
   "inception": "1883-01-01",
   "employees": 453000,
@@ -19,7 +22,7 @@
   ],
   "board": [
     {
-      "name": "Mark Sutton",
+      "name": "Kevin Brown",
       "role": "Board Member"
     },
     {
@@ -27,11 +30,11 @@
       "role": "Board Member"
     },
     {
-      "name": "Anne Gates",
+      "name": "Mark Sutton",
       "role": "Board Member"
     },
     {
-      "name": "Kevin Brown",
+      "name": "Anne Gates",
       "role": "Board Member"
     },
     {
@@ -39,7 +42,7 @@
       "role": "Board Member"
     },
     {
-      "name": "Greg Foran",
+      "name": "Ashok Vemuri",
       "role": "Board Member"
     },
     {
@@ -47,11 +50,11 @@
       "role": "Board Member"
     },
     {
-      "name": "Ron Sargent",
+      "name": "Greg Foran",
       "role": "Board Member"
     },
     {
-      "name": "Ashok Vemuri",
+      "name": "Ron Sargent",
       "role": "Board Member"
     }
   ],
@@ -65,5 +68,9 @@
       "name": "big-box store"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

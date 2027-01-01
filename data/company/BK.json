@@ -1,24 +1,13 @@
 {
   "ticker": "BK",
-  "qid": "Q7672060",
-  "fetchedAt": "2026-12-01T20:02:05.617860Z",
+  "fetchedAt": "2027-01-01T09:59:43.093149Z",
   "source": "wikidata",
-  "name": "Faculty of Architecture and the Built Environment",
-  "description": "faculty of Delft University of Technology, the Netherlands",
-  "website": "https://www.tudelft.nl/bk/",
-  "isin": null,
-  "inception": "1842-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [
-    {
-      "name": "Dick van Gameren",
-      "role": "Chairperson"
-    }
-  ],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q589288",
+    "name": "The Bank of New York Mellon",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

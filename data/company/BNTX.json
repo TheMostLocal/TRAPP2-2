@@ -1,8 +1,11 @@
 {
   "ticker": "BNTX",
   "qid": "Q30256699",
-  "fetchedAt": "2026-12-01T20:07:47.416002Z",
+  "fetchedAt": "2027-01-01T10:03:44.988976Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001776985",
   "name": "BioNTech",
   "description": "Biotechnology company from Germany",
   "website": "https://biontech.de/",
@@ -19,11 +22,11 @@
   ],
   "board": [
     {
-      "name": "\u00d6zlem T\u00fcreci",
+      "name": "U\u011fur \u015eahin",
       "role": "Board Member"
     },
     {
-      "name": "U\u011fur \u015eahin",
+      "name": "\u00d6zlem T\u00fcreci",
       "role": "Board Member"
     }
   ],

@@ -1,8 +1,11 @@
 {
   "ticker": "FSLR",
   "qid": "Q1138888",
-  "fetchedAt": "2026-12-01T19:59:34.810698Z",
+  "fetchedAt": "2027-01-01T10:02:53.459565Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001274494",
   "name": "First Solar",
   "description": "American company dedicated to the production of photovoltaic modules",
   "website": "https://www.firstsolar.com/",
@@ -19,5 +22,9 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

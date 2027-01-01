@@ -1,8 +1,11 @@
 {
   "ticker": "IMAX",
   "qid": "Q1654103",
-  "fetchedAt": "2026-12-01T20:10:59.005524Z",
+  "fetchedAt": "2027-01-01T10:04:21.300016Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000921582",
   "name": "IMAX Corporation",
   "description": "Canadian theater company",
   "website": "https://www.imax.com/",

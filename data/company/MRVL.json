@@ -1,23 +1,68 @@
 {
   "ticker": "MRVL",
-  "qid": "Q140310318",
-  "fetchedAt": "2026-12-01T19:39:57.635350Z",
+  "qid": "Q1347782",
+  "fetchedAt": "2027-01-01T09:57:48.526378Z",
   "source": "wikidata",
-  "name": "MRVL Technologies",
-  "description": "UK Indie mobile app studio",
-  "website": "https://mrvltechnologies.com",
-  "isin": null,
-  "inception": "2024-12-07",
-  "employees": null,
-  "industry": "software industry",
-  "headquarters": "West Malling",
-  "executives": [],
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001835632",
+  "name": "Marvell Technology",
+  "description": "American fabless semiconductor company",
+  "website": "https://www.marvell.com/",
+  "isin": "BMG5876H1051",
+  "inception": "1995-01-01",
+  "employees": 7000,
+  "industry": "semiconductor industry",
+  "headquarters": "Santa Clara",
+  "executives": [
+    {
+      "name": "Matt Murphy",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {
-      "name": "John Hammond"
+      "name": "Sehat Sutardja"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "name": "Storage controller"
+    },
+    {
+      "name": "data processing unit"
+    },
+    {
+      "name": "networking hardware"
+    },
+    {
+      "name": "processor"
+    },
+    {
+      "name": "hardware security module"
+    },
+    {
+      "name": "memory controller"
+    },
+    {
+      "name": "digital signal processor"
+    },
+    {
+      "name": "network interface controller"
+    },
+    {
+      "name": "application-specific integrated circuit"
+    },
+    {
+      "name": "semiconductor device"
+    },
+    {
+      "name": "integrated circuit"
+    },
+    {
+      "name": "network switch"
+    }
+  ],
   "countries": []
 }

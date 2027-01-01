@@ -1,8 +1,11 @@
 {
   "ticker": "CRTO",
   "qid": "Q2814507",
-  "fetchedAt": "2026-12-01T20:11:57.367370Z",
+  "fetchedAt": "2027-01-01T10:04:28.300630Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001576427",
   "name": "Criteo",
   "description": "commerce intelligence and advertising technology company",
   "website": "https://www.criteo.com",
@@ -14,10 +17,6 @@
   "executives": [
     {
       "name": "Michael Komasinski",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Megan Clarken",
       "role": "Chief Executive Officer"
     }
   ],

@@ -1,8 +1,11 @@
 {
   "ticker": "TROW",
   "qid": "Q3511946",
-  "fetchedAt": "2026-12-01T20:02:56.729533Z",
+  "fetchedAt": "2027-01-01T10:03:17.324143Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001113169",
   "name": "T. Rowe Price",
   "description": "American publicly owned investment firm",
   "website": "http://www.troweprice.com/",
@@ -11,12 +14,7 @@
   "employees": null,
   "industry": "asset management",
   "headquarters": "Baltimore",
-  "executives": [
-    {
-      "name": "Bill Stromberg",
-      "role": "Chief Executive Officer"
-    }
-  ],
+  "executives": [],
   "board": [],
   "founders": [
     {

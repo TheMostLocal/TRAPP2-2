@@ -1,8 +1,11 @@
 {
   "ticker": "LEA",
   "qid": "Q502344",
-  "fetchedAt": "2026-12-01T19:44:59.235487Z",
+  "fetchedAt": "2027-01-01T10:01:35.360318Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000842162",
   "name": "Lear Corporation",
   "description": "American automotive parts manufacturer",
   "website": "https://www.lear.com/",

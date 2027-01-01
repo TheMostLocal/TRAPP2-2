@@ -1,8 +1,11 @@
 {
   "ticker": "LHX",
   "qid": "Q30291091",
-  "fetchedAt": "2026-12-01T19:55:15.518157Z",
+  "fetchedAt": "2027-01-01T10:02:26.304671Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000202058",
   "name": "L3Harris Technologies",
   "description": "company in Melbourne, United States",
   "website": "https://www.l3harris.com",

@@ -1,21 +1,33 @@
 {
   "ticker": "AI",
-  "qid": "Q69906",
-  "fetchedAt": "2026-12-01T20:10:00.708896Z",
+  "qid": "Q104081972",
+  "fetchedAt": "2027-01-01T10:00:20.546727Z",
   "source": "wikidata",
-  "name": "Air India",
-  "description": "flag-carrier airline of India",
-  "website": "https://www.airindia.com",
-  "isin": null,
-  "inception": "1932-10-15",
-  "employees": 20956,
-  "industry": null,
-  "headquarters": "Gurgaon",
-  "executives": [],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001577526",
+  "name": "C3.ai",
+  "description": "business",
+  "website": "http://www.c3.ai/",
+  "isin": "US12468P1049",
+  "inception": "2009-01-01",
+  "employees": null,
+  "industry": "software industry",
+  "headquarters": "Redwood City",
+  "executives": [
+    {
+      "name": "Stephen Ehikian",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Thomas Siebel",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {
-      "name": "JRD Tata"
+      "name": "Thomas Siebel"
     }
   ],
   "products": [],

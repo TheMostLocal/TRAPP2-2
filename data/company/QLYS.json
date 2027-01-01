@@ -1,8 +1,11 @@
 {
   "ticker": "QLYS",
   "qid": "Q7268802",
-  "fetchedAt": "2026-12-01T20:13:59.778081Z",
+  "fetchedAt": "2027-01-01T10:04:39.123581Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001107843",
   "name": "Qualys",
   "description": "American web security company",
   "website": "https://www.qualys.com/",

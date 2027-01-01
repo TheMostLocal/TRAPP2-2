@@ -1,23 +1,13 @@
 {
   "ticker": "PXD",
-  "qid": "Q4046987",
-  "fetchedAt": "2026-12-01T19:40:17.135369Z",
+  "fetchedAt": "2027-01-01T09:57:50.448407Z",
   "source": "wikidata",
-  "name": "Pioneer Natural Resources",
-  "description": "texan oil company",
-  "website": "http://www.pxd.com",
-  "isin": null,
-  "inception": "1997-01-01",
-  "employees": null,
-  "industry": "petroleum industry",
-  "headquarters": "Irving",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [
-    {
-      "name": "petroleum"
-    }
-  ],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q4046987",
+    "name": "Pioneer Natural Resources",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

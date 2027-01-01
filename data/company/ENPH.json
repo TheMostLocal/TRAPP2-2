@@ -1,8 +1,11 @@
 {
   "ticker": "ENPH",
   "qid": "Q17012234",
-  "fetchedAt": "2026-12-01T19:59:38.868861Z",
+  "fetchedAt": "2027-01-01T10:02:55.517573Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001463101",
   "name": "Enphase Energy",
   "description": "American technology company",
   "website": "http://enphase.com",

@@ -1,8 +1,11 @@
 {
   "ticker": "SWKS",
   "qid": "Q7538146",
-  "fetchedAt": "2026-12-01T19:52:43.065240Z",
+  "fetchedAt": "2027-01-01T10:02:22.451798Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000004127",
   "name": "Skyworks Solutions",
   "description": "American semiconductor manufacturer",
   "website": "https://www.skyworksinc.com/",

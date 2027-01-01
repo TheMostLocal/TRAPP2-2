@@ -1,8 +1,11 @@
 {
   "ticker": "CRSP",
   "qid": "Q104480207",
-  "fetchedAt": "2026-12-01T20:08:23.803624Z",
+  "fetchedAt": "2027-01-01T10:03:54.786150Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001674416",
   "name": "CRISPR Therapeutics",
   "description": "company in Basel, Switzerland",
   "website": "http://www.crisprtx.com/",

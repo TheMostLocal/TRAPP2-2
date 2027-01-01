@@ -1,19 +1,26 @@
 {
   "ticker": "MGA",
-  "qid": "Q6841434",
-  "fetchedAt": "2026-12-01T19:45:09.389540Z",
+  "qid": "Q697311",
+  "fetchedAt": "2027-01-01T09:58:16.875968Z",
   "source": "wikidata",
-  "name": "Q6841434",
-  "description": "public university in Georgia, United States",
-  "website": "https://www.mga.edu/",
-  "isin": null,
-  "inception": "1884-01-01",
-  "employees": 857,
-  "industry": null,
-  "headquarters": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000749098",
+  "name": "Magna International",
+  "description": "Canadian automotive supplier",
+  "website": "https://www.magna.com/",
+  "isin": "CA5592224011",
+  "inception": "1957-01-01",
+  "employees": 108000,
+  "industry": "automotive industry",
+  "headquarters": "Aurora",
   "executives": [],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Frank Stronach"
+    }
+  ],
   "products": [],
   "countries": []
 }

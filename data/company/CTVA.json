@@ -1,8 +1,11 @@
 {
   "ticker": "CTVA",
   "qid": "Q63197674",
-  "fetchedAt": "2026-12-01T19:50:22.264907Z",
+  "fetchedAt": "2027-01-01T10:02:07.834790Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001755672",
   "name": "Corteva",
   "description": "American agriculture company",
   "website": "https://www.corteva.com/",

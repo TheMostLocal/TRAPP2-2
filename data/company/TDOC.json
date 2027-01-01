@@ -1,8 +1,11 @@
 {
   "ticker": "TDOC",
   "qid": "Q20715093",
-  "fetchedAt": "2026-12-01T20:10:32.402231Z",
+  "fetchedAt": "2027-01-01T10:04:15.122623Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001477449",
   "name": "Teladoc",
   "description": "American healthcare company",
   "website": "http://www.teladoc.com/",

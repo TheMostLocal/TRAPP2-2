@@ -1,8 +1,11 @@
 {
   "ticker": "BG",
   "qid": "Q1009458",
-  "fetchedAt": "2026-12-01T19:50:51.265479Z",
+  "fetchedAt": "2027-01-01T10:02:12.073164Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001996862",
   "name": "Bunge Limited",
   "description": "global agribusiness and food company",
   "website": "http://www.bunge.com/",

@@ -1,19 +1,26 @@
 {
   "ticker": "DHI",
-  "qid": "Q482192",
-  "fetchedAt": "2026-12-01T20:04:23.893355Z",
+  "qid": "Q5203782",
+  "fetchedAt": "2027-01-01T10:00:02.982660Z",
   "source": "wikidata",
-  "name": "Adam Air",
-  "description": "former airline in Indonesia",
-  "website": "http://flyadamair.com",
-  "isin": null,
-  "inception": "2002-11-21",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000882184",
+  "name": "D. R. Horton",
+  "description": "U.S, homebuilding company",
+  "website": "http://www.drhorton.com",
+  "isin": "US23331A1097",
+  "inception": "1978-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Jakarta",
+  "industry": "construction",
+  "headquarters": "Arlington",
   "executives": [],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Donald R. Horton"
+    }
+  ],
   "products": [],
   "countries": []
 }

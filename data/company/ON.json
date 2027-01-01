@@ -1,8 +1,11 @@
 {
   "ticker": "ON",
   "qid": "Q1671509",
-  "fetchedAt": "2026-12-01T19:44:22.361120Z",
+  "fetchedAt": "2027-01-01T10:01:31.408492Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001097864",
   "name": "onsemi",
   "description": "A semiconductor company focused on intelligent power and sensing technologies",
   "website": "https://www.onsemi.com/",
@@ -14,10 +17,6 @@
   "executives": [
     {
       "name": "Hassane El-Khoury",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Keith D. Jackson",
       "role": "Chief Executive Officer"
     }
   ],

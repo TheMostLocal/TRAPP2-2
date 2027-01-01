@@ -1,8 +1,11 @@
 {
   "ticker": "NTR",
   "qid": "Q48742870",
-  "fetchedAt": "2026-12-01T19:49:49.228494Z",
+  "fetchedAt": "2027-01-01T10:02:03.957594Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001725964",
   "name": "Nutrien",
   "description": "fertilizer company",
   "website": "https://www.nutrien.com/",

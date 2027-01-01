@@ -1,8 +1,11 @@
 {
   "ticker": "ICLR",
   "qid": "Q78151302",
-  "fetchedAt": "2026-12-01T20:09:11.849701Z",
+  "fetchedAt": "2027-01-01T10:04:00.760159Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001060955",
   "name": "ICON plc",
   "description": "Irish clinical research organization company",
   "website": "https://iconplc.com/",

@@ -1,8 +1,11 @@
 {
   "ticker": "CNK",
   "qid": "Q707530",
-  "fetchedAt": "2026-12-01T20:11:16.528336Z",
+  "fetchedAt": "2027-01-01T10:04:24.001682Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001385280",
   "name": "Cinemark",
   "description": "American movie theater chain",
   "website": "https://www.cinemark.com/",

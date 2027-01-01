@@ -1,36 +1,13 @@
 {
   "ticker": "UMG",
-  "qid": "Q38903",
-  "fetchedAt": "2026-12-01T20:10:43.450740Z",
+  "fetchedAt": "2027-01-01T10:00:26.326606Z",
   "source": "wikidata",
-  "name": "Universal Music Group",
-  "description": "Dutch\u2013American music corporation",
-  "website": "https://www.universalmusic.com/",
-  "isin": "NL0015000IY2",
-  "inception": "1934-09-01",
-  "employees": 7912,
-  "industry": "phonographic industry",
-  "headquarters": "Santa Monica",
-  "executives": [
-    {
-      "name": "Lucian Grainge",
-      "role": "Chief Executive Officer"
-    }
-  ],
-  "board": [],
-  "founders": [
-    {
-      "name": "MCA Inc."
-    }
-  ],
-  "products": [
-    {
-      "name": "music"
-    }
-  ],
-  "countries": [
-    {
-      "name": "worldwide"
-    }
-  ]
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q38903",
+    "name": "Universal Music Group",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

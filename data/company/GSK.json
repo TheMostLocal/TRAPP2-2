@@ -1,15 +1,18 @@
 {
   "ticker": "GSK",
   "qid": "Q212322",
-  "fetchedAt": "2026-12-01T19:48:11.221552Z",
+  "fetchedAt": "2027-01-01T10:01:55.475444Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001131399",
   "name": "GSK",
   "description": "British multinational pharmaceutical and biotechnology company",
   "website": "https://www.gsk.com/",
   "isin": "GB0009252882",
   "inception": "2000-12-27",
   "employees": 97921,
-  "industry": "biotechnology",
+  "industry": "pharmaceutical industry",
   "headquarters": "London",
   "executives": [
     {
@@ -18,10 +21,6 @@
     },
     {
       "name": "Jonathan Symonds",
-      "role": "Chairperson"
-    },
-    {
-      "name": "Sir Philip Hampton",
       "role": "Chairperson"
     }
   ],

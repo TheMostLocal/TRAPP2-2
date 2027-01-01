@@ -1,8 +1,11 @@
 {
   "ticker": "SEDG",
   "qid": "Q187212",
-  "fetchedAt": "2026-12-01T19:59:58.326632Z",
+  "fetchedAt": "2027-01-01T10:02:57.412399Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001419612",
   "name": "SolarEdge",
   "description": "company",
   "website": "http://www.solaredge.com",

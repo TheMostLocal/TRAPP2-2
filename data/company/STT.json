@@ -1,8 +1,11 @@
 {
   "ticker": "STT",
   "qid": "Q2037125",
-  "fetchedAt": "2026-12-01T20:02:10.902140Z",
+  "fetchedAt": "2027-01-01T10:03:11.439176Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000093751",
   "name": "State Street Corporation",
   "description": "US-based international financial services holding company",
   "website": "https://www.statestreet.com/",
@@ -11,7 +14,12 @@
   "employees": 33783,
   "industry": "financial services",
   "headquarters": "Boston",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Ronald P. O'Hanley",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [

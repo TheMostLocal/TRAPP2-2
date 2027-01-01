@@ -1,8 +1,11 @@
 {
   "ticker": "BMRN",
   "qid": "Q4914632",
-  "fetchedAt": "2026-12-01T20:07:59.805149Z",
+  "fetchedAt": "2027-01-01T10:03:50.914027Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001048477",
   "name": "BioMarin Pharmaceutical",
   "description": "American company",
   "website": "http://www.biomarin.com",

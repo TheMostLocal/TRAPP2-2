@@ -1,8 +1,11 @@
 {
   "ticker": "MKTX",
   "qid": "Q55622230",
-  "fetchedAt": "2026-12-01T20:01:53.114528Z",
+  "fetchedAt": "2027-01-01T10:03:09.455283Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001278021",
   "name": "MarketAxess",
   "description": "American financial services company",
   "website": "http://www.marketaxess.com",

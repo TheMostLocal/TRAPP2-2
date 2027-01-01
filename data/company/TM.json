@@ -1,8 +1,11 @@
 {
   "ticker": "TM",
   "qid": "Q53268",
-  "fetchedAt": "2026-12-01T19:45:50.068674Z",
+  "fetchedAt": "2027-01-01T10:01:37.304223Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001094517",
   "name": "Toyota",
   "description": "Japanese multinational automotive manufacturer",
   "website": "https://global.toyota",

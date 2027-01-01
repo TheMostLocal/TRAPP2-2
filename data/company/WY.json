@@ -1,8 +1,11 @@
 {
   "ticker": "WY",
   "qid": "Q1780382",
-  "fetchedAt": "2026-12-01T20:17:14.756986Z",
+  "fetchedAt": "2027-01-01T10:04:56.707841Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000106535",
   "name": "Weyerhaeuser",
   "description": "American timber company",
   "website": "http://www.weyerhaeuser.com/",
@@ -10,7 +13,7 @@
   "inception": "1900-01-01",
   "employees": 13200,
   "industry": "pulp and paper industry",
-  "headquarters": "Seattle",
+  "headquarters": "Federal Way",
   "executives": [],
   "board": [
     {

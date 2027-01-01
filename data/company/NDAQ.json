@@ -1,8 +1,11 @@
 {
   "ticker": "NDAQ",
   "qid": "Q1472929",
-  "fetchedAt": "2026-12-01T20:16:59.239643Z",
+  "fetchedAt": "2027-01-01T10:04:54.760844Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001120193",
   "name": "Nasdaq, Inc.",
   "description": "American multinational financial technology services corporation",
   "website": "http://business.nasdaq.com/",
@@ -21,13 +24,13 @@
   "founders": [],
   "products": [
     {
-      "name": "stock exchange"
-    },
-    {
       "name": "fintech"
     },
     {
       "name": "derivative"
+    },
+    {
+      "name": "stock exchange"
     }
   ],
   "countries": []

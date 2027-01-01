@@ -1,17 +1,25 @@
 {
   "ticker": "AMAT",
   "qid": "Q621610",
-  "fetchedAt": "2026-12-01T19:39:09.006617Z",
+  "fetchedAt": "2027-01-01T10:00:57.434019Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000006951",
   "name": "Applied Materials",
   "description": "American company",
   "website": "https://www.appliedmaterials.com/",
   "isin": "US0382221051",
   "inception": "1967-01-01",
-  "employees": null,
+  "employees": 41500,
   "industry": null,
   "headquarters": "Santa Clara",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Gary E. Dickerson",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [

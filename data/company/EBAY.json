@@ -1,8 +1,11 @@
 {
   "ticker": "EBAY",
   "qid": "Q58024",
-  "fetchedAt": "2026-12-01T19:57:14.238929Z",
+  "fetchedAt": "2027-01-01T10:02:37.262485Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001065088",
   "name": "eBay",
   "description": "American multinational internet corporation that manages eBay.com",
   "website": "https://www.ebay.com",

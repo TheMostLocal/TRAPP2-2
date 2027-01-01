@@ -1,7 +1,88 @@
 {
   "ticker": "BRK-B",
-  "fetchedAt": "2026-12-01T19:39:11.551822Z",
+  "qid": "Q217583",
+  "fetchedAt": "2027-01-01T10:05:04.976748Z",
   "source": "wikidata",
-  "_noEntity": true,
-  "name": null
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001067983",
+  "name": "Berkshire Hathaway",
+  "description": "American multinational conglomerate holding company",
+  "website": "https://www.berkshirehathaway.com/",
+  "isin": "US0846701086",
+  "inception": "1955-01-01",
+  "employees": 360000,
+  "industry": "aircraft industry",
+  "headquarters": "Omaha",
+  "executives": [
+    {
+      "name": "Greg Abel",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Howard Graham Buffett",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [
+    {
+      "name": "Thomas S. Murphy, Jr.",
+      "role": "Board Member"
+    },
+    {
+      "name": "Wallace R. Weitz",
+      "role": "Board Member"
+    },
+    {
+      "name": "Susan Decker",
+      "role": "Board Member"
+    },
+    {
+      "name": "Charlotte M. Guyman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Chris Davis",
+      "role": "Board Member"
+    },
+    {
+      "name": "Greg Abel",
+      "role": "Board Member"
+    },
+    {
+      "name": "Meryl B. Witmer",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ajit Jain",
+      "role": "Board Member"
+    },
+    {
+      "name": "Susan Alice Buffett",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ronald Olson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Howard Graham Buffett",
+      "role": "Board Member"
+    },
+    {
+      "name": "Steve Burke",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kenneth Chenault",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Oliver Chace"
+    }
+  ],
+  "products": [],
+  "countries": []
 }

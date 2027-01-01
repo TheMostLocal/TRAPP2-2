@@ -1,8 +1,11 @@
 {
   "ticker": "CHGG",
   "qid": "Q5089544",
-  "fetchedAt": "2026-12-01T20:10:28.940919Z",
+  "fetchedAt": "2027-01-01T10:04:12.880633Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001364954",
   "name": "Chegg",
   "description": "American education technology company based in Santa Clara, California, that offers online textbook rentals",
   "website": "http://www.chegg.com/",

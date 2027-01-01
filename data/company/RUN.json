@@ -1,28 +1,35 @@
 {
   "ticker": "RUN",
-  "qid": "Q54718",
-  "fetchedAt": "2026-12-01T20:00:58.383315Z",
+  "qid": "Q7638158",
+  "fetchedAt": "2027-01-01T09:59:36.343845Z",
   "source": "wikidata",
-  "name": "Yle",
-  "description": "Finland's national public-broadcasting company",
-  "website": "https://svenska.yle.fi",
-  "isin": null,
-  "inception": "1926-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001469367",
+  "name": "Sunrun",
+  "description": "American renewable energy company",
+  "website": "https://www.sunrun.com/",
+  "isin": "US86771W1053",
+  "inception": "2007-01-01",
   "employees": null,
-  "industry": "broadcasting",
-  "headquarters": "L\u00e4nsi-Pasila",
-  "executives": [
+  "industry": "alternative energy industry",
+  "headquarters": "San Francisco",
+  "executives": [],
+  "board": [
     {
-      "name": "Marit af Bj\u00f6rkesten",
-      "role": "Chief Executive Officer"
+      "name": "Katherine August-deWilde",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sonita Lontoh",
+      "role": "Board Member"
+    },
+    {
+      "name": "Leslie Dach",
+      "role": "Board Member"
     }
   ],
-  "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "radio"
-    }
-  ],
+  "products": [],
   "countries": []
 }

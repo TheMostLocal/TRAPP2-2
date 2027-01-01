@@ -1,8 +1,10 @@
 {
   "ticker": "DASTY",
   "qid": "Q1172038",
-  "fetchedAt": "2026-12-01T19:55:59.161731Z",
+  "fetchedAt": "2027-01-01T10:02:32.867092Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
   "name": "Dassault Syst\u00e8mes",
   "description": "software company headquartered in V\u00e9lizy-Villacoublay, France",
   "website": "https://www.3ds.com/",
@@ -23,11 +25,11 @@
   ],
   "board": [
     {
-      "name": "Marie-H\u00e9l\u00e8ne Habert",
+      "name": "Soumitra Dutta",
       "role": "Board Member"
     },
     {
-      "name": "Soumitra Dutta",
+      "name": "Marie-H\u00e9l\u00e8ne Habert",
       "role": "Board Member"
     },
     {
@@ -43,7 +45,7 @@
       "role": "Board Member"
     },
     {
-      "name": "Anne-Laure Chevalier",
+      "name": "Pascal Daloz",
       "role": "Board Member"
     },
     {
@@ -51,11 +53,11 @@
       "role": "Board Member"
     },
     {
-      "name": "Pascal Daloz",
+      "name": "Donatella Sciuto",
       "role": "Board Member"
     },
     {
-      "name": "Donatella Sciuto",
+      "name": "Anne-Laure Chevalier",
       "role": "Board Member"
     }
   ],

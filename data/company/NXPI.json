@@ -1,8 +1,11 @@
 {
   "ticker": "NXPI",
   "qid": "Q1155668",
-  "fetchedAt": "2026-12-01T19:43:45.579462Z",
+  "fetchedAt": "2027-01-01T10:01:25.065005Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001413447",
   "name": "NXP Semiconductors",
   "description": "Dutch company",
   "website": "http://www.ru.nxp.com/",
@@ -14,6 +17,14 @@
   "executives": [
     {
       "name": "Kurt Sievers",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Frans van Houten",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Rick Clemmer",
       "role": "Chief Executive Officer"
     }
   ],

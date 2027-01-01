@@ -1,19 +1,31 @@
 {
   "ticker": "SE",
-  "qid": "Q7575161",
-  "fetchedAt": "2026-12-01T19:58:06.934673Z",
+  "qid": "Q93520415",
+  "fetchedAt": "2027-01-01T09:59:27.578109Z",
   "source": "wikidata",
-  "name": "Spectra Energy",
-  "description": "U.S. energy company",
-  "website": "https://noms.wei-pipeline.com/contact/",
-  "isin": "US8475601097",
-  "inception": "2006-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001703399",
+  "name": "Sea Ltd",
+  "description": "Singaporean company",
+  "website": "https://www.sea.com",
+  "isin": "US81141R1005",
+  "inception": null,
   "employees": null,
-  "industry": "petroleum industry",
-  "headquarters": "Houston",
-  "executives": [],
+  "industry": "e-commerce",
+  "headquarters": "Singapore",
+  "executives": [
+    {
+      "name": "Forrest Li",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Forrest Li"
+    }
+  ],
   "products": [],
   "countries": []
 }

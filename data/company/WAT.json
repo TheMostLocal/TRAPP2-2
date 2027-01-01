@@ -1,8 +1,11 @@
 {
   "ticker": "WAT",
   "qid": "Q1322011",
-  "fetchedAt": "2026-12-01T19:47:21.260964Z",
+  "fetchedAt": "2027-01-01T10:01:47.105189Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001000697",
   "name": "Waters Corporation",
   "description": "company",
   "website": "http://www.waters.com",

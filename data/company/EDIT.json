@@ -1,8 +1,11 @@
 {
   "ticker": "EDIT",
   "qid": "Q23131313",
-  "fetchedAt": "2026-12-01T20:08:56.316204Z",
+  "fetchedAt": "2027-01-01T10:03:58.674250Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001650664",
   "name": "Editas Medicine",
   "description": "discovery-phase pharmaceutical company",
   "website": "https://www.editasmedicine.com/",

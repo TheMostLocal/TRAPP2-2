@@ -1,8 +1,11 @@
 {
   "ticker": "PACB",
   "qid": "Q2069106",
-  "fetchedAt": "2026-12-01T20:06:53.685655Z",
+  "fetchedAt": "2027-01-01T10:03:39.215173Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001299130",
   "name": "Pacific Biosciences",
   "description": "biotechnology company founded in 2004 that develops and manufactures systems for gene sequencing and some novel real time biological observation",
   "website": "https://www.pacb.com/",

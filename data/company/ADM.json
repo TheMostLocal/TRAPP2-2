@@ -1,23 +1,97 @@
 {
   "ticker": "ADM",
-  "qid": "Q358752",
-  "fetchedAt": "2026-12-01T19:50:35.502411Z",
+  "qid": "Q632694",
+  "fetchedAt": "2027-01-01T09:58:35.383697Z",
   "source": "wikidata",
-  "name": "Administrador de Infraestructuras Ferroviarias",
-  "description": "operator of most of Spain's railway infrastructure",
-  "website": "https://www.adif.es/",
-  "isin": null,
-  "inception": "2005-01-01",
-  "employees": 11612,
-  "industry": null,
-  "headquarters": "Madrid",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000007084",
+  "name": "Archer Daniels Midland",
+  "description": "American global food processing and commodities trading corporation",
+  "website": "https://adm.com/",
+  "isin": "US0394831020",
+  "inception": "1902-01-01",
+  "employees": 31600,
+  "industry": "food processing",
+  "headquarters": "77 West Wacker Drive",
   "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": [
+  "board": [
     {
-      "name": "peninsular Spain"
+      "name": "Patrick Moore",
+      "role": "Board Member"
+    },
+    {
+      "name": "Michael S. Burke",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ted Colbert",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lei Zhang Schlitz",
+      "role": "Board Member"
+    },
+    {
+      "name": "Donald E. Felsinger",
+      "role": "Board Member"
+    },
+    {
+      "name": "Debra Sandler",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kelvin Westbrook",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jim Collins",
+      "role": "Board Member"
+    },
+    {
+      "name": "Suzan Harrison",
+      "role": "Board Member"
+    },
+    {
+      "name": "Terry Crews",
+      "role": "Board Member"
+    },
+    {
+      "name": "Juan R. Luciano",
+      "role": "Board Member"
+    },
+    {
+      "name": "Frank Sanchez",
+      "role": "Board Member"
     }
-  ]
+  ],
+  "founders": [
+    {
+      "name": "George A. Archer"
+    }
+  ],
+  "products": [
+    {
+      "name": "high fructose corn syrup"
+    },
+    {
+      "name": "non-nutritive sweetener"
+    },
+    {
+      "name": "corn syrup"
+    },
+    {
+      "name": "ethanol"
+    },
+    {
+      "name": "dried fruit"
+    },
+    {
+      "name": "fodder"
+    },
+    {
+      "name": "biofuel"
+    }
+  ],
+  "countries": []
 }

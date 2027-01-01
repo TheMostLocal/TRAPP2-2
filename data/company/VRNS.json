@@ -1,8 +1,11 @@
 {
   "ticker": "VRNS",
   "qid": "Q19903773",
-  "fetchedAt": "2026-12-01T20:18:06.199865Z",
+  "fetchedAt": "2027-01-01T10:05:02.444147Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001361113",
   "name": "Varonis Systems",
   "description": "user behaviour analytics tools UBA",
   "website": "https://www.varonis.com/",

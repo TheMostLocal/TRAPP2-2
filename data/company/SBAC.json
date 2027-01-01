@@ -1,8 +1,11 @@
 {
   "ticker": "SBAC",
   "qid": "Q7388926",
-  "fetchedAt": "2026-12-01T19:59:00.290909Z",
+  "fetchedAt": "2027-01-01T10:02:47.642624Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001034054",
   "name": "SBA Communications",
   "description": "operator of mobile telecommunication infrastructure",
   "website": "http://www.sbasite.com",

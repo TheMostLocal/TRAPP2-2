@@ -1,8 +1,11 @@
 {
   "ticker": "JHX",
   "qid": "Q6135535",
-  "fetchedAt": "2026-12-01T20:03:59.171800Z",
+  "fetchedAt": "2027-01-01T10:03:23.342802Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001159152",
   "name": "James Hardie",
   "description": "Irish building materials company",
   "website": "https://www.jameshardie.com/",

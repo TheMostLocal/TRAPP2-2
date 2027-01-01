@@ -1,8 +1,11 @@
 {
   "ticker": "VALE",
   "qid": "Q583268",
-  "fetchedAt": "2026-12-01T19:42:01.539734Z",
+  "fetchedAt": "2027-01-01T10:01:09.972308Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000917851",
   "name": "Vale",
   "description": "multinational diversified metals and mining corporation",
   "website": "http://www.vale.com",
@@ -19,5 +22,9 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Brazil"
+    }
+  ]
 }

@@ -1,40 +1,34 @@
 {
   "ticker": "ADI",
-  "qid": "Q3895",
-  "fetchedAt": "2026-12-01T19:44:07.754231Z",
+  "qid": "Q484930",
+  "fetchedAt": "2027-01-01T09:58:12.845287Z",
   "source": "wikidata",
-  "name": "Adidas AG",
-  "description": "German multinational corporation",
-  "website": "https://www.adidas.com/",
-  "isin": "DE000A1EWWW0",
-  "inception": "1924-07-01",
-  "employees": 59030,
-  "industry": "sports industry",
-  "headquarters": "Herzogenaurach",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000006281",
+  "name": "Analog Devices",
+  "description": "American company",
+  "website": "https://www.analog.com/",
+  "isin": "US0326541051",
+  "inception": "1965-01-01",
+  "employees": 9200,
+  "industry": "semiconductor industry",
+  "headquarters": "Norwood",
   "executives": [
     {
-      "name": "Bj\u00f8rn Gulden",
+      "name": "Vincent Roche",
       "role": "Chief Executive Officer"
     }
   ],
   "board": [],
   "founders": [
     {
-      "name": "Adolf Dassler"
+      "name": "Ray Stata"
     }
   ],
   "products": [
     {
-      "name": "sports equipment"
-    },
-    {
-      "name": "sportswear"
-    },
-    {
-      "name": "footwear"
-    },
-    {
-      "name": "personal care product"
+      "name": "semiconductor"
     }
   ],
   "countries": []

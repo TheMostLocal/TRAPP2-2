@@ -1,8 +1,11 @@
 {
   "ticker": "CRH",
   "qid": "Q1053299",
-  "fetchedAt": "2026-12-01T20:03:53.963372Z",
+  "fetchedAt": "2027-01-01T10:03:21.138906Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000849395",
   "name": "CRH",
   "description": "company",
   "website": "http://www.crh.com",
@@ -15,10 +18,6 @@
     {
       "name": "Jim Mintern",
       "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Nicky Hartery",
-      "role": "Chairperson"
     }
   ],
   "board": [],

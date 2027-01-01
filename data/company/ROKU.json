@@ -1,8 +1,11 @@
 {
   "ticker": "ROKU",
   "qid": "Q7360089",
-  "fetchedAt": "2026-12-01T20:10:53.564625Z",
+  "fetchedAt": "2027-01-01T10:00:28.375230Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001428439",
   "name": "Roku, Inc.",
   "description": "American producer of streaming video and audio players for television, based in Los Gatos, California",
   "website": "https://www.roku.com",

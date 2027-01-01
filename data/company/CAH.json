@@ -1,8 +1,11 @@
 {
   "ticker": "CAH",
   "qid": "Q902397",
-  "fetchedAt": "2026-12-01T19:49:20.047948Z",
+  "fetchedAt": "2027-01-01T10:02:01.877509Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000721371",
   "name": "Cardinal Health",
   "description": "Healthcare company",
   "website": "https://www.cardinalhealth.com/",
@@ -11,8 +14,17 @@
   "employees": null,
   "industry": "health care",
   "headquarters": "Dublin",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Jason Hollar",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [
+    {
+      "name": "Gregory Kenny",
+      "role": "Board Member"
+    },
     {
       "name": "Christine Mundkur",
       "role": "Board Member"
@@ -22,35 +34,7 @@
       "role": "Board Member"
     },
     {
-      "name": "Suja Chandrasekaran",
-      "role": "Board Member"
-    },
-    {
-      "name": "Michelle Brennan",
-      "role": "Board Member"
-    },
-    {
-      "name": "Steven Barg",
-      "role": "Board Member"
-    },
-    {
-      "name": "John Weiland",
-      "role": "Board Member"
-    },
-    {
-      "name": "Gregory Kenny",
-      "role": "Board Member"
-    },
-    {
-      "name": "Mike Kaufmann",
-      "role": "Board Member"
-    },
-    {
-      "name": "Akhil Johri",
-      "role": "Board Member"
-    },
-    {
-      "name": "Patricia Hemingway Hall",
+      "name": "Sheri Edison",
       "role": "Board Member"
     },
     {
@@ -58,15 +42,15 @@
       "role": "Board Member"
     },
     {
-      "name": "Sheri Edison",
+      "name": "Bruce Downey",
       "role": "Board Member"
     },
     {
-      "name": "Carrie Cox",
+      "name": "John Weiland",
       "role": "Board Member"
     },
     {
-      "name": "Dean A. Scarborough",
+      "name": "Michelle Brennan",
       "role": "Board Member"
     },
     {
@@ -74,7 +58,27 @@
       "role": "Board Member"
     },
     {
-      "name": "Bruce Downey",
+      "name": "Akhil Johri",
+      "role": "Board Member"
+    },
+    {
+      "name": "Suja Chandrasekaran",
+      "role": "Board Member"
+    },
+    {
+      "name": "Dean A. Scarborough",
+      "role": "Board Member"
+    },
+    {
+      "name": "Patricia Hemingway Hall",
+      "role": "Board Member"
+    },
+    {
+      "name": "Steven Barg",
+      "role": "Board Member"
+    },
+    {
+      "name": "Carrie Cox",
       "role": "Board Member"
     }
   ],

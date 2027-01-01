@@ -1,8 +1,11 @@
 {
   "ticker": "PAG",
   "qid": "Q1975799",
-  "fetchedAt": "2026-12-01T19:46:30.178716Z",
+  "fetchedAt": "2027-01-01T10:01:41.269095Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001019849",
   "name": "Penske Automotive Group",
   "description": "international transportation services company",
   "website": "http://www.penskeautomotive.com/",

@@ -1,22 +1,25 @@
 {
   "ticker": "MOS",
-  "qid": "Q141336",
-  "fetchedAt": "2026-12-01T19:50:18.928945Z",
+  "qid": "Q7752327",
+  "fetchedAt": "2027-01-01T09:58:31.273547Z",
   "source": "wikidata",
-  "name": "Mosfilm",
-  "description": "Soviet and Russian film company",
-  "website": "http://www.mosfilm.ru/",
-  "isin": null,
-  "inception": "1920-01-30",
-  "employees": 1020,
-  "industry": "cinematography",
-  "headquarters": "Moscow",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001285785",
+  "name": "The Mosaic Company",
+  "description": "American chemical company",
+  "website": "http://www.mosaicco.com",
+  "isin": "US61945C1036",
+  "inception": "2004-01-01",
+  "employees": 8400,
+  "industry": "agriculture",
+  "headquarters": "Plymouth",
   "executives": [],
   "board": [],
   "founders": [],
   "products": [
     {
-      "name": "film"
+      "name": "sulfuric acid"
     }
   ],
   "countries": []

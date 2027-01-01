@@ -1,19 +1,26 @@
 {
   "ticker": "GFS",
-  "qid": "Q5513360",
-  "fetchedAt": "2026-12-01T19:39:35.763538Z",
+  "qid": "Q691592",
+  "fetchedAt": "2027-01-01T09:57:44.390643Z",
   "source": "wikidata",
-  "name": "GFS Projects",
-  "description": "British aerospace company",
-  "website": null,
-  "isin": null,
-  "inception": "2002-01-01",
-  "employees": null,
-  "industry": "aerospace industry",
-  "headquarters": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001709048",
+  "name": "GlobalFoundries",
+  "description": "multinational semiconductor company",
+  "website": "https://gf.com/",
+  "isin": "KYG393871085",
+  "inception": "2008-10-07",
+  "employees": 14600,
+  "industry": "semiconductor industry",
+  "headquarters": "Malta",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "semiconductor"
+    }
+  ],
   "countries": []
 }

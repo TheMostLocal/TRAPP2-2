@@ -1,8 +1,11 @@
 {
   "ticker": "OPCH",
   "qid": "Q141773341",
-  "fetchedAt": "2026-12-01T20:09:24.838879Z",
+  "fetchedAt": "2027-01-01T10:04:04.912185Z",
   "source": "wikidata",
+  "matchedBy": "search",
+  "officers": "current",
+  "cik": "0001014739",
   "name": "Option Care Health, Inc.",
   "description": "American home infusion and home care services company",
   "website": null,

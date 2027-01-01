@@ -1,8 +1,11 @@
 {
   "ticker": "CHPT",
   "qid": "Q5176149",
-  "fetchedAt": "2026-12-01T20:16:19.307873Z",
+  "fetchedAt": "2027-01-01T10:04:49.238840Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001777393",
   "name": "ChargePoint",
   "description": "electric vehicle infrastructure company",
   "website": "https://chargepoint.com",
@@ -42,9 +45,6 @@
       "name": "Austria"
     },
     {
-      "name": "Spain"
-    },
-    {
       "name": "Switzerland"
     },
     {
@@ -57,10 +57,13 @@
       "name": "Belgium"
     },
     {
+      "name": "Spain"
+    },
+    {
       "name": "United States"
     },
     {
-      "name": "Ireland"
+      "name": "Republic of Ireland"
     },
     {
       "name": "Northern Ireland"

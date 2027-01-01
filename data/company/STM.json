@@ -1,8 +1,11 @@
 {
   "ticker": "STM",
   "qid": "Q661845",
-  "fetchedAt": "2026-12-01T19:43:49.578578Z",
+  "fetchedAt": "2027-01-01T10:01:26.983911Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000932787",
   "name": "STMicroelectronics",
   "description": "multinational electronics and semiconductors manufacturer",
   "website": "https://www.st.com/",

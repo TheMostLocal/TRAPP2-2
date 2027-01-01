@@ -1,19 +1,26 @@
 {
   "ticker": "SJM",
-  "qid": "Q7221157",
-  "fetchedAt": "2026-12-01T19:52:09.741313Z",
+  "qid": "Q7742790",
+  "fetchedAt": "2027-01-01T09:58:46.196112Z",
   "source": "wikidata",
-  "name": "SJM HOLDINGS LTD.",
-  "description": "company based in Macau",
-  "website": "https://www.sjmholdings.com/en",
-  "isin": "HK0880043028",
-  "inception": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000091419",
+  "name": "The J.M. Smucker Company",
+  "description": "American food manufacturer",
+  "website": "https://www.jmsmucker.com/",
+  "isin": "US8326964058",
+  "inception": "1897-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": "Macau",
+  "headquarters": "Orrville",
   "executives": [],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Jerome Monroe Smucker"
+    }
+  ],
   "products": [],
   "countries": []
 }

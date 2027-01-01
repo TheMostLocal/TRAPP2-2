@@ -1,8 +1,11 @@
 {
   "ticker": "SQM",
   "qid": "Q3067064",
-  "fetchedAt": "2026-12-01T19:41:52.007691Z",
+  "fetchedAt": "2027-01-01T10:01:07.943552Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000909037",
   "name": "Sociedad Qu\u00edmica y Minera de Chile",
   "description": "Chilean mining and chemical enterprise",
   "website": "http://www.sqm.com/",
@@ -15,5 +18,9 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Chile"
+    }
+  ]
 }

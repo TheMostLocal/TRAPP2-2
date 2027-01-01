@@ -1,19 +1,13 @@
 {
   "ticker": "CNHI",
-  "qid": "Q5154827",
-  "fetchedAt": "2026-12-01T19:50:30.604854Z",
+  "fetchedAt": "2027-01-01T09:58:33.233934Z",
   "source": "wikidata",
-  "name": "CNHI",
-  "description": "American publisher of newspapers and advertising-related publications throughout the United States",
-  "website": "http://www.cnhi.com/",
-  "isin": null,
-  "inception": "1997-01-01",
-  "employees": 6501,
-  "industry": "newspaper",
-  "headquarters": "Montgomery",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q15238661",
+    "name": "CNH Industrial",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

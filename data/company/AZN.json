@@ -1,8 +1,11 @@
 {
   "ticker": "AZN",
   "qid": "Q731938",
-  "fetchedAt": "2026-12-01T19:48:02.025957Z",
+  "fetchedAt": "2027-01-01T10:01:51.397734Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000901832",
   "name": "AstraZeneca",
   "description": "British-Swedish pharmaceutical company",
   "website": "http://www.astrazeneca.com/",
@@ -10,7 +13,7 @@
   "inception": "1913-01-01",
   "employees": 70600,
   "industry": "pharmaceutical industry",
-  "headquarters": "Cambridge Biomedical Campus",
+  "headquarters": "Cambridge",
   "executives": [
     {
       "name": "Pascal Soriot",
@@ -31,7 +34,11 @@
       "role": "Board Member"
     },
     {
-      "name": "Tony Mok",
+      "name": "Genevi\u00e8ve Berger",
+      "role": "Board Member"
+    },
+    {
+      "name": "Leif Johansson",
       "role": "Board Member"
     },
     {
@@ -39,19 +46,15 @@
       "role": "Board Member"
     },
     {
-      "name": "Graham Chipchase",
-      "role": "Board Member"
-    },
-    {
-      "name": "Genevi\u00e8ve Berger",
-      "role": "Board Member"
-    },
-    {
       "name": "Marcus Wallenberg",
       "role": "Board Member"
     },
     {
-      "name": "Leif Johansson",
+      "name": "Graham Chipchase",
+      "role": "Board Member"
+    },
+    {
+      "name": "Tony Mok",
       "role": "Board Member"
     }
   ],

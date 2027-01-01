@@ -1,8 +1,11 @@
 {
   "ticker": "CIEN",
   "qid": "Q1091783",
-  "fetchedAt": "2026-12-01T19:58:44.744441Z",
+  "fetchedAt": "2027-01-01T10:02:45.631139Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000936395",
   "name": "Ciena",
   "description": "telecommunications company",
   "website": "http://www.ciena.com",

@@ -1,8 +1,11 @@
 {
   "ticker": "NVR",
   "qid": "Q6955706",
-  "fetchedAt": "2026-12-01T20:04:44.751609Z",
+  "fetchedAt": "2027-01-01T10:03:25.275701Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000906163",
   "name": "NVR, Inc.",
   "description": "American home construction company based in Virginia",
   "website": "http://www.nvrinc.com/",

@@ -1,8 +1,11 @@
 {
   "ticker": "CSGP",
   "qid": "Q16988748",
-  "fetchedAt": "2026-12-01T20:06:40.755905Z",
+  "fetchedAt": "2027-01-01T10:03:35.021103Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001057352",
   "name": "CoStar Group",
   "description": "American technology company",
   "website": "https://www.costargroup.com/",

@@ -1,8 +1,11 @@
 {
   "ticker": "NVS",
   "qid": "Q507154",
-  "fetchedAt": "2026-12-01T19:48:06.688630Z",
+  "fetchedAt": "2027-01-01T10:01:53.540977Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001114448",
   "name": "Novartis",
   "description": "Swiss-American multinational pharmaceutical corporation",
   "website": "http://www.novartis.com/",

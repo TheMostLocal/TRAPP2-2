@@ -1,30 +1,22 @@
 {
   "ticker": "ATI",
-  "qid": "Q213849",
-  "fetchedAt": "2026-12-01T19:53:54.068876Z",
+  "qid": "Q1361648",
+  "fetchedAt": "2027-01-01T09:59:08.257200Z",
   "source": "wikidata",
-  "name": "ATI Technologies",
-  "description": "Canadian technology corporation",
-  "website": "http://ati.amd.com/",
-  "isin": "CA0019411036",
-  "inception": "1985-08-01",
-  "employees": 2700,
-  "industry": "computer hardware industry",
-  "headquarters": "Markham",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001018963",
+  "name": "Allegheny Technologies",
+  "description": "company",
+  "website": "https://www.atimetals.com",
+  "isin": "US01741R1023",
+  "inception": "1996-01-01",
+  "employees": 9700,
+  "industry": null,
+  "headquarters": "Pittsburgh",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Kwok Yuen Ho"
-    }
-  ],
-  "products": [
-    {
-      "name": "semiconductor"
-    },
-    {
-      "name": "computer hardware"
-    }
-  ],
+  "founders": [],
+  "products": [],
   "countries": []
 }

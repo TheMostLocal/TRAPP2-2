@@ -1,8 +1,11 @@
 {
   "ticker": "KKR",
   "qid": "Q1570773",
-  "fetchedAt": "2026-12-01T20:02:24.467266Z",
+  "fetchedAt": "2027-01-01T10:03:13.357657Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001404912",
   "name": "Kohlberg Kravis Roberts",
   "description": "American private equity fund manager",
   "website": "https://www.kkr.com/",
@@ -11,7 +14,16 @@
   "employees": null,
   "industry": "investment management",
   "headquarters": "New York City",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Joseph Bae",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Scott Nuttall",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {

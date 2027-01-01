@@ -1,8 +1,11 @@
 {
   "ticker": "ETSY",
   "qid": "Q1353939",
-  "fetchedAt": "2026-12-01T19:57:18.561907Z",
+  "fetchedAt": "2027-01-01T10:02:39.473695Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001370637",
   "name": "Q1353939",
   "description": "American e-commerce company",
   "website": "https://www.etsy.com/",
@@ -10,7 +13,7 @@
   "inception": "2005-06-18",
   "employees": null,
   "industry": "e-commerce",
-  "headquarters": "Brooklyn",
+  "headquarters": "Dumbo",
   "executives": [
     {
       "name": "Kruti Patel Goyal",

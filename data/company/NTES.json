@@ -1,8 +1,11 @@
 {
   "ticker": "NTES",
   "qid": "Q196259",
-  "fetchedAt": "2026-12-01T20:15:45.144138Z",
+  "fetchedAt": "2027-01-01T10:04:45.361948Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001110646",
   "name": "NetEase",
   "description": "Chinese Internet technology company",
   "website": "https://www.163.com/",

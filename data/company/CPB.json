@@ -1,19 +1,31 @@
 {
   "ticker": "CPB",
-  "qid": "Q2628754",
-  "fetchedAt": "2026-12-01T20:16:33.194366Z",
+  "qid": "Q1030544",
+  "fetchedAt": "2027-01-01T10:00:51.715122Z",
   "source": "wikidata",
-  "name": "Corporation for Public Broadcasting",
-  "description": "non-profit corporation created by an act of the United States Congress and funded by the United States federal government to promote public broadcasting",
-  "website": "https://cpb.org/",
-  "isin": null,
-  "inception": "1967-11-07",
-  "employees": 100,
-  "industry": "television",
-  "headquarters": "Washington, D.C.",
-  "executives": [],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000016732",
+  "name": "Campbell's",
+  "description": "American food manufacturer",
+  "website": "https://www.campbells.com/",
+  "isin": "US1344291091",
+  "inception": "1869-01-01",
+  "employees": null,
+  "industry": "food industry",
+  "headquarters": "Camden",
+  "executives": [
+    {
+      "name": "Denise Morrison",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Joseph A. Campbell"
+    }
+  ],
   "products": [],
   "countries": []
 }

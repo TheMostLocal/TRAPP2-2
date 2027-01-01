@@ -1,19 +1,13 @@
 {
   "ticker": "QRVO",
-  "qid": "Q18169198",
-  "fetchedAt": "2026-12-01T19:52:46.468465Z",
+  "fetchedAt": "2027-01-01T09:58:50.301765Z",
   "source": "wikidata",
-  "name": "Qorvo",
-  "description": "American technology company",
-  "website": "https://www.qorvo.com/",
-  "isin": "US74736K1016",
-  "inception": "2015-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Greensboro",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q18169198",
+    "name": "Qorvo",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

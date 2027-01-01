@@ -1,8 +1,11 @@
 {
   "ticker": "FSLY",
   "qid": "Q34045622",
-  "fetchedAt": "2026-12-01T19:42:46.510165Z",
+  "fetchedAt": "2027-01-01T10:01:19.013936Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001517413",
   "name": "Fastly",
   "description": "web infrastructure company",
   "website": "https://www.fastly.com",

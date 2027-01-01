@@ -1,77 +1,22 @@
 {
   "ticker": "LEN",
-  "qid": "Q14799",
-  "fetchedAt": "2026-12-01T20:04:40.496842Z",
+  "qid": "Q16981175",
+  "fetchedAt": "2027-01-01T10:00:05.027188Z",
   "source": "wikidata",
-  "name": "Lenovo",
-  "description": "Chinese multinational technology company established in 1984",
-  "website": "https://www.lenovo.com/",
-  "isin": "HK0992009065",
-  "inception": "1984-01-01",
-  "employees": 77000,
-  "industry": "computer hardware industry",
-  "headquarters": "Beijing",
-  "executives": [
-    {
-      "name": "Yang Yuanqing",
-      "role": "Chief Executive Officer"
-    }
-  ],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000920760",
+  "name": "Lennar Corporation",
+  "description": "American home construction and real estate company",
+  "website": "http://www.lennar.com/",
+  "isin": "US5260571048",
+  "inception": "1954-01-01",
+  "employees": null,
+  "industry": "construction",
+  "headquarters": "Miami-Dade County",
+  "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Liu Chuanzhi"
-    }
-  ],
-  "products": [
-    {
-      "name": "consumer electronics"
-    },
-    {
-      "name": "netbook"
-    },
-    {
-      "name": "peripheral"
-    },
-    {
-      "name": "tablet computer"
-    },
-    {
-      "name": "image scanner"
-    },
-    {
-      "name": "computer storage media"
-    },
-    {
-      "name": "desktop computer"
-    },
-    {
-      "name": "server"
-    },
-    {
-      "name": "smartphone"
-    },
-    {
-      "name": "television set"
-    },
-    {
-      "name": "software"
-    },
-    {
-      "name": "computer hardware"
-    },
-    {
-      "name": "television"
-    },
-    {
-      "name": "laptop"
-    },
-    {
-      "name": "printer"
-    },
-    {
-      "name": "computer"
-    }
-  ],
+  "founders": [],
+  "products": [],
   "countries": []
 }

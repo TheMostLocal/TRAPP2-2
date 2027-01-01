@@ -1,8 +1,11 @@
 {
   "ticker": "GILD",
   "qid": "Q663596",
-  "fetchedAt": "2026-12-01T19:48:30.031367Z",
+  "fetchedAt": "2027-01-01T10:01:57.749015Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000882095",
   "name": "Gilead Sciences",
   "description": "American biopharmaceutical company",
   "website": "https://www.gilead.com/",
@@ -20,51 +23,6 @@
   "board": [],
   "founders": [],
   "products": [
-    {
-      "name": "Ranexa"
-    },
-    {
-      "name": "Odefsey"
-    },
-    {
-      "name": "Macugen"
-    },
-    {
-      "name": "Hepsera"
-    },
-    {
-      "name": "Harvoni"
-    },
-    {
-      "name": "Genvoya"
-    },
-    {
-      "name": "Eviplera"
-    },
-    {
-      "name": "Epclusa"
-    },
-    {
-      "name": "Emtriva"
-    },
-    {
-      "name": "Descovy"
-    },
-    {
-      "name": "Cayston"
-    },
-    {
-      "name": "Atripla"
-    },
-    {
-      "name": "remdesivir"
-    },
-    {
-      "name": "seladelpar"
-    },
-    {
-      "name": "Regadenoson"
-    },
     {
       "name": "lenacapavir"
     },
@@ -112,6 +70,51 @@
     },
     {
       "name": "Sovaldi"
+    },
+    {
+      "name": "Ranexa"
+    },
+    {
+      "name": "Odefsey"
+    },
+    {
+      "name": "Macugen"
+    },
+    {
+      "name": "Hepsera"
+    },
+    {
+      "name": "Harvoni"
+    },
+    {
+      "name": "Genvoya"
+    },
+    {
+      "name": "Eviplera"
+    },
+    {
+      "name": "Epclusa"
+    },
+    {
+      "name": "Emtriva"
+    },
+    {
+      "name": "Descovy"
+    },
+    {
+      "name": "Cayston"
+    },
+    {
+      "name": "Atripla"
+    },
+    {
+      "name": "remdesivir"
+    },
+    {
+      "name": "seladelpar"
+    },
+    {
+      "name": "Regadenoson"
     }
   ],
   "countries": []

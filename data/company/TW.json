@@ -1,38 +1,22 @@
 {
   "ticker": "TW",
-  "qid": "Q434841",
-  "fetchedAt": "2026-12-01T20:02:01.885999Z",
+  "qid": "Q18754966",
+  "fetchedAt": "2027-01-01T09:59:40.415499Z",
   "source": "wikidata",
-  "name": "20th Century Studios",
-  "description": "American film studio owned by The Walt Disney Company",
-  "website": "https://www.20thcenturystudios.com",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001758730",
+  "name": "Tradeweb Llc",
+  "description": "American financial services company",
+  "website": "https://www.tradeweb.com",
   "isin": null,
-  "inception": "1935-05-31",
-  "employees": 2300,
-  "industry": "film industry",
-  "headquarters": "Walt Disney Studios",
-  "executives": [
-    {
-      "name": "Stacey Snider",
-      "role": "Chief Executive Officer"
-    }
-  ],
+  "inception": "1998-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Darryl F. Zanuck"
-    },
-    {
-      "name": "William Fox"
-    },
-    {
-      "name": "Joseph M. Schenck"
-    }
-  ],
-  "products": [
-    {
-      "name": "software"
-    }
-  ],
+  "founders": [],
+  "products": [],
   "countries": []
 }

@@ -1,23 +1,29 @@
 {
   "ticker": "PPC",
-  "qid": "Q19876921",
-  "fetchedAt": "2026-12-01T19:51:09.982703Z",
+  "qid": "Q3388421",
+  "fetchedAt": "2027-01-01T09:58:37.288392Z",
   "source": "wikidata",
-  "name": "Peet",
-  "description": "Australian real estate development company",
-  "website": "http://www.peet.com.au/",
-  "isin": null,
-  "inception": "1895-01-01",
-  "employees": null,
-  "industry": "real estate company",
-  "headquarters": "Perth",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000802481",
+  "name": "Pilgrim's Corp",
+  "description": "Brazilian-owned, American food company",
+  "website": "http://www.pilgrimspride.com/",
+  "isin": "US72147K1088",
+  "inception": "1946-01-01",
+  "employees": 38000,
+  "industry": "meatpacking industry",
+  "headquarters": "Greeley",
   "executives": [],
   "board": [],
-  "founders": [
+  "founders": [],
+  "products": [
     {
-      "name": "James Peet"
+      "name": "chicken as food"
+    },
+    {
+      "name": "pork"
     }
   ],
-  "products": [],
   "countries": []
 }

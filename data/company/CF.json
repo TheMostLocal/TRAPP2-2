@@ -1,8 +1,11 @@
 {
   "ticker": "CF",
   "qid": "Q905806",
-  "fetchedAt": "2026-12-01T19:50:04.824939Z",
+  "fetchedAt": "2027-01-01T10:02:05.884382Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001324404",
   "name": "CF Industries",
   "description": "North American manufacturer and distributor of agricultural fertilizers",
   "website": "https://www.cfindustries.com/",

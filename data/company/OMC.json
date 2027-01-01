@@ -1,15 +1,18 @@
 {
   "ticker": "OMC",
   "qid": "Q1519267",
-  "fetchedAt": "2026-12-01T20:12:14.855402Z",
+  "fetchedAt": "2027-01-01T10:04:30.198471Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000029989",
   "name": "Omnicom Group",
   "description": "US global media, marketing and corporate communications holding company",
   "website": "https://www.omnicomgroup.com/",
   "isin": "US6819191064",
   "inception": "1986-01-01",
   "employees": null,
-  "industry": "advertising agency",
+  "industry": "mass media",
   "headquarters": "New York City",
   "executives": [
     {

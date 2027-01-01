@@ -1,8 +1,11 @@
 {
   "ticker": "ESTC",
   "qid": "Q22074922",
-  "fetchedAt": "2026-12-01T20:09:46.295482Z",
+  "fetchedAt": "2027-01-01T10:04:06.936945Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001707753",
   "name": "Elastic",
   "description": "software business, developer of Elasticsearch",
   "website": "http://www.elastic.co/",

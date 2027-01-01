@@ -1,8 +1,11 @@
 {
   "ticker": "LUV",
   "qid": "Q503308",
-  "fetchedAt": "2026-12-01T19:41:18.149195Z",
+  "fetchedAt": "2027-01-01T10:01:03.568397Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000092380",
   "name": "Southwest Airlines",
   "description": "airline of the United States",
   "website": "https://www.southwest.com/",

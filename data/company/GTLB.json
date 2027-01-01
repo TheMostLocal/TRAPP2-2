@@ -1,27 +1,22 @@
 {
   "ticker": "GTLB",
-  "qid": "Q55589254",
-  "fetchedAt": "2026-12-01T20:09:50.343724Z",
+  "qid": "Q16639197",
+  "fetchedAt": "2027-01-01T10:04:08.855205Z",
   "source": "wikidata",
-  "name": "GitLab Inc.",
-  "description": "enterprise that operates Gitlab.com and contributes to open source software GitLab",
-  "website": "https://about.gitlab.com/company/",
-  "isin": "US37637K1088",
-  "inception": "2011-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001653482",
+  "name": "GitLab",
+  "description": "online git source code repository host",
+  "website": "https://about.gitlab.com/",
+  "isin": null,
+  "inception": "2011-10-13",
   "employees": null,
   "industry": null,
-  "headquarters": "San Francisco",
+  "headquarters": null,
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Dmitriy Zaporozhets"
-    }
-  ],
-  "products": [
-    {
-      "name": "GitLab"
-    }
-  ],
+  "founders": [],
+  "products": [],
   "countries": []
 }

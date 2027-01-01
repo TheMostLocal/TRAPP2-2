@@ -1,23 +1,58 @@
 {
   "ticker": "STLA",
-  "qid": "Q135781132",
-  "fetchedAt": "2026-12-01T19:45:42.319988Z",
+  "qid": "Q97439162",
+  "fetchedAt": "2027-01-01T09:58:23.273931Z",
   "source": "wikidata",
-  "name": "STLAR",
-  "description": "French strategic and operational consulting firm specializing in Data & AI",
-  "website": "https://www.stlar.co/",
-  "isin": null,
-  "inception": "2024-10-01",
-  "employees": null,
-  "industry": "consulting company",
-  "headquarters": null,
-  "executives": [],
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001605484",
+  "name": "Stellantis",
+  "description": "Franco-Italian-American multinational automotive manufacturer",
+  "website": "https://www.stellantis.com/",
+  "isin": "NL00150001Q9",
+  "inception": "2021-01-16",
+  "employees": 258275,
+  "industry": "automotive industry",
+  "headquarters": "Amsterdam",
+  "executives": [
+    {
+      "name": "Antonio Filosa",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "John Elkann",
+      "role": "Chairperson"
+    }
+  ],
   "board": [],
   "founders": [
     {
-      "name": "Duteil"
+      "name": "Fiat Chrysler Automobiles"
+    },
+    {
+      "name": "Groupe PSA"
     }
   ],
-  "products": [],
-  "countries": []
+  "products": [
+    {
+      "name": "truck"
+    },
+    {
+      "name": "commercial vehicle"
+    },
+    {
+      "name": "automotive part"
+    },
+    {
+      "name": "utility vehicle"
+    },
+    {
+      "name": "car"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United Kingdom"
+    }
+  ]
 }

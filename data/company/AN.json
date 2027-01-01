@@ -1,8 +1,11 @@
 {
   "ticker": "AN",
   "qid": "Q784804",
-  "fetchedAt": "2026-12-01T19:46:11.917177Z",
+  "fetchedAt": "2027-01-01T10:01:39.244241Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000350698",
   "name": "AutoNation",
   "description": "American automotive retailer based in Fort Lauderdale, Florida",
   "website": "https://www.autonation.com/",
@@ -19,5 +22,9 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

@@ -1,8 +1,11 @@
 {
   "ticker": "NTLA",
   "qid": "Q54621387",
-  "fetchedAt": "2026-12-01T20:07:14.425604Z",
+  "fetchedAt": "2027-01-01T10:03:41.115844Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001652130",
   "name": "Intellia Therapeutics",
   "description": "It is a biotechnology company developing biopharmaceuticals using a CRISPR gene editing system.",
   "website": "http://intelliatx.com/",

@@ -1,21 +1,24 @@
 {
   "ticker": "BYD",
-  "qid": "Q2608329",
-  "fetchedAt": "2026-12-01T19:42:10.212497Z",
+  "qid": "Q2923022",
+  "fetchedAt": "2027-01-01T09:58:03.305743Z",
   "source": "wikidata",
-  "name": "Q2608329",
-  "description": "Chinese battery and electric vehicles manufacturer",
-  "website": "https://www.bydglobal.com/",
-  "isin": "CNE100000296",
-  "inception": "1995-02-10",
-  "employees": 194000,
-  "industry": "automotive industry",
-  "headquarters": "Shenzhen",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000906553",
+  "name": "Boyd Gaming",
+  "description": "gaming company in the United States",
+  "website": "http://www.boydgaming.com/",
+  "isin": "US1033041013",
+  "inception": "1941-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Paradise",
   "executives": [],
   "board": [],
   "founders": [
     {
-      "name": "Lu Xiang-yang"
+      "name": "Sam Boyd"
     }
   ],
   "products": [],

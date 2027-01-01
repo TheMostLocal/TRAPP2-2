@@ -1,8 +1,11 @@
 {
   "ticker": "MCHP",
   "qid": "Q1545076",
-  "fetchedAt": "2026-12-01T19:43:56.179786Z",
+  "fetchedAt": "2027-01-01T10:01:28.941101Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000827054",
   "name": "Microchip Technology",
   "description": "American integrated circuit company",
   "website": "https://www.microchip.com/",

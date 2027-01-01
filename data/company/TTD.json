@@ -1,8 +1,11 @@
 {
   "ticker": "TTD",
   "qid": "Q60744565",
-  "fetchedAt": "2026-12-01T20:11:34.081916Z",
+  "fetchedAt": "2027-01-01T10:04:26.281661Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001671933",
   "name": "Trade Desk",
   "description": "American technology company",
   "website": "http://www.thetradedesk.com/",

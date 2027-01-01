@@ -1,8 +1,11 @@
 {
   "ticker": "GPN",
   "qid": "Q5570544",
-  "fetchedAt": "2026-12-01T19:57:01.693061Z",
+  "fetchedAt": "2027-01-01T10:02:34.851778Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001123360",
   "name": "Global Payments",
   "description": "American technology company",
   "website": "https://www.globalpaymentsinc.com",

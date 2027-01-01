@@ -1,8 +1,11 @@
 {
   "ticker": "APTV",
   "qid": "Q643626",
-  "fetchedAt": "2026-12-01T19:44:34.018726Z",
+  "fetchedAt": "2027-01-01T10:01:33.320268Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001521332",
   "name": "Aptiv",
   "description": "automotive parts technology company",
   "website": "https://www.aptiv.com/",

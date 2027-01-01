@@ -1,19 +1,26 @@
 {
   "ticker": "IVZ",
-  "qid": "Q1662517",
-  "fetchedAt": "2026-12-01T20:03:04.381008Z",
+  "qid": "Q522617",
+  "fetchedAt": "2027-01-01T09:59:52.596476Z",
   "source": "wikidata",
-  "name": "Informations-Verarbeitungs-Zentrum",
-  "description": null,
-  "website": "http://www.ivz.de/",
-  "isin": null,
-  "inception": "1993-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000914208",
+  "name": "Invesco",
+  "description": "US investment management company",
+  "website": "http://www.invesco.com",
+  "isin": "BMG491BT1088",
+  "inception": "1935-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Berlin",
+  "industry": "financial services",
+  "headquarters": "Atlanta",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "investment management"
+    }
+  ],
   "countries": []
 }

@@ -1,27 +1,13 @@
 {
   "ticker": "K",
-  "qid": "Q546880",
-  "fetchedAt": "2026-12-01T19:51:50.029763Z",
+  "fetchedAt": "2027-01-01T09:58:42.242779Z",
   "source": "wikidata",
-  "name": "Kinross Gold",
-  "description": "company",
-  "website": "http://www.kinross.com",
-  "isin": "CA4969024047",
-  "inception": "1993-01-01",
-  "employees": 9300,
-  "industry": "mining",
-  "headquarters": "Toronto",
-  "executives": [],
-  "board": [],
-  "founders": [
-    {
-      "name": "Robert Buchan"
-    }
-  ],
-  "products": [
-    {
-      "name": "gold"
-    }
-  ],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q856897",
+    "name": "Kellogg's",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

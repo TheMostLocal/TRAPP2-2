@@ -1,24 +1,23 @@
 {
   "ticker": "BHP",
   "qid": "Q625713",
-  "fetchedAt": "2026-12-01T19:42:04.748425Z",
+  "fetchedAt": "2027-01-01T10:01:12.186400Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000811809",
   "name": "BHP Group",
   "description": "Australian multinational mining and metals company",
   "website": "https://www.bhp.com/",
   "isin": "AU000000BHP4",
   "inception": "2001-01-01",
   "employees": 47044,
-  "industry": "mining",
+  "industry": "mining industry",
   "headquarters": "Melbourne",
   "executives": [
     {
       "name": "Mike Henry",
       "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Ken MacKenzie",
-      "role": "Chairperson"
     }
   ],
   "board": [],

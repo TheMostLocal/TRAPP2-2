@@ -1,8 +1,11 @@
 {
   "ticker": "TOL",
   "qid": "Q7814310",
-  "fetchedAt": "2026-12-01T20:05:20.919991Z",
+  "fetchedAt": "2027-01-01T10:03:27.199365Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000794170",
   "name": "Toll Brothers",
   "description": "American home builder",
   "website": "http://www.tollbrothers.com/",

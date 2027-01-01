@@ -1,8 +1,11 @@
 {
   "ticker": "Z",
   "qid": "Q8071921",
-  "fetchedAt": "2026-12-01T20:06:33.516426Z",
+  "fetchedAt": "2027-01-01T10:03:33.109905Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001617640",
   "name": "Zillow",
   "description": "online real estate database",
   "website": "https://www.zillow.com/",

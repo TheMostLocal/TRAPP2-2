@@ -1,8 +1,11 @@
 {
   "ticker": "INCY",
   "qid": "Q6015591",
-  "fetchedAt": "2026-12-01T20:07:56.318810Z",
+  "fetchedAt": "2027-01-01T10:03:48.951749Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000879169",
   "name": "Incyte",
   "description": "American pharmaceutical company",
   "website": "http://www.incyte.com",

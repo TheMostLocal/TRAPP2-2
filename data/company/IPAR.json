@@ -1,19 +1,7 @@
 {
   "ticker": "IPAR",
-  "qid": "Q5962586",
-  "fetchedAt": "2026-12-01T19:51:33.641214Z",
+  "fetchedAt": "2027-01-01T09:58:40.073902Z",
   "source": "wikidata",
-  "name": "IPARK Hyundai Development Company",
-  "description": "South Korean company",
-  "website": "https://hdc-dvp.com/",
-  "isin": null,
-  "inception": "1976-01-01",
-  "employees": null,
-  "industry": "construction industry",
-  "headquarters": "Seoul",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null
 }
